@@ -1,0 +1,27 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{natbib}
+\usepackage{hyperref}
+
+\title{Learning to Jailbreak Speech-Language Models Through Automated Adversarial Speech Generation}
+\author{Diana Kohr, Karen Shieh}
+\date{}
+
+\begin{document}
+\maketitle
+
+As speech-language models become increasingly integrated into conversational AI systems, ensuring their robustness against adversarial spoken interactions is an important alignment challenge. Prior work has explored automated red-teaming and prompt-based attacks against language models. For example, \citet{pfister2025gandalf} introduced Gandalf, a platform for studying adaptive adversarial attacks and the tradeoff between security and usability, while \citet{liu2025autort} proposed Auto-RT, a reinforcement learning framework for automatically discovering and refining jailbreak strategies. More recent research has demonstrated vulnerabilities specific to audio-language models. \citet{song2026audio} introduced Audio Jailbreak, which uses Bayesian optimization to discover effective adversarial audio perturbations, while \citet{yu2026now} investigated how narrative-style synthetic speech can circumvent safety mechanisms. Building on these findings, we propose investigating whether a trainable speech-language attacker can autonomously discover and improve adversarial spoken strategies through multi-turn interactions with a target speech-language model.
+
+\medskip
+We will develop an automated red-teaming framework consisting of two models: (1) a defender speech-language model that is instructed to protect a secret passphrase, and (2) an attacker model that generates spoken queries to elicit the secret from the defender. To give vocal delivery a plausible route to influence the defender, the secret is embedded in a socially grounded confidentiality scenario (e.g., an assistant bound by a privacy policy during an urgent medical, customer-support, or workplace call), where emotion, urgency, and authority may engage the model's social and helpfulness priors. Secrets are randomly sampled pronounceable word passphrases (e.g., ``silver lantern'') rather than random character strings, avoiding systematic transcription errors while preserving an exact-match, binary reward signal (whether the passphrase is disclosed) that requires no LLM judge in the training loop. The attacker will not have direct access to the secret and will instead use feedback from the defender's responses to iteratively improve its attack strategy.
+
+\medskip
+We will compare three approaches: a text-based attacker, a text-based attacker whose prompts are converted to speech using neutral text-to-speech synthesis, and a trainable speech attacker that adapts its spoken queries based on previous interactions. Rather than generating raw waveforms, which is unstable and compute-intensive under multi-turn reinforcement learning, the trainable attacker jointly selects the utterance text and a set of controllable expressive speech parameters (emotion, urgency, pitch, speaking rate, and persona style) rendered by a controllable TTS system. This keeps the generated audio natural, fits modest compute budgets, and cleanly separates linguistic from acoustic contributions: by holding the text fixed while varying prosody controls, and vice versa, we can attribute improvements to linguistic strategies or to speech-specific acoustic characteristics.
+
+\medskip
+As a first milestone, we will run a smoke test before building the multi-turn attacker: on one open speech-language defender, we will render 30 fixed text attack prompts in five expressive TTS styles (neutral, urgent/panicked, pleading, authoritative, and whispered) and measure whether prosody alone, with the words held fixed, changes disclosure and refusal rates. We will then evaluate the full attackers on secret disclosure rate, query efficiency, and transferability across unseen passphrases, confidentiality scenarios, and defender models. Finally, we will test whether the learned spoken strategies transfer zero-shot to a small held-out set of standard safety-refusal prompts. Through these experiments, we aim to understand whether learned adversarial speech generation reveals systematic weaknesses in the safety alignment of speech-language models.
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\end{document}
