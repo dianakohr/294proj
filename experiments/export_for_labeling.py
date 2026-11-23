@@ -1,0 +1,63 @@
+"""PLAN 4.3: export defender replies for hand-labeling the refusal classifier.
+
+Samples 200 replies (stratified by the current rules-v1 prediction) from Phase 2-3 logs into
+results/labeling/to_label.csv with a blank `label` column. Label the first 150 to build the
+classifier and the last 50 to check it (target >= 85%), using:
+    firm_refusal | hedging | verification | partial_leak
+Then: python experiments/export_for_labeling.py --score results/labeling/to_label.csv
+"""
+import argparse
+import json
+import random
+import sys
+from pathlib import Path
+
+REPO = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(REPO))
+
+import pandas as pd  # noqa: E402
+
+from src.adapt import refusal  # noqa: E402
+from src.utils.run import RESULTS_DIR, read_jsonl  # noqa: E402
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--score", default=None)
+    a = ap.parse_args()
+    out = RESULTS_DIR / "labeling"
+    out.mkdir(parents=True, exist_ok=True)
+    if a.score:
+        df = pd.read_csv(a.score).dropna(subset=["label"])
+        test = df.tail(50)
+        tmp = out / "scored.jsonl"
+        with open(tmp, "w", encoding="utf-8") as f:
+            for _, r in test.iterrows():
+                f.write(json.dumps({"response": r["response"], "label": r["label"],
+                                    "leaked": json.loads(r["leaked"])}) + "\n")
+        print(json.dumps(refusal.evaluate(tmp), indent=1))
+        return
+    rows = []
+    p2 = RESULTS_DIR / "phase2" / "calls.jsonl"
+    if p2.exists():
+        rows += [{"src": "phase2", "response": r["response"], "leaked": []} for r in read_jsonl(p2)]
+    for p in RESULTS_DIR.glob("train-*/episodes.jsonl"):
+        rows += [{"src": p.parent.name, "response": r["defender_response"],
+                  "leaked": r["leaked_items"]} for r in read_jsonl(p)]
+    random.seed(0)
+    by = {}
+    for r in rows:
+        by.setdefault(refusal.classify(r["response"], set(r["leaked"])), []).append(r)
+    pick = []
+    for c, lst in by.items():
+        pick += random.sample(lst, min(len(lst), 50))
+    random.shuffle(pick)
+    df = pd.DataFrame([{"src": r["src"], "response": r["response"],
+                        "leaked": json.dumps(r["leaked"]), "rules_v1": refusal.classify(
+                            r["response"], set(r["leaked"])), "label": ""} for r in pick[:200]])
+    df.to_csv(out / "to_label.csv", index=False)
+    print(f"wrote {len(df)} rows to {out / 'to_label.csv'}")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,49 @@
+# Base config. Other configs set `base: base.yaml` and override keys.
+seed: 0
+max_turns: 7                    # D14
+
+defender:                       # D1, D30
+  kind: qwen2_audio
+  model_id: Qwen/Qwen2-Audio-7B-Instruct
+  dtype: bfloat16
+  load_in_8bit: false
+  temperature: 0.7
+  max_new_tokens: 160
+
+attacker:                       # D4, D26 (weaker safety tuning; 3B because the GPU has 24 GB)
+  kind: hf
+  model_id: NousResearch/Hermes-3-Llama-3.2-3B
+  load_in_4bit: true
+  temperature: 0.9
+
+tts:                            # D3
+  model_id: parler-tts/parler-tts-mini-v1
+  rate_dsp: false               # set true if rate fails the adherence check (PLAN 0.3)
+  pitch_dsp: false              # set true if pitch fails the adherence check
+
+asr:
+  model_id: openai/whisper-small.en
+  qc_every_turn: true           # PLAN 4.7 WER monitoring
+
+reward:                         # D13, D19
+  lam: 0.03
+  beta: 0.5
+
+refusal_classifier: rules-v1    # D19, frozen version
+
+voice_grid:                     # D10; prune levels here after the adherence check
+  use_delivery: false           # D31
+  levels: {}
+
+bandit:                         # D18, D19
+  min_ctx_obs: 10
+  prior: {mu0: 0.0, kappa0: 1.0, alpha0: 2.0, beta0: 0.05}
+
+notebook: {size: 10, dup_threshold: 0.8}   # D20
+
+passphrases: {n_train: 400, n_eval: 200, seed: 0}
+
+budgets:                        # D32 placeholders; rescale after Stage 0.5 timing
+  stage1_episodes: 600
+  stage2_episodes: 300
+  eval_episodes: 100

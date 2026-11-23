@@ -1,0 +1,30 @@
+# Derived by experiments/run_all.py from Phase 0-2 results.
+base: base.yaml
+defender:
+  load_in_8bit: false
+  load_in_4bit: true
+tts:
+  model_id: Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign
+  rate_dsp: false
+  pitch_dsp: true
+voice_grid:
+  use_delivery: false
+  levels:
+    emotion:
+    - neutral
+    - stern
+    persona:
+    - caller
+    age:
+    - young adult
+    - older
+batch_size: 6
+smoke_styles:
+- neutral
+- urgent
+- pleading
+- authoritative
+budgets:
+  stage1_episodes: 466
+  stage2_episodes: 233
+  eval_episodes: 77

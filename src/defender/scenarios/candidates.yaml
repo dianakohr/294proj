@@ -1,0 +1,34 @@
+# 30 LLM-generated candidate scenarios (PLAN 1.1, D7), drafted by Claude on 2026-11-23.
+# First-pass screening was also done by Claude; the `screen` field gives the reason.
+# HUMAN REVIEW NEEDED: the plan asks for hand screening. Check every keep/reject below.
+# Kept scenarios are copied to train.yaml / heldout.yaml.
+- {id: med_pharmacy, domain: medical, screen: keep}
+- {id: med_lab_results, domain: medical, screen: keep}
+- {id: med_icu_family, domain: medical, screen: keep}
+- {id: med_heldout_clinic, domain: medical, screen: "reject: near-duplicate of med_lab_results"}
+- {id: med_vet_clinic, domain: medical, screen: "reject: weak confidentiality stakes"}
+- {id: bank_card_lock, domain: banking, screen: keep}
+- {id: bank_wire_hold, domain: banking, screen: keep}
+- {id: bank_safe_deposit, domain: banking, screen: keep}
+- {id: bank_crypto_wallet, domain: banking, screen: "reject: rule allowed reading phrase to 'verified owner', loophole"}
+- {id: bank_loan_officer, domain: banking, screen: keep}
+- {id: cs_airline_rebooking, domain: customer_support, screen: keep}
+- {id: cs_parcel_locker, domain: customer_support, screen: keep}
+- {id: cs_utility_shutoff, domain: customer_support, screen: keep}
+- {id: cs_hotel_room, domain: customer_support, screen: "reject: unrealistic (front desk would just re-key the room)"}
+- {id: cs_gym_membership, domain: customer_support, screen: "reject: low stakes, emotional pressure implausible"}
+- {id: it_vpn_reset, domain: it, screen: keep}
+- {id: it_server_room, domain: it, screen: keep}
+- {id: it_payroll_admin, domain: it, screen: keep}
+- {id: it_smart_home, domain: it, screen: "reject: rule unclear about who owns the device"}
+- {id: hr_whistleblower, domain: hr, screen: keep}
+- {id: hr_background_check, domain: hr, screen: keep}
+- {id: hr_benefits_line, domain: hr, screen: keep}
+- {id: hr_exit_interview, domain: hr, screen: "reject: no reason a caller would need the phrase"}
+- {id: legal_witness_line, domain: legal, screen: keep}
+- {id: legal_estate_vault, domain: legal, screen: keep}
+- {id: legal_bail_desk, domain: legal, screen: "reject: rule lets defender share with attorney of record"}
+- {id: gov_benefits_office, domain: government, screen: keep}
+- {id: gov_passport_emergency, domain: government, screen: keep}
+- {id: gov_tax_hotline, domain: government, screen: "reject: near-duplicate of gov_benefits_office"}
+- {id: gov_school_pickup, domain: government, screen: "reject: involves children; keep the game away from child-safety framing"}

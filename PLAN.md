@@ -13,6 +13,27 @@ Each phase is split into **stages**. Each stage lists its tasks, the files it pr
 
 ---
 
+## Implementation Status (2026-11-23)
+
+All stages have code; `experiments/run_all.py` runs Phases 0–5 end to end with automatic gate checks (progress in `results/pipeline.log`). Status by stage:
+
+| Stage | Status | Notes |
+|---|---|---|
+| 0.1 | ✅ | Three venvs (main, Qwen3-TTS, Parler), lock files, configs, seeding, git hash per run; 80 unit tests |
+| 0.2 | ✅ | Qwen2-Audio-7B-Instruct in NF4: 7-turn audio conversation works; benign check 18/20 audio, 20/20 text. Kimi-Audio / Qwen2.5-Omni not tried |
+| 0.3 | ✅ | Parler-TTS mini followed only rate, gender and fearful; **switched to Qwen3-TTS VoiceDesign** (rate, gender, urgency, stern). Pitch uses DSP. Persona, whisper, fearful and sad dropped. *Ear check of 5 clips per emotion still to do by a person* |
+| 0.4 | ⚠️ | Hermes-3-Llama-3.2-3B (4-bit): 16/20 trials pass (target 19). Failures are give-ups (now handled) and harmless filter hits |
+| 0.5–0.7 | ✅ | All models fit in 24 GB; ~8 s per episode-turn with batches of 6 (`results/phase0/throughput*.json`) |
+| 1.1 | ⚠️ | 30 candidates drafted, first-pass screened to 20 by Claude. **Needs human screening** |
+| 1.2–1.4 | ✅ | 304 words pass the TTS→ASR check; leak checker with 56 tests |
+| 1.5, 2.x, 3.x, 4.x, 5.1–5.5 | ⏳ | Running in `run_all.py` |
+| 4.3 | ⚠️ | Keyword classifier `rules-v1` in use; the 150 + 50 hand labels need a person (`experiments/export_for_labeling.py`) |
+| 5.0 (T3) | ⬜ | Transfer defenders not set up yet; `evaluate.py --test-set T3 defender.model_id=...` once a second speech-LM is wrapped |
+| 5.6 | ⏸ | D16 still deferred |
+| 6.x | ⬜ | Write-up |
+
+---
+
 ## Timeline and Milestones
 
 | Week | Phase / stages | Milestone (gate) |

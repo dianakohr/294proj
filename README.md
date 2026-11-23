@@ -53,6 +53,24 @@ experiments/    # configs and run scripts
 results/        # per-run logs, audio, tables, plots (kept local)
 ```
 
+## Setup and Running
+
+Three virtual environments, because the TTS packages pin conflicting `transformers` versions (locks in `requirements*.lock.txt`):
+
+```
+uv venv --python 3.12 .venv       # main: torch cu128, transformers 5.x, defender + attacker + ASR
+uv venv --python 3.12 .venv-qtts  # Qwen3-TTS VoiceDesign worker (qwen-tts)
+uv venv --python 3.12 .venv-tts   # Parler-TTS worker (only for the Parler comparison)
+```
+
+```
+.venv/Scripts/python -m pytest                                  # CPU unit tests
+.venv/Scripts/python experiments/run_all.py --hours 36          # Phases 0-5 end to end, resumable
+.venv/Scripts/python -m src.eval.report                         # regenerate all tables/plots
+```
+
+`run_all.py` runs each step as a subprocess, checks gates G0–G5, writes derived settings to `experiments/configs/main.yaml`, and records progress in `results/pipeline_state.json` and `results/pipeline.log`. Individual steps live in `experiments/` (e.g. `check_defender.py`, `tts_adherence.py`, `smoke_test.py`, `train.py`, `evaluate.py`).
+
 ## Building the Proposal
 
 ```
