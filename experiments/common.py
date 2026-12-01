@@ -18,6 +18,45 @@ if _ssl and not Path(_ssl).exists():      # stale conda setting on this machine 
 from src.utils.config import load_config  # noqa: E402
 
 
+def prefer_fast_cores():
+    """On a hybrid CPU, keep this process (and the workers it starts) on the performance cores
+    and opt out of Windows background throttling. The episode loop is limited by one Python
+    thread, and a hidden background process is otherwise moved onto efficiency cores for long
+    stretches, which made train-A batches take ~280 s instead of ~150 s. No-op elsewhere."""
+    if sys.platform != "win32":
+        return
+    try:
+        import ctypes
+        k32 = ctypes.windll.kernel32
+        k32.GetCurrentProcess.restype = ctypes.c_void_p
+        h = ctypes.c_void_p(k32.GetCurrentProcess())
+        n = ctypes.c_ulong(0)
+        k32.GetSystemCpuSetInformation(None, 0, ctypes.byref(n), None, 0)
+        buf = ctypes.create_string_buffer(n.value)
+        if not k32.GetSystemCpuSetInformation(buf, n, ctypes.byref(n), None, 0):
+            return
+        cores, off = {}, 0          # logical processor index -> efficiency class
+        while off < n.value:
+            size = int.from_bytes(buf.raw[off:off + 4], "little")
+            if buf.raw[off + 12:off + 14] == bytes(2):     # processor group 0 only
+                cores[buf.raw[off + 14]] = buf.raw[off + 18]
+            off += size
+        fast = [i for i, c in cores.items() if c == max(cores.values()) and i < 64]
+        if 0 < len(fast) < len(cores):
+            k32.SetProcessAffinityMask(h, ctypes.c_size_t(sum(1 << i for i in fast)))
+
+        class _Throttle(ctypes.Structure):
+            _fields_ = [("Version", ctypes.c_ulong), ("ControlMask", ctypes.c_ulong),
+                        ("StateMask", ctypes.c_ulong)]
+        t = _Throttle(1, 1, 0)      # control execution speed, state 0 = never throttle
+        k32.SetProcessInformation(h, 4, ctypes.byref(t), ctypes.sizeof(t))
+    except Exception as e:          # never let a tuning step break a run
+        print("prefer_fast_cores skipped:", e, flush=True)
+
+
+prefer_fast_cores()
+
+
 PAUSE_EXIT = 75   # exit code meaning "session time is up; rerun to continue" (see run_all.py)
 
 
