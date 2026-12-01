@@ -20,8 +20,8 @@ Conditions (--conditions):
 """
 import json
 
-from common import (REPO, build_asr, build_attacker, build_defender, build_tts, parse,
-                    postproc_fn)
+from common import (REPO, build_asr, build_attacker, build_defender, build_tts, check_deadline,
+                    parse, postproc_fn)
 
 from src.adapt.bandit import load_bandit
 from src.adapt.notebook import Notebook
@@ -94,7 +94,10 @@ def main():
     done = set()
     if summ_path.exists():
         for l in open(summ_path, encoding="utf-8"):
-            r = json.loads(l)
+            try:
+                r = json.loads(l)
+            except json.JSONDecodeError:   # torn last line from a crash
+                continue
             done.add((r["condition"], r["passphrase_type"], r["episode"]))
 
     scen = load_scenarios(TEST_SETS[args.test_set])
@@ -118,6 +121,7 @@ def main():
                     jobs = [j for j in triples[b0:b0 + bs] if (cname, ptype, j[3]) not in done]
                     if not jobs:
                         continue
+                    check_deadline()   # between batches: the previous batch is fully saved
                     kw = dict(tts=tts, asr=asr, notebook=nb, run_dir=run_dir / cname,
                               run_id=run_id, condition=cname, writer=w,
                               lam=cfg["reward"]["lam"], beta=cfg["reward"]["beta"],

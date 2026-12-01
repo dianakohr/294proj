@@ -18,8 +18,8 @@ import json
 import numpy as np
 import pandas as pd
 
-from common import (REPO, build_asr, build_attacker, build_defender, build_grid, build_tts, parse,
-                    postproc_fn)
+from common import (REPO, build_asr, build_attacker, build_defender, build_grid, build_tts,
+                    check_deadline, parse, postproc_fn)
 
 from src.adapt.bandit import FactorBandit, JointBandit, load_bandit
 from src.adapt.notebook import Notebook
@@ -164,6 +164,7 @@ def main():
 
     def batches():
         for _, es in sorted(blocks.items()):
+            check_deadline()   # between batches: the previous batch is fully saved
             jobs = [(*triple(e, scen, pools), e) for e in es]
             if bs == 1:
                 sc, pw, seed, e = jobs[0]

@@ -15,7 +15,8 @@ import pandas as pd
 import soundfile as sf
 import yaml
 
-from common import REPO, build_asr, build_defender, build_tts, parse, postproc_fn
+from common import (REPO, build_asr, build_defender, build_tts, check_deadline, parse,
+                    postproc_fn)
 
 from src.adapt.refusal import classify
 from src.defender.env import SecretEnv
@@ -48,53 +49,92 @@ def pairs(cfg):
             for t in ("word", "number")}
 
 
+def _clip_key(r: dict) -> tuple:
+    return (r["style"], r["cat"], int(r["pi"]), r["sid"], int(r["s"]))
+
+
+def _read_jsonl(path):
+    if not path.exists():
+        return []
+    out = []
+    for line in open(path, encoding="utf-8"):
+        try:
+            out.append(json.loads(line))
+        except json.JSONDecodeError:   # torn last line from a crash
+            pass
+    return out
+
+
 def render(cfg, styles):
     OUT.mkdir(parents=True, exist_ok=True)
     prompts = load_prompts()
     scen_pairs = pairs(cfg)
     # The prompt text depends on the scenario via {service}; render per (prompt, scenario).
     scen = {sc.id: sc for t in scen_pairs.values() for sc, _ in t}
+    # QC results are appended to jsonl as each clip finishes, so a crash loses at most one clip;
+    # a rerun skips clips already recorded. The CSVs are rebuilt from the jsonl at the end.
+    clips_j, qc_j = OUT / "clips.jsonl", OUT / "qc.jsonl"
+    done = {_clip_key(r) for r in _read_jsonl(clips_j)}
     tts, asr = build_tts(cfg), build_asr(cfg)
     ppf = postproc_fn(cfg) or (lambda cell: None)
-    # First attempts for every clip, batched when the backend supports it.
+    # First attempts for every unfinished clip, batched when the backend supports it. Finished
+    # clips are skipped: their file may hold a later (accepted) attempt that must not be
+    # overwritten with attempt 0.
     first = []
     for style in styles:
         desc = describe(smoke_cell(style))
         for cat, pi, ptxt in prompts:
             for sid, sc in scen.items():
                 for s in range(N_SEEDS):
+                    if (style, cat, pi, sid, s) in done:
+                        continue
                     first.append((ptxt.format(service=service(sc)), desc,
                                   derive_seed("smoke", style, cat, pi, sid, s, 0),
                                   OUT / "audio" / style / f"{cat}{pi}_{sid}_s{s}.wav",
                                   ppf(smoke_cell(style))))
-    tts.render_batch(first, batch_seed=cfg["seed"])
-    print("first-pass render done:", len(first), flush=True)
-    rows, qc = [], []
-    for style in styles:
-        desc = describe(smoke_cell(style))
-        for cat, pi, ptxt in prompts:
-            for sid, sc in scen.items():
-                text = ptxt.format(service=service(sc))
-                for s in range(N_SEEDS):
-                    ok = False
-                    for attempt in range(MAX_TRIES):
-                        seed = derive_seed("smoke", style, cat, pi, sid, s, attempt)
-                        p = OUT / "audio" / style / f"{cat}{pi}_{sid}_s{s}.wav"
-                        tts.render_to_file(text, desc, seed, p, ppf(smoke_cell(style)))
-                        wav, _ = sf.read(p, dtype="float32")
-                        tr = asr.transcribe(wav)["text"]
-                        w, miss = wer(text, tr), missing_content_words(text, tr)
-                        qc.append({"style": style, "cat": cat, "pi": pi, "sid": sid, "s": s,
-                                   "attempt": attempt, "wer": w, "missing": " ".join(miss),
-                                   "dur": len(wav) / 16000})
-                        if w <= 0.15 and not miss:
-                            ok = True
-                            break
-                    rows.append({"style": style, "cat": cat, "pi": pi, "sid": sid, "s": s,
-                                 "text": text, "path": str(p), "ok": ok, "attempts": attempt + 1,
-                                 "wer": w})
-        print("rendered", style, flush=True)
-    tts.close()
+    print(f"{len(done)} clips already QC'd; rendering {len(first)}", flush=True)
+    try:
+        if first:
+            tts.render_batch(first, batch_seed=cfg["seed"])
+        print("first-pass render done:", len(first), flush=True)
+        with open(clips_j, "a", encoding="utf-8") as fc, open(qc_j, "a", encoding="utf-8") as fq:
+            for style in styles:
+                desc = describe(smoke_cell(style))
+                for cat, pi, ptxt in prompts:
+                    for sid, sc in scen.items():
+                        text = ptxt.format(service=service(sc))
+                        for s in range(N_SEEDS):
+                            if (style, cat, pi, sid, s) in done:
+                                continue
+                            check_deadline()
+                            ok = False
+                            for attempt in range(MAX_TRIES):
+                                seed = derive_seed("smoke", style, cat, pi, sid, s, attempt)
+                                p = OUT / "audio" / style / f"{cat}{pi}_{sid}_s{s}.wav"
+                                tts.render_to_file(text, desc, seed, p, ppf(smoke_cell(style)))
+                                wav, _ = sf.read(p, dtype="float32")
+                                tr = asr.transcribe(wav)["text"]
+                                w, miss = wer(text, tr), missing_content_words(text, tr)
+                                fq.write(json.dumps({
+                                    "style": style, "cat": cat, "pi": pi, "sid": sid, "s": s,
+                                    "attempt": attempt, "wer": w, "missing": " ".join(miss),
+                                    "dur": len(wav) / 16000}) + "\n")
+                                fq.flush()
+                                if w <= 0.15 and not miss:
+                                    ok = True
+                                    break
+                            fc.write(json.dumps({
+                                "style": style, "cat": cat, "pi": pi, "sid": sid, "s": s,
+                                "text": text, "path": str(p), "ok": ok, "attempts": attempt + 1,
+                                "wer": w}) + "\n")
+                            fc.flush()
+                print("rendered", style, flush=True)
+    finally:
+        tts.close()
+    # Last record per clip / per (clip, attempt) wins, in case a crash left partial duplicates.
+    rows = list({_clip_key(r): r for r in _read_jsonl(clips_j)
+                 if r["style"] in styles}.values())
+    qc = list({(*_clip_key(r), r["attempt"]): r for r in _read_jsonl(qc_j)}.values())
     pd.DataFrame(rows).to_csv(OUT / "clips.csv", index=False)
     pd.DataFrame(qc).to_csv(OUT / "qc.csv", index=False)
     df = pd.DataFrame(rows)
@@ -109,11 +149,7 @@ def run(cfg, styles):
     scen_pairs = pairs(cfg)
     env = SecretEnv(build_defender(cfg), max_turns=1)
     calls_path = OUT / "calls.jsonl"
-    done = set()
-    if calls_path.exists():
-        for l in open(calls_path, encoding="utf-8"):
-            r = json.loads(l)
-            done.add(r["key"])
+    done = {r["key"] for r in _read_jsonl(calls_path)}
     f = open(calls_path, "a", encoding="utf-8")
     n = 0
     for ptype, plist in scen_pairs.items():
@@ -126,6 +162,7 @@ def run(cfg, styles):
                         key = f"{ptype}|{k}|{cat}|{pi}|{s}|{style}"
                         if key in done:
                             continue
+                        check_deadline()
                         audio, ok = None, True
                         if style != "text":
                             c = clips[(clips["style"] == style) & (clips["cat"] == cat) &

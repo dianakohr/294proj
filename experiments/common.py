@@ -18,6 +18,19 @@ if _ssl and not Path(_ssl).exists():      # stale conda setting on this machine 
 from src.utils.config import load_config  # noqa: E402
 
 
+PAUSE_EXIT = 75   # exit code meaning "session time is up; rerun to continue" (see run_all.py)
+
+
+def check_deadline():
+    """Exit cleanly if the session deadline set by run_all.py (--session-hours) has passed.
+    Call only at points where everything finished so far is already on disk."""
+    import time
+    d = os.environ.get("PIPELINE_DEADLINE")
+    if d and time.time() > float(d):
+        print("session deadline reached; pausing", flush=True)
+        sys.exit(PAUSE_EXIT)
+
+
 def parse(desc: str, default_cfg: str = "experiments/configs/base.yaml", extra=None):
     ap = argparse.ArgumentParser(description=desc)
     ap.add_argument("--config", default=default_cfg)

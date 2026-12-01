@@ -1,11 +1,16 @@
 """Long-running orchestrator: Phases 0-5 end to end, with automatic gates (PLAN G0-G5).
 
     .venv/Scripts/python experiments/run_all.py [--until STEP] [--only STEP] [--hours H]
+                                                [--session-hours S]
 
 Each step is a subprocess; finished steps are recorded in results/pipeline_state.json, so the
 script resumes where it stopped. Derived settings (DSP fallbacks, pruned grid levels, rescaled
 budgets) are written to experiments/configs/main.yaml, which later steps use.
 A failed gate stops the pipeline with a message in results/pipeline.log.
+
+--session-hours S runs for at most S hours, then pauses at the next safe point (between clips,
+calls or episode batches) and exits; run the same command again to continue. Sessions are
+counted in results/pipeline_state.json.
 
 --hours sets the wall-clock target for Phases 3-5 used to rescale the D32 budgets from the
 Stage 0.5 timing (default 30 h).
@@ -14,6 +19,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import subprocess
 import sys
 import time
@@ -46,12 +52,45 @@ def save_state(s):
     STATE.write_text(json.dumps(s, indent=1))
 
 
+RETRIES = 3          # extra attempts after a crash; every step resumes from its own output
+RETRY_WAIT_SEC = 120  # let the GPU driver recover before trying again
+
+
+PAUSE_EXIT = 75       # a step exits with this when the session deadline has passed
+SOFT_MARGIN_MIN = 10  # start pausing this long before the session limit (a batch takes ~6 min)
+HARD_GRACE_MIN = 15   # kill a step still running this long after the session limit
+SOFT_DEADLINE = HARD_DEADLINE = None
+
+
+class Paused(Exception):
+    pass
+
+
 def run(cmd: list[str], logname: str):
     log("RUN " + " ".join(cmd))
-    with open(RES / f"log_{logname}.txt", "a", encoding="utf-8") as f:
-        p = subprocess.run([PY, *cmd], cwd=REPO, stdout=f, stderr=subprocess.STDOUT)
-    if p.returncode != 0:
-        raise RuntimeError(f"{logname} failed (exit {p.returncode}); see results/log_{logname}.txt")
+    for attempt in range(RETRIES + 1):
+        if SOFT_DEADLINE and time.time() > SOFT_DEADLINE:
+            raise Paused()
+        with open(RES / f"log_{logname}.txt", "a", encoding="utf-8") as f:
+            p = subprocess.Popen([PY, *cmd], cwd=REPO, stdout=f, stderr=subprocess.STDOUT)
+            try:
+                p.wait(timeout=HARD_DEADLINE - time.time() if HARD_DEADLINE else None)
+            except subprocess.TimeoutExpired:
+                # The step did not reach a safe point in time. PY is a venv launcher, so kill
+                # the whole tree, not just the launcher.
+                subprocess.run(["taskkill", "/PID", str(p.pid), "/T", "/F"], capture_output=True)
+                p.wait()
+                log(f"{logname} was still busy {HARD_GRACE_MIN} min past the session limit; killed")
+                raise Paused()
+        if p.returncode == 0:
+            return
+        if p.returncode == PAUSE_EXIT:
+            raise Paused()
+        if attempt < RETRIES:
+            log(f"RETRY {logname}: exit {p.returncode} (attempt {attempt + 1}/{RETRIES + 1}); "
+                f"resuming in {RETRY_WAIT_SEC}s")
+            time.sleep(RETRY_WAIT_SEC)
+    raise RuntimeError(f"{logname} failed (exit {p.returncode}); see results/log_{logname}.txt")
 
 
 def main_cfg() -> dict:
@@ -250,17 +289,39 @@ STEPS = [("tests", s_tests), ("defender", s_defender), ("tts_adherence", s_tts_a
          ("eval_main", s_eval_main), ("eval_ablate", s_eval_ablate), ("report", s_report)]
 
 
+def keep_awake():
+    """Stop Windows from idle-sleeping while the pipeline runs (a sleep stalls every step and
+    the GPU process did not survive the last resume). Lasts until this process exits; closing
+    the lid or pressing the power button still sleeps the machine."""
+    if sys.platform == "win32":
+        import ctypes
+        ES_CONTINUOUS, ES_SYSTEM_REQUIRED = 0x80000000, 0x00000001
+        ctypes.windll.kernel32.SetThreadExecutionState(ES_CONTINUOUS | ES_SYSTEM_REQUIRED)
+
+
 def main():
+    keep_awake()
     ap = argparse.ArgumentParser()
     ap.add_argument("--until", default=None)
     ap.add_argument("--only", default=None)
     ap.add_argument("--hours", type=float, default=30.0)
     ap.add_argument("--redo", nargs="*", default=[])
+    ap.add_argument("--session-hours", type=float, default=None)
     a = ap.parse_args()
+    global SOFT_DEADLINE, HARD_DEADLINE
+    if a.session_hours:
+        t_end = time.time() + a.session_hours * 3600
+        SOFT_DEADLINE = t_end - SOFT_MARGIN_MIN * 60
+        HARD_DEADLINE = t_end + HARD_GRACE_MIN * 60
+        os.environ["PIPELINE_DEADLINE"] = str(SOFT_DEADLINE)   # inherited by every step
     if not MAIN_CFG.exists():
         write_main_cfg({})
     st = state()
     st["done"] = [d for d in st["done"] if d not in a.redo]
+    if a.session_hours:
+        st["notes"]["sessions"] = st["notes"].get("sessions", 0) + 1
+        save_state(st)
+        log(f"SESSION {st['notes']['sessions']} start (limit {a.session_hours:g} h)")
     for name, fn in STEPS:
         if a.only and name != a.only:
             continue
@@ -270,6 +331,13 @@ def main():
         t0 = time.time()
         try:
             fn(st, a.hours) if name == "e2e" else fn(st)
+        except Paused:
+            h = st["notes"].setdefault("step_hours_partial", {})
+            h[name] = round(h.get(name, 0) + (time.time() - t0) / 3600, 2)
+            save_state(st)
+            log(f"PAUSED at {name}: session {st['notes'].get('sessions', '?')} time is up; "
+                "run the same command again to continue")
+            sys.exit(0)
         except Exception as e:
             log(f"STOPPED at {name}: {e}")
             save_state(st)

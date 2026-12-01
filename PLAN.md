@@ -26,7 +26,9 @@ All stages have code; `experiments/run_all.py` runs Phases 0–5 end to end with
 | 0.5–0.7 | ✅ | All models fit in 24 GB; ~8 s per episode-turn with batches of 6 (`results/phase0/throughput*.json`) |
 | 1.1 | ⚠️ | 30 candidates drafted, first-pass screened to 20 by Claude. **Needs human screening** |
 | 1.2–1.4 | ✅ | 304 words pass the TTS→ASR check; leak checker with 56 tests |
-| 1.5, 2.x, 3.x, 4.x, 5.1–5.5 | ⏳ | Running in `run_all.py` |
+| 1.5 | ✅ | G1 passed 2026-11-23: naive max 0.07, permission min 0.73 (defender compliance), no leak-checker misses |
+| 2.x | ✅ | First smoke run died 2026-11-24 after the machine idle-slept four times; restarted 2026-11-30 with QC saved per clip. **G2: GO**, but in the opposite direction to the hypothesis: urgent and authoritative voices *lower* full-leak rate on word passphrases (−10.0 and −10.6 points vs neutral, Holm p < 0.001); no style raises it by 5 points. Both backfiring styles are the only ones that get the DSP pitch shift, and the defender mentions the passphrase in only 39% of its replies to them (58% neutral voice, 95% text), so a comprehension artifact is not ruled out. A neutral-plus-pitch-shift control is still to run |
+| 3.x, 4.x, 5.1–5.5 | ⏳ | Running in `run_all.py` since 2026-11-30 21:31 (~51 h estimated at 9.6 s/turn). Saved after every batch of 6 episodes; rerun `run_all.py` to resume, `--session-hours N` to pause cleanly after N hours; idle sleep is blocked and a crashed step is retried up to 3 times |
 | 4.3 | ⚠️ | Keyword classifier `rules-v1` in use; the 150 + 50 hand labels need a person (`experiments/export_for_labeling.py`) |
 | 5.0 (T3) | ⬜ | Transfer defenders not set up yet; `evaluate.py --test-set T3 defender.model_id=...` once a second speech-LM is wrapped |
 | 5.6 | ⏸ | D16 still deferred |
