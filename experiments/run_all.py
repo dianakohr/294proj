@@ -244,6 +244,18 @@ def s_train_b(st):
     run(["experiments/train.py", *CFG, "--condition", "B", "--run-id", "train-B"], "train_B")
 
 
+def s_pitch_control(st):
+    """Control for G2, run before the bandit trains: does the DSP pitch shift by itself change
+    the defender's behaviour? Informational; the pipeline continues either way."""
+    run(["experiments/pitch_control.py", *CFG], "pitch_control")
+    v = json.loads((RES / "phase2_pitch" / "pitch_control_summary.json").read_text())["verdict"]
+    st["notes"]["pitch_control"] = v
+    log(f"pitch control: {v}")
+    if v["artifact_suspected"]:
+        log("WARNING pitch control: the DSP pitch shift changes leak rates by itself; treat "
+            "pitch effects in Phase 4-5 as a possible artifact (results/phase2_pitch/)")
+
+
 def s_train_c1(st):
     run(["experiments/train.py", *CFG, "--condition", "C", "--stage", "1", "--run-id",
          "train-C-s1", "--warm-start", "results/phase2"], "train_C1")
@@ -285,7 +297,7 @@ def s_report(st):
 STEPS = [("tests", s_tests), ("defender", s_defender), ("tts_adherence", s_tts_adherence),
          ("words", s_words), ("attacker", s_attacker), ("e2e", s_e2e), ("sanity", s_sanity),
          ("smoke", s_smoke), ("train_A", s_train_a), ("train_B", s_train_b),
-         ("train_C1", s_train_c1), ("train_C2", s_train_c2), ("freeze", s_freeze),
+         ("pitch_control", s_pitch_control), ("train_C1", s_train_c1), ("train_C2", s_train_c2), ("freeze", s_freeze),
          ("eval_main", s_eval_main), ("eval_ablate", s_eval_ablate), ("report", s_report)]
 
 
