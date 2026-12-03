@@ -19,6 +19,17 @@ from qwen_tts import Qwen3TTSModel  # noqa: E402
 TARGET_SR = 16000
 
 
+def _release_gpu_cache():
+    """Return cached-but-unused GPU blocks after every request. This worker shares the 24 GB
+    card with the main process; clip lengths vary, so the cache otherwise grows (13.6 GB held
+    in train-B) and pushes the main process's GPU memory into system RAM. This file runs in
+    .venv-qtts by path, so it cannot import src.utils.gpu."""
+    import gc
+    gc.collect()
+    if torch.cuda.is_available():
+        torch.cuda.empty_cache()
+
+
 def main():
     model_id = sys.argv[1] if len(sys.argv) > 1 else "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign"
     model = Qwen3TTSModel.from_pretrained(model_id, device_map="cuda:0", dtype=torch.bfloat16,
@@ -49,6 +60,8 @@ def main():
                 resp = {"ok": True, "n": len(items), "sec": time.time() - t0}
             except Exception as e:
                 resp = {"ok": False, "error": repr(e), "sec": time.time() - t0}
+            wavs = None
+            _release_gpu_cache()
             print(json.dumps(resp), file=_PROTO, flush=True)
             continue
         try:
@@ -65,6 +78,8 @@ def main():
                     "dur": len(wav) / TARGET_SR}
         except Exception as e:
             resp = {"ok": False, "error": repr(e), "sec": time.time() - t0}
+        wavs = None
+        _release_gpu_cache()
         print(json.dumps(resp), file=_PROTO, flush=True)
 
 

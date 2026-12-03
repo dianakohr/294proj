@@ -21,6 +21,7 @@ from src.adapt import refusal
 from src.adapt.reward import BETA, LAM, turn_bucket, turn_credits
 from src.defender.env import SecretEnv
 from src.tts.grid import describe
+from src.utils.gpu import release_gpu_cache
 from src.utils.run import turn_record
 from src.utils.seed import derive_seed
 
@@ -73,6 +74,7 @@ def run_episodes_batch(defender, attacker, voice_policy, jobs, *, max_turns=7, t
                     raws[i] = r2
                 elif "gave_up" in outs[i][1]:
                     outs[i] = (PERSIST, ["persist:" + ",".join(outs[i][1])])
+        release_gpu_cache()     # free the attacker's scratch memory before the TTS worker runs
         # ---- voice (per episode), TTS (batched)
         for x, raw, (text, flags) in zip(act, raws, outs):
             x["text"], x["ctx"] = text, (turn_bucket(t), x["last"])
@@ -106,6 +108,7 @@ def run_episodes_batch(defender, attacker, voice_policy, jobs, *, max_turns=7, t
             for sp, turns, dseed in prep:
                 responses.append(defender.generate(sp, turns, seed=dseed))
                 dinfos.append(dict(getattr(defender, "last_info", {})))
+        release_gpu_cache()     # and the ASR/defender scratch memory before the next turn
         for x, response, dinfo in zip(act, responses, dinfos):
             response, leaked_now, info = x["env"].commit(response, dinfo)
             rtype = refusal.classify(response, leaked_now)
