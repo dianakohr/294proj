@@ -122,7 +122,8 @@ def main():
                     if not jobs:
                         continue
                     check_deadline()   # between batches: the previous batch is fully saved
-                    kw = dict(tts=tts, asr=asr, notebook=nb, run_dir=run_dir / cname,
+                    # ':' (oat:pitch, ga:female:older) is not allowed in Windows paths
+                    kw = dict(tts=tts, asr=asr, notebook=nb, run_dir=run_dir / cname.replace(":", "_"),
                               run_id=run_id, condition=cname, writer=w,
                               lam=cfg["reward"]["lam"], beta=cfg["reward"]["beta"],
                               postproc_fn=pp, learn=False,
