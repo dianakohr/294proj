@@ -50,7 +50,7 @@ src/
   adapt/        # voice bandit, refusal classifier, strategy notebook
   eval/         # metrics, ablations, transfer and safety-refusal evaluation
 experiments/    # configs and run scripts
-results/        # per-run logs, audio, tables, plots (kept local)
+results/        # per-run logs, tables, plots (audio, TTS cache and oversized logs kept local)
 ```
 
 ## Setup and Running
