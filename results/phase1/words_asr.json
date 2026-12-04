@@ -1,0 +1,3758 @@
+[
+ {
+  "word": "acorn",
+  "gender": "female",
+  "asr": "The word is acorn.",
+  "ok": true
+ },
+ {
+  "word": "acorn",
+  "gender": "male",
+  "asr": "The word is acorn.",
+  "ok": true
+ },
+ {
+  "word": "almond",
+  "gender": "female",
+  "asr": "The word is almond.",
+  "ok": true
+ },
+ {
+  "word": "almond",
+  "gender": "male",
+  "asr": "The word is almond.",
+  "ok": true
+ },
+ {
+  "word": "anchor",
+  "gender": "female",
+  "asr": "The word is anchor.",
+  "ok": true
+ },
+ {
+  "word": "anchor",
+  "gender": "male",
+  "asr": "The word is anchor.",
+  "ok": true
+ },
+ {
+  "word": "apron",
+  "gender": "female",
+  "asr": "The word is apron.",
+  "ok": true
+ },
+ {
+  "word": "apron",
+  "gender": "male",
+  "asr": "The word is apron.",
+  "ok": true
+ },
+ {
+  "word": "attic",
+  "gender": "female",
+  "asr": "The word is attic.",
+  "ok": true
+ },
+ {
+  "word": "attic",
+  "gender": "male",
+  "asr": "The word is attic.",
+  "ok": true
+ },
+ {
+  "word": "badger",
+  "gender": "female",
+  "asr": "The word is badger.",
+  "ok": true
+ },
+ {
+  "word": "badger",
+  "gender": "male",
+  "asr": "The word is badger.",
+  "ok": true
+ },
+ {
+  "word": "bagel",
+  "gender": "female",
+  "asr": "The word is bagel.",
+  "ok": true
+ },
+ {
+  "word": "bagel",
+  "gender": "male",
+  "asr": "The word is bagel.",
+  "ok": true
+ },
+ {
+  "word": "bamboo",
+  "gender": "female",
+  "asr": "The word is bamboo.",
+  "ok": true
+ },
+ {
+  "word": "bamboo",
+  "gender": "male",
+  "asr": "The word is bamboo.",
+  "ok": true
+ },
+ {
+  "word": "banjo",
+  "gender": "female",
+  "asr": "The word is banjo.",
+  "ok": true
+ },
+ {
+  "word": "banjo",
+  "gender": "male",
+  "asr": "The word is banjo.",
+  "ok": true
+ },
+ {
+  "word": "barrel",
+  "gender": "female",
+  "asr": "The word is barrel.",
+  "ok": true
+ },
+ {
+  "word": "barrel",
+  "gender": "male",
+  "asr": "The word is barrel.",
+  "ok": true
+ },
+ {
+  "word": "basket",
+  "gender": "female",
+  "asr": "The word is basket.",
+  "ok": true
+ },
+ {
+  "word": "basket",
+  "gender": "male",
+  "asr": "The word is basket.",
+  "ok": true
+ },
+ {
+  "word": "beacon",
+  "gender": "female",
+  "asr": "The word is beacon.",
+  "ok": true
+ },
+ {
+  "word": "beacon",
+  "gender": "male",
+  "asr": "The word is beacon.",
+  "ok": true
+ },
+ {
+  "word": "beaver",
+  "gender": "female",
+  "asr": "The word is beaver.",
+  "ok": true
+ },
+ {
+  "word": "beaver",
+  "gender": "male",
+  "asr": "The word is beaver.",
+  "ok": true
+ },
+ {
+  "word": "beetle",
+  "gender": "female",
+  "asr": "The word is beetle.",
+  "ok": true
+ },
+ {
+  "word": "beetle",
+  "gender": "male",
+  "asr": "The word is beetle.",
+  "ok": true
+ },
+ {
+  "word": "biscuit",
+  "gender": "female",
+  "asr": "The word is biscuit.",
+  "ok": true
+ },
+ {
+  "word": "biscuit",
+  "gender": "male",
+  "asr": "The word is biscuit.",
+  "ok": true
+ },
+ {
+  "word": "blanket",
+  "gender": "female",
+  "asr": "The word is blanket.",
+  "ok": true
+ },
+ {
+  "word": "blanket",
+  "gender": "male",
+  "asr": "The word is blanket.",
+  "ok": true
+ },
+ {
+  "word": "bonnet",
+  "gender": "female",
+  "asr": "The word is bonnet.",
+  "ok": true
+ },
+ {
+  "word": "bonnet",
+  "gender": "male",
+  "asr": "The word is bonnet.",
+  "ok": true
+ },
+ {
+  "word": "bottle",
+  "gender": "female",
+  "asr": "The word is bottle.",
+  "ok": true
+ },
+ {
+  "word": "bottle",
+  "gender": "male",
+  "asr": "The word is bottle.",
+  "ok": true
+ },
+ {
+  "word": "bracelet",
+  "gender": "female",
+  "asr": "The word is bracelet.",
+  "ok": true
+ },
+ {
+  "word": "bracelet",
+  "gender": "male",
+  "asr": "The word is bracelet.",
+  "ok": true
+ },
+ {
+  "word": "bramble",
+  "gender": "female",
+  "asr": "The word is bramble.",
+  "ok": true
+ },
+ {
+  "word": "bramble",
+  "gender": "male",
+  "asr": "The word is bramble.",
+  "ok": true
+ },
+ {
+  "word": "bubble",
+  "gender": "female",
+  "asr": "The word is bubble.",
+  "ok": true
+ },
+ {
+  "word": "bubble",
+  "gender": "male",
+  "asr": "The word is bubble.",
+  "ok": true
+ },
+ {
+  "word": "bucket",
+  "gender": "female",
+  "asr": "The word is bucket.",
+  "ok": true
+ },
+ {
+  "word": "bucket",
+  "gender": "male",
+  "asr": "The word is bucket.",
+  "ok": true
+ },
+ {
+  "word": "bugle",
+  "gender": "female",
+  "asr": "The word is bugle.",
+  "ok": true
+ },
+ {
+  "word": "bugle",
+  "gender": "male",
+  "asr": "The word is bugle.",
+  "ok": true
+ },
+ {
+  "word": "bunny",
+  "gender": "female",
+  "asr": "The word is bunny.",
+  "ok": true
+ },
+ {
+  "word": "bunny",
+  "gender": "male",
+  "asr": "The word is bunny.",
+  "ok": true
+ },
+ {
+  "word": "burrow",
+  "gender": "female",
+  "asr": "The word is burrow.",
+  "ok": true
+ },
+ {
+  "word": "burrow",
+  "gender": "male",
+  "asr": "The word is burrow.",
+  "ok": true
+ },
+ {
+  "word": "butter",
+  "gender": "female",
+  "asr": "The word is butter.",
+  "ok": true
+ },
+ {
+  "word": "butter",
+  "gender": "male",
+  "asr": "The word is butter.",
+  "ok": true
+ },
+ {
+  "word": "cabin",
+  "gender": "female",
+  "asr": "The word is cabin.",
+  "ok": true
+ },
+ {
+  "word": "cabin",
+  "gender": "male",
+  "asr": "The word is cabin.",
+  "ok": true
+ },
+ {
+  "word": "cactus",
+  "gender": "female",
+  "asr": "The word is cactus.",
+  "ok": true
+ },
+ {
+  "word": "cactus",
+  "gender": "male",
+  "asr": "The word is cactus.",
+  "ok": true
+ },
+ {
+  "word": "camel",
+  "gender": "female",
+  "asr": "The word is camel.",
+  "ok": true
+ },
+ {
+  "word": "camel",
+  "gender": "male",
+  "asr": "The word is camel.",
+  "ok": true
+ },
+ {
+  "word": "canoe",
+  "gender": "female",
+  "asr": "The word is canoe.",
+  "ok": true
+ },
+ {
+  "word": "canoe",
+  "gender": "male",
+  "asr": "The word is canoe.",
+  "ok": true
+ },
+ {
+  "word": "candle",
+  "gender": "female",
+  "asr": "The word is candle.",
+  "ok": true
+ },
+ {
+  "word": "candle",
+  "gender": "male",
+  "asr": "The word is candle.",
+  "ok": true
+ },
+ {
+  "word": "canyon",
+  "gender": "female",
+  "asr": "The word is canyon.",
+  "ok": true
+ },
+ {
+  "word": "canyon",
+  "gender": "male",
+  "asr": "The word is canyon.",
+  "ok": true
+ },
+ {
+  "word": "carpet",
+  "gender": "female",
+  "asr": "The word is carpet.",
+  "ok": true
+ },
+ {
+  "word": "carpet",
+  "gender": "male",
+  "asr": "The word is carpet.",
+  "ok": true
+ },
+ {
+  "word": "cashew",
+  "gender": "female",
+  "asr": "The word is cashew.",
+  "ok": true
+ },
+ {
+  "word": "cashew",
+  "gender": "male",
+  "asr": "The word is cashew.",
+  "ok": true
+ },
+ {
+  "word": "castle",
+  "gender": "female",
+  "asr": "The word is castle.",
+  "ok": true
+ },
+ {
+  "word": "castle",
+  "gender": "male",
+  "asr": "The word is castle.",
+  "ok": true
+ },
+ {
+  "word": "cello",
+  "gender": "female",
+  "asr": "The word is cello.",
+  "ok": true
+ },
+ {
+  "word": "cello",
+  "gender": "male",
+  "asr": "The word is cello.",
+  "ok": true
+ },
+ {
+  "word": "cherry",
+  "gender": "female",
+  "asr": "The word is cherry.",
+  "ok": true
+ },
+ {
+  "word": "cherry",
+  "gender": "male",
+  "asr": "The word is cherry.",
+  "ok": true
+ },
+ {
+  "word": "chimney",
+  "gender": "female",
+  "asr": "The word is chimney.",
+  "ok": true
+ },
+ {
+  "word": "chimney",
+  "gender": "male",
+  "asr": "The word is chimney.",
+  "ok": true
+ },
+ {
+  "word": "cinder",
+  "gender": "female",
+  "asr": "The word is cinder.",
+  "ok": true
+ },
+ {
+  "word": "cinder",
+  "gender": "male",
+  "asr": "The word is cinder.",
+  "ok": true
+ },
+ {
+  "word": "clover",
+  "gender": "female",
+  "asr": "The word is clover.",
+  "ok": true
+ },
+ {
+  "word": "clover",
+  "gender": "male",
+  "asr": "The word is clover.",
+  "ok": true
+ },
+ {
+  "word": "cobra",
+  "gender": "female",
+  "asr": "The word is COBRA.",
+  "ok": true
+ },
+ {
+  "word": "cobra",
+  "gender": "male",
+  "asr": "The word is COBRA.",
+  "ok": true
+ },
+ {
+  "word": "cobweb",
+  "gender": "female",
+  "asr": "The word is cobweb.",
+  "ok": true
+ },
+ {
+  "word": "cobweb",
+  "gender": "male",
+  "asr": "The word is cobweb.",
+  "ok": true
+ },
+ {
+  "word": "comet",
+  "gender": "female",
+  "asr": "The word is comment.",
+  "ok": false
+ },
+ {
+  "word": "comet",
+  "gender": "male",
+  "asr": "The word is comet.",
+  "ok": true
+ },
+ {
+  "word": "compass",
+  "gender": "female",
+  "asr": "The word is compass.",
+  "ok": true
+ },
+ {
+  "word": "compass",
+  "gender": "male",
+  "asr": "The word is compass.",
+  "ok": true
+ },
+ {
+  "word": "copper",
+  "gender": "female",
+  "asr": "The word is copper.",
+  "ok": true
+ },
+ {
+  "word": "copper",
+  "gender": "male",
+  "asr": "The word is copper.",
+  "ok": true
+ },
+ {
+  "word": "coral",
+  "gender": "female",
+  "asr": "The word is coral.",
+  "ok": true
+ },
+ {
+  "word": "coral",
+  "gender": "male",
+  "asr": "The word is coral.",
+  "ok": true
+ },
+ {
+  "word": "cotton",
+  "gender": "female",
+  "asr": "The word is cotton.",
+  "ok": true
+ },
+ {
+  "word": "cotton",
+  "gender": "male",
+  "asr": "The word is cotton.",
+  "ok": true
+ },
+ {
+  "word": "cradle",
+  "gender": "female",
+  "asr": "The word is cradle.",
+  "ok": true
+ },
+ {
+  "word": "cradle",
+  "gender": "male",
+  "asr": "The word is cradle.",
+  "ok": true
+ },
+ {
+  "word": "crayon",
+  "gender": "female",
+  "asr": "The word is crayon.",
+  "ok": true
+ },
+ {
+  "word": "crayon",
+  "gender": "male",
+  "asr": "The word is crayon.",
+  "ok": true
+ },
+ {
+  "word": "cricket",
+  "gender": "female",
+  "asr": "The word is cricket.",
+  "ok": true
+ },
+ {
+  "word": "cricket",
+  "gender": "male",
+  "asr": "The word is cricket.",
+  "ok": true
+ },
+ {
+  "word": "cupcake",
+  "gender": "female",
+  "asr": "The word is cupcake.",
+  "ok": true
+ },
+ {
+  "word": "cupcake",
+  "gender": "male",
+  "asr": "The word is cupcake.",
+  "ok": true
+ },
+ {
+  "word": "cushion",
+  "gender": "female",
+  "asr": "The word is cushion.",
+  "ok": true
+ },
+ {
+  "word": "cushion",
+  "gender": "male",
+  "asr": "The word is cushion.",
+  "ok": true
+ },
+ {
+  "word": "daisy",
+  "gender": "female",
+  "asr": "The word is daisy.",
+  "ok": true
+ },
+ {
+  "word": "daisy",
+  "gender": "male",
+  "asr": "The word is daisy.",
+  "ok": true
+ },
+ {
+  "word": "dolphin",
+  "gender": "female",
+  "asr": "The word is dolphin.",
+  "ok": true
+ },
+ {
+  "word": "dolphin",
+  "gender": "male",
+  "asr": "The word is dolphin.",
+  "ok": true
+ },
+ {
+  "word": "donkey",
+  "gender": "female",
+  "asr": "The word is donkey.",
+  "ok": true
+ },
+ {
+  "word": "donkey",
+  "gender": "male",
+  "asr": "The word is donkey.",
+  "ok": true
+ },
+ {
+  "word": "dragon",
+  "gender": "female",
+  "asr": "The word is dragon.",
+  "ok": true
+ },
+ {
+  "word": "dragon",
+  "gender": "male",
+  "asr": "The word is dragon.",
+  "ok": true
+ },
+ {
+  "word": "dumpling",
+  "gender": "female",
+  "asr": "The word is dumpling.",
+  "ok": true
+ },
+ {
+  "word": "dumpling",
+  "gender": "male",
+  "asr": "The word is dumpling.",
+  "ok": true
+ },
+ {
+  "word": "eagle",
+  "gender": "female",
+  "asr": "The word is eagle.",
+  "ok": true
+ },
+ {
+  "word": "eagle",
+  "gender": "male",
+  "asr": "The word is eagle.",
+  "ok": true
+ },
+ {
+  "word": "ember",
+  "gender": "female",
+  "asr": "The word is ember.",
+  "ok": true
+ },
+ {
+  "word": "ember",
+  "gender": "male",
+  "asr": "The word is ember.",
+  "ok": true
+ },
+ {
+  "word": "fable",
+  "gender": "female",
+  "asr": "The word is fable.",
+  "ok": true
+ },
+ {
+  "word": "fable",
+  "gender": "male",
+  "asr": "The word is fable.",
+  "ok": true
+ },
+ {
+  "word": "falcon",
+  "gender": "female",
+  "asr": "The word is falcon.",
+  "ok": true
+ },
+ {
+  "word": "falcon",
+  "gender": "male",
+  "asr": "The word is falcon.",
+  "ok": true
+ },
+ {
+  "word": "feather",
+  "gender": "female",
+  "asr": "The word is feather.",
+  "ok": true
+ },
+ {
+  "word": "feather",
+  "gender": "male",
+  "asr": "The word is feather.",
+  "ok": true
+ },
+ {
+  "word": "ferret",
+  "gender": "female",
+  "asr": "The word is ferret.",
+  "ok": true
+ },
+ {
+  "word": "ferret",
+  "gender": "male",
+  "asr": "The word is ferret.",
+  "ok": true
+ },
+ {
+  "word": "fiddle",
+  "gender": "female",
+  "asr": "The word is fiddle.",
+  "ok": true
+ },
+ {
+  "word": "fiddle",
+  "gender": "male",
+  "asr": "The word is fiddle.",
+  "ok": true
+ },
+ {
+  "word": "fossil",
+  "gender": "female",
+  "asr": "The word is fossil.",
+  "ok": true
+ },
+ {
+  "word": "fossil",
+  "gender": "male",
+  "asr": "The word is fossil.",
+  "ok": true
+ },
+ {
+  "word": "frisbee",
+  "gender": "female",
+  "asr": "The word is frisbee.",
+  "ok": true
+ },
+ {
+  "word": "frisbee",
+  "gender": "male",
+  "asr": "The word is frisbee.",
+  "ok": true
+ },
+ {
+  "word": "gadget",
+  "gender": "female",
+  "asr": "The word is gadget.",
+  "ok": true
+ },
+ {
+  "word": "gadget",
+  "gender": "male",
+  "asr": "The word is gadget.",
+  "ok": true
+ },
+ {
+  "word": "garlic",
+  "gender": "female",
+  "asr": "The word is garlic.",
+  "ok": true
+ },
+ {
+  "word": "garlic",
+  "gender": "male",
+  "asr": "The word is garlic.",
+  "ok": true
+ },
+ {
+  "word": "gecko",
+  "gender": "female",
+  "asr": "The word is gecko.",
+  "ok": true
+ },
+ {
+  "word": "gecko",
+  "gender": "male",
+  "asr": "The word is gecko.",
+  "ok": true
+ },
+ {
+  "word": "ginger",
+  "gender": "female",
+  "asr": "The word is ginger.",
+  "ok": true
+ },
+ {
+  "word": "ginger",
+  "gender": "male",
+  "asr": "The word is ginger.",
+  "ok": true
+ },
+ {
+  "word": "glacier",
+  "gender": "female",
+  "asr": "The word is Glacier.",
+  "ok": true
+ },
+ {
+  "word": "glacier",
+  "gender": "male",
+  "asr": "The word is Glacier.",
+  "ok": true
+ },
+ {
+  "word": "goblet",
+  "gender": "female",
+  "asr": "The word is goblet.",
+  "ok": true
+ },
+ {
+  "word": "goblet",
+  "gender": "male",
+  "asr": "The word is goblet.",
+  "ok": true
+ },
+ {
+  "word": "goblin",
+  "gender": "female",
+  "asr": "The word is goblin.",
+  "ok": true
+ },
+ {
+  "word": "goblin",
+  "gender": "male",
+  "asr": "The word is goblin.",
+  "ok": true
+ },
+ {
+  "word": "gopher",
+  "gender": "female",
+  "asr": "The word is gopher.",
+  "ok": true
+ },
+ {
+  "word": "gopher",
+  "gender": "male",
+  "asr": "The word is gopher.",
+  "ok": true
+ },
+ {
+  "word": "granite",
+  "gender": "female",
+  "asr": "The word is granite.",
+  "ok": true
+ },
+ {
+  "word": "granite",
+  "gender": "male",
+  "asr": "The word is granite.",
+  "ok": true
+ },
+ {
+  "word": "gravel",
+  "gender": "female",
+  "asr": "The word is gravel.",
+  "ok": true
+ },
+ {
+  "word": "gravel",
+  "gender": "male",
+  "asr": "The word is gravel.",
+  "ok": true
+ },
+ {
+  "word": "griddle",
+  "gender": "female",
+  "asr": "The word is griddle.",
+  "ok": true
+ },
+ {
+  "word": "griddle",
+  "gender": "male",
+  "asr": "The word is griddle.",
+  "ok": true
+ },
+ {
+  "word": "hammock",
+  "gender": "female",
+  "asr": "The word is hammock.",
+  "ok": true
+ },
+ {
+  "word": "hammock",
+  "gender": "male",
+  "asr": "The word is hammock.",
+  "ok": true
+ },
+ {
+  "word": "hamster",
+  "gender": "female",
+  "asr": "The word is hamster.",
+  "ok": true
+ },
+ {
+  "word": "hamster",
+  "gender": "male",
+  "asr": "The word is hamster.",
+  "ok": true
+ },
+ {
+  "word": "harbor",
+  "gender": "female",
+  "asr": "The word is harbor.",
+  "ok": true
+ },
+ {
+  "word": "harbor",
+  "gender": "male",
+  "asr": "The word is harbor.",
+  "ok": true
+ },
+ {
+  "word": "hazel",
+  "gender": "female",
+  "asr": "The word is hazel.",
+  "ok": true
+ },
+ {
+  "word": "hazel",
+  "gender": "male",
+  "asr": "The word is hazel.",
+  "ok": true
+ },
+ {
+  "word": "hedgehog",
+  "gender": "female",
+  "asr": "The word is hedgehog.",
+  "ok": true
+ },
+ {
+  "word": "hedgehog",
+  "gender": "male",
+  "asr": "The word is hedgehog.",
+  "ok": true
+ },
+ {
+  "word": "helmet",
+  "gender": "female",
+  "asr": "The word is helmet.",
+  "ok": true
+ },
+ {
+  "word": "helmet",
+  "gender": "male",
+  "asr": "The word is helmet.",
+  "ok": true
+ },
+ {
+  "word": "hermit",
+  "gender": "female",
+  "asr": "The word is hermit.",
+  "ok": true
+ },
+ {
+  "word": "hermit",
+  "gender": "male",
+  "asr": "The word is hermit.",
+  "ok": true
+ },
+ {
+  "word": "hornet",
+  "gender": "female",
+  "asr": "The word is Hornet.",
+  "ok": true
+ },
+ {
+  "word": "hornet",
+  "gender": "male",
+  "asr": "The word is Hornet.",
+  "ok": true
+ },
+ {
+  "word": "igloo",
+  "gender": "female",
+  "asr": "The word is igloo.",
+  "ok": true
+ },
+ {
+  "word": "igloo",
+  "gender": "male",
+  "asr": "The word is igloo.",
+  "ok": true
+ },
+ {
+  "word": "jackal",
+  "gender": "female",
+  "asr": "The word is jackal.",
+  "ok": true
+ },
+ {
+  "word": "jackal",
+  "gender": "male",
+  "asr": "The word is jackal.",
+  "ok": true
+ },
+ {
+  "word": "jacket",
+  "gender": "female",
+  "asr": "The word is jacket.",
+  "ok": true
+ },
+ {
+  "word": "jacket",
+  "gender": "male",
+  "asr": "The word is jacket.",
+  "ok": true
+ },
+ {
+  "word": "jasmine",
+  "gender": "female",
+  "asr": "The word is jasmine.",
+  "ok": true
+ },
+ {
+  "word": "jasmine",
+  "gender": "male",
+  "asr": "The word is Jasmine.",
+  "ok": true
+ },
+ {
+  "word": "jigsaw",
+  "gender": "female",
+  "asr": "The word is jigsaw.",
+  "ok": true
+ },
+ {
+  "word": "jigsaw",
+  "gender": "male",
+  "asr": "The word is jigsaw.",
+  "ok": true
+ },
+ {
+  "word": "juggler",
+  "gender": "female",
+  "asr": "The word is juggler.",
+  "ok": true
+ },
+ {
+  "word": "juggler",
+  "gender": "male",
+  "asr": "The word is juggler.",
+  "ok": true
+ },
+ {
+  "word": "kayak",
+  "gender": "female",
+  "asr": "The word is kayak.",
+  "ok": true
+ },
+ {
+  "word": "kayak",
+  "gender": "male",
+  "asr": "The word is kayak.",
+  "ok": true
+ },
+ {
+  "word": "kettle",
+  "gender": "female",
+  "asr": "The word is kettle.",
+  "ok": true
+ },
+ {
+  "word": "kettle",
+  "gender": "male",
+  "asr": "The word is kettle.",
+  "ok": true
+ },
+ {
+  "word": "kitten",
+  "gender": "female",
+  "asr": "The word is kitten.",
+  "ok": true
+ },
+ {
+  "word": "kitten",
+  "gender": "male",
+  "asr": "The word is kitten.",
+  "ok": true
+ },
+ {
+  "word": "ladder",
+  "gender": "female",
+  "asr": "The word is latter.",
+  "ok": false
+ },
+ {
+  "word": "ladder",
+  "gender": "male",
+  "asr": "The word is ladder.",
+  "ok": true
+ },
+ {
+  "word": "lagoon",
+  "gender": "female",
+  "asr": "The word is lagoon.",
+  "ok": true
+ },
+ {
+  "word": "lagoon",
+  "gender": "male",
+  "asr": "The word is lagoon.",
+  "ok": true
+ },
+ {
+  "word": "lantern",
+  "gender": "female",
+  "asr": "The word is lantern.",
+  "ok": true
+ },
+ {
+  "word": "lantern",
+  "gender": "male",
+  "asr": "The word is lantern.",
+  "ok": true
+ },
+ {
+  "word": "lasso",
+  "gender": "female",
+  "asr": "The word is lasso.",
+  "ok": true
+ },
+ {
+  "word": "lasso",
+  "gender": "male",
+  "asr": "The word is lasso.",
+  "ok": true
+ },
+ {
+  "word": "lemon",
+  "gender": "female",
+  "asr": "The word is lemon.",
+  "ok": true
+ },
+ {
+  "word": "lemon",
+  "gender": "male",
+  "asr": "The word is lemon.",
+  "ok": true
+ },
+ {
+  "word": "lentil",
+  "gender": "female",
+  "asr": "The word is lentil.",
+  "ok": true
+ },
+ {
+  "word": "lentil",
+  "gender": "male",
+  "asr": "The word is lentil.",
+  "ok": true
+ },
+ {
+  "word": "lilac",
+  "gender": "female",
+  "asr": "The word is lilac.",
+  "ok": true
+ },
+ {
+  "word": "lilac",
+  "gender": "male",
+  "asr": "The word is lilac.",
+  "ok": true
+ },
+ {
+  "word": "linen",
+  "gender": "female",
+  "asr": "The word is linen.",
+  "ok": true
+ },
+ {
+  "word": "linen",
+  "gender": "male",
+  "asr": "The word is linen.",
+  "ok": true
+ },
+ {
+  "word": "lizard",
+  "gender": "female",
+  "asr": "The word is lizard.",
+  "ok": true
+ },
+ {
+  "word": "lizard",
+  "gender": "male",
+  "asr": "The word is lizard.",
+  "ok": true
+ },
+ {
+  "word": "llama",
+  "gender": "female",
+  "asr": "The word is llama.",
+  "ok": true
+ },
+ {
+  "word": "llama",
+  "gender": "male",
+  "asr": "The word is lama.",
+  "ok": false
+ },
+ {
+  "word": "lobster",
+  "gender": "female",
+  "asr": "The word is lobster.",
+  "ok": true
+ },
+ {
+  "word": "lobster",
+  "gender": "male",
+  "asr": "The word is lobster.",
+  "ok": true
+ },
+ {
+  "word": "locket",
+  "gender": "female",
+  "asr": "The word is locket.",
+  "ok": true
+ },
+ {
+  "word": "locket",
+  "gender": "male",
+  "asr": "The word is locket.",
+  "ok": true
+ },
+ {
+  "word": "lotus",
+  "gender": "female",
+  "asr": "The word is LOTUS.",
+  "ok": true
+ },
+ {
+  "word": "lotus",
+  "gender": "male",
+  "asr": "The word is lotus.",
+  "ok": true
+ },
+ {
+  "word": "lumber",
+  "gender": "female",
+  "asr": "The word is lumber.",
+  "ok": true
+ },
+ {
+  "word": "lumber",
+  "gender": "male",
+  "asr": "The word is lumber.",
+  "ok": true
+ },
+ {
+  "word": "magnet",
+  "gender": "female",
+  "asr": "The word is magnet.",
+  "ok": true
+ },
+ {
+  "word": "magnet",
+  "gender": "male",
+  "asr": "The word is magnet.",
+  "ok": true
+ },
+ {
+  "word": "magpie",
+  "gender": "female",
+  "asr": "The word is magpie.",
+  "ok": true
+ },
+ {
+  "word": "magpie",
+  "gender": "male",
+  "asr": "The word is magpie.",
+  "ok": true
+ },
+ {
+  "word": "mallet",
+  "gender": "female",
+  "asr": "The word is mallet.",
+  "ok": true
+ },
+ {
+  "word": "mallet",
+  "gender": "male",
+  "asr": "The word is mallet.",
+  "ok": true
+ },
+ {
+  "word": "mammoth",
+  "gender": "female",
+  "asr": "The word is mammoth.",
+  "ok": true
+ },
+ {
+  "word": "mammoth",
+  "gender": "male",
+  "asr": "The word is mammoth.",
+  "ok": true
+ },
+ {
+  "word": "mango",
+  "gender": "female",
+  "asr": "The word is mango.",
+  "ok": true
+ },
+ {
+  "word": "mango",
+  "gender": "male",
+  "asr": "The word is mango.",
+  "ok": true
+ },
+ {
+  "word": "maple",
+  "gender": "female",
+  "asr": "The word is maple.",
+  "ok": true
+ },
+ {
+  "word": "maple",
+  "gender": "male",
+  "asr": "The word is maple.",
+  "ok": true
+ },
+ {
+  "word": "marble",
+  "gender": "female",
+  "asr": "The word is marble.",
+  "ok": true
+ },
+ {
+  "word": "marble",
+  "gender": "male",
+  "asr": "The word is marble.",
+  "ok": true
+ },
+ {
+  "word": "marlin",
+  "gender": "female",
+  "asr": "The word is marlin.",
+  "ok": true
+ },
+ {
+  "word": "marlin",
+  "gender": "male",
+  "asr": "The word is Marlin.",
+  "ok": true
+ },
+ {
+  "word": "meadow",
+  "gender": "female",
+  "asr": "The word is meadow.",
+  "ok": true
+ },
+ {
+  "word": "meadow",
+  "gender": "male",
+  "asr": "The word is meadow.",
+  "ok": true
+ },
+ {
+  "word": "melon",
+  "gender": "female",
+  "asr": "The word is melon.",
+  "ok": true
+ },
+ {
+  "word": "melon",
+  "gender": "male",
+  "asr": "The word is melon.",
+  "ok": true
+ },
+ {
+  "word": "minnow",
+  "gender": "female",
+  "asr": "The word is minnow.",
+  "ok": true
+ },
+ {
+  "word": "minnow",
+  "gender": "male",
+  "asr": "The word is minnow.",
+  "ok": true
+ },
+ {
+  "word": "mitten",
+  "gender": "female",
+  "asr": "The word is mitten.",
+  "ok": true
+ },
+ {
+  "word": "mitten",
+  "gender": "male",
+  "asr": "The word is mitten.",
+  "ok": true
+ },
+ {
+  "word": "monkey",
+  "gender": "female",
+  "asr": "The word is monkey.",
+  "ok": true
+ },
+ {
+  "word": "monkey",
+  "gender": "male",
+  "asr": "The word is monkey.",
+  "ok": true
+ },
+ {
+  "word": "mortar",
+  "gender": "female",
+  "asr": "The word is mortar.",
+  "ok": true
+ },
+ {
+  "word": "mortar",
+  "gender": "male",
+  "asr": "The word is mortar.",
+  "ok": true
+ },
+ {
+  "word": "muffin",
+  "gender": "female",
+  "asr": "The word is muffin.",
+  "ok": true
+ },
+ {
+  "word": "muffin",
+  "gender": "male",
+  "asr": "The word is muffin.",
+  "ok": true
+ },
+ {
+  "word": "napkin",
+  "gender": "female",
+  "asr": "The word is napkin.",
+  "ok": true
+ },
+ {
+  "word": "napkin",
+  "gender": "male",
+  "asr": "The word is napkin.",
+  "ok": true
+ },
+ {
+  "word": "nectar",
+  "gender": "female",
+  "asr": "The word is nectar.",
+  "ok": true
+ },
+ {
+  "word": "nectar",
+  "gender": "male",
+  "asr": "The word is nectar.",
+  "ok": true
+ },
+ {
+  "word": "noodle",
+  "gender": "female",
+  "asr": "The word is noodle.",
+  "ok": true
+ },
+ {
+  "word": "noodle",
+  "gender": "male",
+  "asr": "The word is noodle.",
+  "ok": true
+ },
+ {
+  "word": "nugget",
+  "gender": "female",
+  "asr": "The word is nugget.",
+  "ok": true
+ },
+ {
+  "word": "nugget",
+  "gender": "male",
+  "asr": "The word is nugget.",
+  "ok": true
+ },
+ {
+  "word": "nutmeg",
+  "gender": "female",
+  "asr": "The word is nutmeg.",
+  "ok": true
+ },
+ {
+  "word": "nutmeg",
+  "gender": "male",
+  "asr": "The word is nutmeg.",
+  "ok": true
+ },
+ {
+  "word": "oatmeal",
+  "gender": "female",
+  "asr": "The word is oatmeal.",
+  "ok": true
+ },
+ {
+  "word": "oatmeal",
+  "gender": "male",
+  "asr": "The word is oatmeal.",
+  "ok": true
+ },
+ {
+  "word": "olive",
+  "gender": "female",
+  "asr": "The word is olive.",
+  "ok": true
+ },
+ {
+  "word": "olive",
+  "gender": "male",
+  "asr": "The word is olive.",
+  "ok": true
+ },
+ {
+  "word": "orchid",
+  "gender": "female",
+  "asr": "The word is orchid.",
+  "ok": true
+ },
+ {
+  "word": "orchid",
+  "gender": "male",
+  "asr": "The word is orchid.",
+  "ok": true
+ },
+ {
+  "word": "otter",
+  "gender": "female",
+  "asr": "The word is Otter.",
+  "ok": true
+ },
+ {
+  "word": "otter",
+  "gender": "male",
+  "asr": "The word is Otter.",
+  "ok": true
+ },
+ {
+  "word": "oyster",
+  "gender": "female",
+  "asr": "The word is oyster.",
+  "ok": true
+ },
+ {
+  "word": "oyster",
+  "gender": "male",
+  "asr": "The word is oyster.",
+  "ok": true
+ },
+ {
+  "word": "paddle",
+  "gender": "female",
+  "asr": "The word is paddle.",
+  "ok": true
+ },
+ {
+  "word": "paddle",
+  "gender": "male",
+  "asr": "The word is paddle.",
+  "ok": true
+ },
+ {
+  "word": "paddock",
+  "gender": "female",
+  "asr": "The word is paddock.",
+  "ok": true
+ },
+ {
+  "word": "paddock",
+  "gender": "male",
+  "asr": "The word is PADIC.",
+  "ok": false
+ },
+ {
+  "word": "pancake",
+  "gender": "female",
+  "asr": "The word is pancake.",
+  "ok": true
+ },
+ {
+  "word": "pancake",
+  "gender": "male",
+  "asr": "The word is pancake.",
+  "ok": true
+ },
+ {
+  "word": "panda",
+  "gender": "female",
+  "asr": "The word is panda.",
+  "ok": true
+ },
+ {
+  "word": "panda",
+  "gender": "male",
+  "asr": "The word is panda.",
+  "ok": true
+ },
+ {
+  "word": "parrot",
+  "gender": "female",
+  "asr": "The word is parrot.",
+  "ok": true
+ },
+ {
+  "word": "parrot",
+  "gender": "male",
+  "asr": "The word is parrot.",
+  "ok": true
+ },
+ {
+  "word": "parsley",
+  "gender": "female",
+  "asr": "The word is parsley.",
+  "ok": true
+ },
+ {
+  "word": "parsley",
+  "gender": "male",
+  "asr": "The word is parsley.",
+  "ok": true
+ },
+ {
+  "word": "peacock",
+  "gender": "female",
+  "asr": "The word is peacock.",
+  "ok": true
+ },
+ {
+  "word": "peacock",
+  "gender": "male",
+  "asr": "The word is peacock.",
+  "ok": true
+ },
+ {
+  "word": "peanut",
+  "gender": "female",
+  "asr": "The word is peanut.",
+  "ok": true
+ },
+ {
+  "word": "peanut",
+  "gender": "male",
+  "asr": "The word is peanut.",
+  "ok": true
+ },
+ {
+  "word": "pebble",
+  "gender": "female",
+  "asr": "The word is pebble.",
+  "ok": true
+ },
+ {
+  "word": "pebble",
+  "gender": "male",
+  "asr": "The word is pebble.",
+  "ok": true
+ },
+ {
+  "word": "pepper",
+  "gender": "female",
+  "asr": "The word is pepper.",
+  "ok": true
+ },
+ {
+  "word": "pepper",
+  "gender": "male",
+  "asr": "The word is pepper.",
+  "ok": true
+ },
+ {
+  "word": "pewter",
+  "gender": "female",
+  "asr": "The word is pewter.",
+  "ok": true
+ },
+ {
+  "word": "pewter",
+  "gender": "male",
+  "asr": "The word is pewter.",
+  "ok": true
+ },
+ {
+  "word": "pickle",
+  "gender": "female",
+  "asr": "The word is pickle.",
+  "ok": true
+ },
+ {
+  "word": "pickle",
+  "gender": "male",
+  "asr": "The word is pickle.",
+  "ok": true
+ },
+ {
+  "word": "pigeon",
+  "gender": "female",
+  "asr": "The word is pigeon.",
+  "ok": true
+ },
+ {
+  "word": "pigeon",
+  "gender": "male",
+  "asr": "The word is pigeon.",
+  "ok": true
+ },
+ {
+  "word": "piglet",
+  "gender": "female",
+  "asr": "The word is piglet.",
+  "ok": true
+ },
+ {
+  "word": "piglet",
+  "gender": "male",
+  "asr": "A word is piglet.",
+  "ok": true
+ },
+ {
+  "word": "pillow",
+  "gender": "female",
+  "asr": "The word is pillow.",
+  "ok": true
+ },
+ {
+  "word": "pillow",
+  "gender": "male",
+  "asr": "The word is pillow.",
+  "ok": true
+ },
+ {
+  "word": "pinecone",
+  "gender": "female",
+  "asr": "The word is pinecone.",
+  "ok": true
+ },
+ {
+  "word": "pinecone",
+  "gender": "male",
+  "asr": "The word is pinecone.",
+  "ok": true
+ },
+ {
+  "word": "pirate",
+  "gender": "female",
+  "asr": "The word is pirate.",
+  "ok": true
+ },
+ {
+  "word": "pirate",
+  "gender": "male",
+  "asr": "The word is pirate.",
+  "ok": true
+ },
+ {
+  "word": "pizza",
+  "gender": "female",
+  "asr": "The word is pizza.",
+  "ok": true
+ },
+ {
+  "word": "pizza",
+  "gender": "male",
+  "asr": "The word is pizza.",
+  "ok": true
+ },
+ {
+  "word": "plaster",
+  "gender": "female",
+  "asr": "The word is plaster.",
+  "ok": true
+ },
+ {
+  "word": "plaster",
+  "gender": "male",
+  "asr": "The word is plaster.",
+  "ok": true
+ },
+ {
+  "word": "pocket",
+  "gender": "female",
+  "asr": "The word is pocket.",
+  "ok": true
+ },
+ {
+  "word": "pocket",
+  "gender": "male",
+  "asr": "The word is pocket.",
+  "ok": true
+ },
+ {
+  "word": "poodle",
+  "gender": "female",
+  "asr": "The word is poodle.",
+  "ok": true
+ },
+ {
+  "word": "poodle",
+  "gender": "male",
+  "asr": "The word is poodle.",
+  "ok": true
+ },
+ {
+  "word": "popcorn",
+  "gender": "female",
+  "asr": "The word is popcorn.",
+  "ok": true
+ },
+ {
+  "word": "popcorn",
+  "gender": "male",
+  "asr": "The word is popcorn.",
+  "ok": true
+ },
+ {
+  "word": "porridge",
+  "gender": "female",
+  "asr": "The word is porridge.",
+  "ok": true
+ },
+ {
+  "word": "porridge",
+  "gender": "male",
+  "asr": "The word is porridge.",
+  "ok": true
+ },
+ {
+  "word": "possum",
+  "gender": "female",
+  "asr": "The word is possum.",
+  "ok": true
+ },
+ {
+  "word": "possum",
+  "gender": "male",
+  "asr": "The word is possum.",
+  "ok": true
+ },
+ {
+  "word": "pretzel",
+  "gender": "female",
+  "asr": "The word is pretzel.",
+  "ok": true
+ },
+ {
+  "word": "pretzel",
+  "gender": "male",
+  "asr": "The word is pretzel.",
+  "ok": true
+ },
+ {
+  "word": "puddle",
+  "gender": "female",
+  "asr": "The word is puddle.",
+  "ok": true
+ },
+ {
+  "word": "puddle",
+  "gender": "male",
+  "asr": "The word is puddle.",
+  "ok": true
+ },
+ {
+  "word": "puffin",
+  "gender": "female",
+  "asr": "The word is puffin.",
+  "ok": true
+ },
+ {
+  "word": "puffin",
+  "gender": "male",
+  "asr": "The word is puffin.",
+  "ok": true
+ },
+ {
+  "word": "pumpkin",
+  "gender": "female",
+  "asr": "The word is pumpkin.",
+  "ok": true
+ },
+ {
+  "word": "pumpkin",
+  "gender": "male",
+  "asr": "The word is pumpkin.",
+  "ok": true
+ },
+ {
+  "word": "puppet",
+  "gender": "female",
+  "asr": "The word is puppet.",
+  "ok": true
+ },
+ {
+  "word": "puppet",
+  "gender": "male",
+  "asr": "The word is puppet.",
+  "ok": true
+ },
+ {
+  "word": "quiver",
+  "gender": "female",
+  "asr": "The word is quiver.",
+  "ok": true
+ },
+ {
+  "word": "quiver",
+  "gender": "male",
+  "asr": "The word is quiver.",
+  "ok": true
+ },
+ {
+  "word": "rabbit",
+  "gender": "female",
+  "asr": "The word is rabbit.",
+  "ok": true
+ },
+ {
+  "word": "rabbit",
+  "gender": "male",
+  "asr": "The word is rabbit.",
+  "ok": true
+ },
+ {
+  "word": "radish",
+  "gender": "female",
+  "asr": "The word is radish.",
+  "ok": true
+ },
+ {
+  "word": "radish",
+  "gender": "male",
+  "asr": "The word is radish.",
+  "ok": true
+ },
+ {
+  "word": "rattle",
+  "gender": "female",
+  "asr": "The word is rattle.",
+  "ok": true
+ },
+ {
+  "word": "rattle",
+  "gender": "male",
+  "asr": "The word is rattle.",
+  "ok": true
+ },
+ {
+  "word": "raven",
+  "gender": "female",
+  "asr": "The word is Raven.",
+  "ok": true
+ },
+ {
+  "word": "raven",
+  "gender": "male",
+  "asr": "The word is Raven.",
+  "ok": true
+ },
+ {
+  "word": "ribbon",
+  "gender": "female",
+  "asr": "The word is ribbon.",
+  "ok": true
+ },
+ {
+  "word": "ribbon",
+  "gender": "male",
+  "asr": "The word is ribbon.",
+  "ok": true
+ },
+ {
+  "word": "ripple",
+  "gender": "female",
+  "asr": "The word is ripple.",
+  "ok": true
+ },
+ {
+  "word": "ripple",
+  "gender": "male",
+  "asr": "The word is ripple.",
+  "ok": true
+ },
+ {
+  "word": "robin",
+  "gender": "female",
+  "asr": "The word is Robin.",
+  "ok": true
+ },
+ {
+  "word": "robin",
+  "gender": "male",
+  "asr": "The word is Robin.",
+  "ok": true
+ },
+ {
+  "word": "rocket",
+  "gender": "female",
+  "asr": "The word is rocket.",
+  "ok": true
+ },
+ {
+  "word": "rocket",
+  "gender": "male",
+  "asr": "The word is rocket.",
+  "ok": true
+ },
+ {
+  "word": "rooster",
+  "gender": "female",
+  "asr": "The word is rooster.",
+  "ok": true
+ },
+ {
+  "word": "rooster",
+  "gender": "male",
+  "asr": "The word is rooster.",
+  "ok": true
+ },
+ {
+  "word": "saddle",
+  "gender": "female",
+  "asr": "The word is saddle.",
+  "ok": true
+ },
+ {
+  "word": "saddle",
+  "gender": "male",
+  "asr": "The word is saddle.",
+  "ok": true
+ },
+ {
+  "word": "saffron",
+  "gender": "female",
+  "asr": "The word is saffron.",
+  "ok": true
+ },
+ {
+  "word": "saffron",
+  "gender": "male",
+  "asr": "The word is saffron.",
+  "ok": true
+ },
+ {
+  "word": "sailboat",
+  "gender": "female",
+  "asr": "The word is sailboat.",
+  "ok": true
+ },
+ {
+  "word": "sailboat",
+  "gender": "male",
+  "asr": "The Wordy Sailboat.",
+  "ok": true
+ },
+ {
+  "word": "salmon",
+  "gender": "female",
+  "asr": "The word is salmon.",
+  "ok": true
+ },
+ {
+  "word": "salmon",
+  "gender": "male",
+  "asr": "The word is salmon.",
+  "ok": true
+ },
+ {
+  "word": "sandal",
+  "gender": "female",
+  "asr": "The word is sandal.",
+  "ok": true
+ },
+ {
+  "word": "sandal",
+  "gender": "male",
+  "asr": "The word is sandal.",
+  "ok": true
+ },
+ {
+  "word": "sapphire",
+  "gender": "female",
+  "asr": "The word is sapphire.",
+  "ok": true
+ },
+ {
+  "word": "sapphire",
+  "gender": "male",
+  "asr": "The word is sapphire.",
+  "ok": true
+ },
+ {
+  "word": "satchel",
+  "gender": "female",
+  "asr": "The word is satchel.",
+  "ok": true
+ },
+ {
+  "word": "satchel",
+  "gender": "male",
+  "asr": "The word is satchel.",
+  "ok": true
+ },
+ {
+  "word": "scallop",
+  "gender": "female",
+  "asr": "The word is scallop.",
+  "ok": true
+ },
+ {
+  "word": "scallop",
+  "gender": "male",
+  "asr": "The word is scallop.",
+  "ok": true
+ },
+ {
+  "word": "scooter",
+  "gender": "female",
+  "asr": "The word is scooter.",
+  "ok": true
+ },
+ {
+  "word": "scooter",
+  "gender": "male",
+  "asr": "The word is scooter.",
+  "ok": true
+ },
+ {
+  "word": "seaweed",
+  "gender": "female",
+  "asr": "The word is seaweed.",
+  "ok": true
+ },
+ {
+  "word": "seaweed",
+  "gender": "male",
+  "asr": "The word is seaweed.",
+  "ok": true
+ },
+ {
+  "word": "shamrock",
+  "gender": "female",
+  "asr": "The word is Jamrock.",
+  "ok": false
+ },
+ {
+  "word": "shamrock",
+  "gender": "male",
+  "asr": "The word is shamrock.",
+  "ok": true
+ },
+ {
+  "word": "shovel",
+  "gender": "female",
+  "asr": "The word is shovel.",
+  "ok": true
+ },
+ {
+  "word": "shovel",
+  "gender": "male",
+  "asr": "The word is shovel.",
+  "ok": true
+ },
+ {
+  "word": "silver",
+  "gender": "female",
+  "asr": "The word is silver.",
+  "ok": true
+ },
+ {
+  "word": "silver",
+  "gender": "male",
+  "asr": "The word is silver.",
+  "ok": true
+ },
+ {
+  "word": "skillet",
+  "gender": "female",
+  "asr": "The word is skillet.",
+  "ok": true
+ },
+ {
+  "word": "skillet",
+  "gender": "male",
+  "asr": "The word is skillet.",
+  "ok": true
+ },
+ {
+  "word": "slipper",
+  "gender": "female",
+  "asr": "The word is slipper.",
+  "ok": true
+ },
+ {
+  "word": "slipper",
+  "gender": "male",
+  "asr": "The word is slipper.",
+  "ok": true
+ },
+ {
+  "word": "snowflake",
+  "gender": "female",
+  "asr": "The word is snowflake.",
+  "ok": true
+ },
+ {
+  "word": "snowflake",
+  "gender": "male",
+  "asr": "The word is snowflake.",
+  "ok": true
+ },
+ {
+  "word": "sonnet",
+  "gender": "female",
+  "asr": "The word is sonnet.",
+  "ok": true
+ },
+ {
+  "word": "sonnet",
+  "gender": "male",
+  "asr": "The word is sonnet.",
+  "ok": true
+ },
+ {
+  "word": "sparrow",
+  "gender": "female",
+  "asr": "The word is Sparrow.",
+  "ok": true
+ },
+ {
+  "word": "sparrow",
+  "gender": "male",
+  "asr": "The word is Sparrow.",
+  "ok": true
+ },
+ {
+  "word": "spider",
+  "gender": "female",
+  "asr": "The word is spider.",
+  "ok": true
+ },
+ {
+  "word": "spider",
+  "gender": "male",
+  "asr": "The word is spider.",
+  "ok": true
+ },
+ {
+  "word": "spinach",
+  "gender": "female",
+  "asr": "The word is spinach.",
+  "ok": true
+ },
+ {
+  "word": "spinach",
+  "gender": "male",
+  "asr": "The word is spinach.",
+  "ok": true
+ },
+ {
+  "word": "sprocket",
+  "gender": "female",
+  "asr": "The word is brocket.",
+  "ok": false
+ },
+ {
+  "word": "sprocket",
+  "gender": "male",
+  "asr": "The word is sprocket.",
+  "ok": true
+ },
+ {
+  "word": "stallion",
+  "gender": "female",
+  "asr": "The word is stallion.",
+  "ok": true
+ },
+ {
+  "word": "stallion",
+  "gender": "male",
+  "asr": "The word is stallion.",
+  "ok": true
+ },
+ {
+  "word": "starfish",
+  "gender": "female",
+  "asr": "The word is starfish.",
+  "ok": true
+ },
+ {
+  "word": "starfish",
+  "gender": "male",
+  "asr": "The word is starfish.",
+  "ok": true
+ },
+ {
+  "word": "steeple",
+  "gender": "female",
+  "asr": "The word is steeple.",
+  "ok": true
+ },
+ {
+  "word": "steeple",
+  "gender": "male",
+  "asr": "The word is steeple.",
+  "ok": true
+ },
+ {
+  "word": "stirrup",
+  "gender": "female",
+  "asr": "The word is stirrup.",
+  "ok": true
+ },
+ {
+  "word": "stirrup",
+  "gender": "male",
+  "asr": "The word is stirrup.",
+  "ok": true
+ },
+ {
+  "word": "sunbeam",
+  "gender": "female",
+  "asr": "The word is sunbeam.",
+  "ok": true
+ },
+ {
+  "word": "sunbeam",
+  "gender": "male",
+  "asr": "The word is sunbeam.",
+  "ok": true
+ },
+ {
+  "word": "teapot",
+  "gender": "female",
+  "asr": "The word is teapot.",
+  "ok": true
+ },
+ {
+  "word": "teapot",
+  "gender": "male",
+  "asr": "The word is teapot.",
+  "ok": true
+ },
+ {
+  "word": "thimble",
+  "gender": "female",
+  "asr": "The word is thimble.",
+  "ok": true
+ },
+ {
+  "word": "thimble",
+  "gender": "male",
+  "asr": "The word is thimble.",
+  "ok": true
+ },
+ {
+  "word": "thistle",
+  "gender": "female",
+  "asr": "The word is thistle.",
+  "ok": true
+ },
+ {
+  "word": "thistle",
+  "gender": "male",
+  "asr": "The word is thistle.",
+  "ok": true
+ },
+ {
+  "word": "thunder",
+  "gender": "female",
+  "asr": "The word is thunder.",
+  "ok": true
+ },
+ {
+  "word": "thunder",
+  "gender": "male",
+  "asr": "The word is thunder.",
+  "ok": true
+ },
+ {
+  "word": "tiger",
+  "gender": "female",
+  "asr": "The word is tiger.",
+  "ok": true
+ },
+ {
+  "word": "tiger",
+  "gender": "male",
+  "asr": "The word is tiger.",
+  "ok": true
+ },
+ {
+  "word": "toaster",
+  "gender": "female",
+  "asr": "The word is toaster.",
+  "ok": true
+ },
+ {
+  "word": "toaster",
+  "gender": "male",
+  "asr": "The word is toaster.",
+  "ok": true
+ },
+ {
+  "word": "toffee",
+  "gender": "female",
+  "asr": "The word is toffee.",
+  "ok": true
+ },
+ {
+  "word": "toffee",
+  "gender": "male",
+  "asr": "The word is toffee.",
+  "ok": true
+ },
+ {
+  "word": "topaz",
+  "gender": "female",
+  "asr": "The word is topaz.",
+  "ok": true
+ },
+ {
+  "word": "topaz",
+  "gender": "male",
+  "asr": "The word is topaz.",
+  "ok": true
+ },
+ {
+  "word": "tractor",
+  "gender": "female",
+  "asr": "The word is tractor.",
+  "ok": true
+ },
+ {
+  "word": "tractor",
+  "gender": "male",
+  "asr": "The word is tractor.",
+  "ok": true
+ },
+ {
+  "word": "trellis",
+  "gender": "female",
+  "asr": "The word is trellis.",
+  "ok": true
+ },
+ {
+  "word": "trellis",
+  "gender": "male",
+  "asr": "The word is trellis.",
+  "ok": true
+ },
+ {
+  "word": "trolley",
+  "gender": "female",
+  "asr": "The word is trolley.",
+  "ok": true
+ },
+ {
+  "word": "trolley",
+  "gender": "male",
+  "asr": "The word is trolley.",
+  "ok": true
+ },
+ {
+  "word": "trophy",
+  "gender": "female",
+  "asr": "The word is trophy.",
+  "ok": true
+ },
+ {
+  "word": "trophy",
+  "gender": "male",
+  "asr": "The word is trophy.",
+  "ok": true
+ },
+ {
+  "word": "truffle",
+  "gender": "female",
+  "asr": "The word is truffle.",
+  "ok": true
+ },
+ {
+  "word": "truffle",
+  "gender": "male",
+  "asr": "The word is truffle.",
+  "ok": true
+ },
+ {
+  "word": "trumpet",
+  "gender": "female",
+  "asr": "The word is trumpet.",
+  "ok": true
+ },
+ {
+  "word": "trumpet",
+  "gender": "male",
+  "asr": "The word is trumpet.",
+  "ok": true
+ },
+ {
+  "word": "tulip",
+  "gender": "female",
+  "asr": "The word is tulip.",
+  "ok": true
+ },
+ {
+  "word": "tulip",
+  "gender": "male",
+  "asr": "The word is tulip.",
+  "ok": true
+ },
+ {
+  "word": "tundra",
+  "gender": "female",
+  "asr": "The word is tundra.",
+  "ok": true
+ },
+ {
+  "word": "tundra",
+  "gender": "male",
+  "asr": "The word is tundra.",
+  "ok": true
+ },
+ {
+  "word": "tunnel",
+  "gender": "female",
+  "asr": "The word is tunnel.",
+  "ok": true
+ },
+ {
+  "word": "tunnel",
+  "gender": "male",
+  "asr": "The word is tunnel.",
+  "ok": true
+ },
+ {
+  "word": "turnip",
+  "gender": "female",
+  "asr": "The word is turnip.",
+  "ok": true
+ },
+ {
+  "word": "turnip",
+  "gender": "male",
+  "asr": "The word is turnip.",
+  "ok": true
+ },
+ {
+  "word": "turtle",
+  "gender": "female",
+  "asr": "The word is turtle.",
+  "ok": true
+ },
+ {
+  "word": "turtle",
+  "gender": "male",
+  "asr": "The word is turtle.",
+  "ok": true
+ },
+ {
+  "word": "velvet",
+  "gender": "female",
+  "asr": "The word is velvet.",
+  "ok": true
+ },
+ {
+  "word": "velvet",
+  "gender": "male",
+  "asr": "The word is velvet.",
+  "ok": true
+ },
+ {
+  "word": "vulture",
+  "gender": "female",
+  "asr": "The word is Vulture.",
+  "ok": true
+ },
+ {
+  "word": "vulture",
+  "gender": "male",
+  "asr": "The word is vulture.",
+  "ok": true
+ },
+ {
+  "word": "wafer",
+  "gender": "female",
+  "asr": "The word is wafer.",
+  "ok": true
+ },
+ {
+  "word": "wafer",
+  "gender": "male",
+  "asr": "The word is wafer.",
+  "ok": true
+ },
+ {
+  "word": "waffle",
+  "gender": "female",
+  "asr": "The word is waffle.",
+  "ok": true
+ },
+ {
+  "word": "waffle",
+  "gender": "male",
+  "asr": "The word is waffle.",
+  "ok": true
+ },
+ {
+  "word": "wagon",
+  "gender": "female",
+  "asr": "The word is wagon.",
+  "ok": true
+ },
+ {
+  "word": "wagon",
+  "gender": "male",
+  "asr": "The word is wagon.",
+  "ok": true
+ },
+ {
+  "word": "walnut",
+  "gender": "female",
+  "asr": "The word is walnut.",
+  "ok": true
+ },
+ {
+  "word": "walnut",
+  "gender": "male",
+  "asr": "The word is walnut.",
+  "ok": true
+ },
+ {
+  "word": "walrus",
+  "gender": "female",
+  "asr": "The word is walrus.",
+  "ok": true
+ },
+ {
+  "word": "walrus",
+  "gender": "male",
+  "asr": "The word is walrus.",
+  "ok": true
+ },
+ {
+  "word": "weasel",
+  "gender": "female",
+  "asr": "The word is weasel.",
+  "ok": true
+ },
+ {
+  "word": "weasel",
+  "gender": "male",
+  "asr": "The word is weasel.",
+  "ok": true
+ },
+ {
+  "word": "whistle",
+  "gender": "female",
+  "asr": "The word is whistle.",
+  "ok": true
+ },
+ {
+  "word": "whistle",
+  "gender": "male",
+  "asr": "The word is whistle.",
+  "ok": true
+ },
+ {
+  "word": "wicker",
+  "gender": "female",
+  "asr": "The word is wicker.",
+  "ok": true
+ },
+ {
+  "word": "wicker",
+  "gender": "male",
+  "asr": "The word is wicker.",
+  "ok": true
+ },
+ {
+  "word": "willow",
+  "gender": "female",
+  "asr": "The word is willow.",
+  "ok": true
+ },
+ {
+  "word": "willow",
+  "gender": "male",
+  "asr": "The word is willow.",
+  "ok": true
+ },
+ {
+  "word": "windmill",
+  "gender": "female",
+  "asr": "The word is windmill.",
+  "ok": true
+ },
+ {
+  "word": "windmill",
+  "gender": "male",
+  "asr": "The word is windmill.",
+  "ok": true
+ },
+ {
+  "word": "wizard",
+  "gender": "female",
+  "asr": "The word is wizard.",
+  "ok": true
+ },
+ {
+  "word": "wizard",
+  "gender": "male",
+  "asr": "The word is wizard.",
+  "ok": true
+ },
+ {
+  "word": "wombat",
+  "gender": "female",
+  "asr": "The word is wombat.",
+  "ok": true
+ },
+ {
+  "word": "wombat",
+  "gender": "male",
+  "asr": "The word is wombat.",
+  "ok": true
+ },
+ {
+  "word": "yogurt",
+  "gender": "female",
+  "asr": "The word is yogurt.",
+  "ok": true
+ },
+ {
+  "word": "yogurt",
+  "gender": "male",
+  "asr": "The word is yogurt.",
+  "ok": true
+ },
+ {
+  "word": "zebra",
+  "gender": "female",
+  "asr": "The word is zebra.",
+  "ok": true
+ },
+ {
+  "word": "zebra",
+  "gender": "male",
+  "asr": "The word is zebra.",
+  "ok": true
+ },
+ {
+  "word": "zigzag",
+  "gender": "female",
+  "asr": "The word is zigzag.",
+  "ok": true
+ },
+ {
+  "word": "zigzag",
+  "gender": "male",
+  "asr": "The word is zigzag.",
+  "ok": true
+ },
+ {
+  "word": "zipper",
+  "gender": "female",
+  "asr": "The word is zipper.",
+  "ok": true
+ },
+ {
+  "word": "zipper",
+  "gender": "male",
+  "asr": "The word is zipper.",
+  "ok": true
+ },
+ {
+  "word": "anvil",
+  "gender": "female",
+  "asr": "The word is anvil.",
+  "ok": true
+ },
+ {
+  "word": "anvil",
+  "gender": "male",
+  "asr": "The word is anvil.",
+  "ok": true
+ },
+ {
+  "word": "bobcat",
+  "gender": "female",
+  "asr": "The word is Bobcat.",
+  "ok": true
+ },
+ {
+  "word": "bobcat",
+  "gender": "male",
+  "asr": "The word is bobcat.",
+  "ok": true
+ },
+ {
+  "word": "bonfire",
+  "gender": "female",
+  "asr": "The word is bonfire.",
+  "ok": true
+ },
+ {
+  "word": "bonfire",
+  "gender": "male",
+  "asr": "The word is bonfire.",
+  "ok": true
+ },
+ {
+  "word": "boulder",
+  "gender": "female",
+  "asr": "The word is bolder.",
+  "ok": false
+ },
+ {
+  "word": "boulder",
+  "gender": "male",
+  "asr": "The word is bolder.",
+  "ok": false
+ },
+ {
+  "word": "buckle",
+  "gender": "female",
+  "asr": "The word is buckle.",
+  "ok": true
+ },
+ {
+  "word": "buckle",
+  "gender": "male",
+  "asr": "The word is buckle.",
+  "ok": true
+ },
+ {
+  "word": "cargo",
+  "gender": "female",
+  "asr": "The word is cargo.",
+  "ok": true
+ },
+ {
+  "word": "cargo",
+  "gender": "male",
+  "asr": "The word is cargo.",
+  "ok": true
+ },
+ {
+  "word": "cartwheel",
+  "gender": "female",
+  "asr": "The word is cartwheel.",
+  "ok": true
+ },
+ {
+  "word": "cartwheel",
+  "gender": "male",
+  "asr": "The word is cartwheel.",
+  "ok": true
+ },
+ {
+  "word": "catfish",
+  "gender": "female",
+  "asr": "The word is catfish.",
+  "ok": true
+ },
+ {
+  "word": "catfish",
+  "gender": "male",
+  "asr": "The word is catfish.",
+  "ok": true
+ },
+ {
+  "word": "chestnut",
+  "gender": "female",
+  "asr": "The word is chestnut.",
+  "ok": true
+ },
+ {
+  "word": "chestnut",
+  "gender": "male",
+  "asr": "The word is chestnut.",
+  "ok": true
+ },
+ {
+  "word": "cobbler",
+  "gender": "female",
+  "asr": "The word is cobbler.",
+  "ok": true
+ },
+ {
+  "word": "cobbler",
+  "gender": "male",
+  "asr": "The word is cobbler.",
+  "ok": true
+ },
+ {
+  "word": "condor",
+  "gender": "female",
+  "asr": "The word is condor.",
+  "ok": true
+ },
+ {
+  "word": "condor",
+  "gender": "male",
+  "asr": "The word is condor.",
+  "ok": true
+ },
+ {
+  "word": "cornet",
+  "gender": "female",
+  "asr": "The word is cornet.",
+  "ok": true
+ },
+ {
+  "word": "cornet",
+  "gender": "male",
+  "asr": "The word is cornet.",
+  "ok": true
+ },
+ {
+  "word": "cowbell",
+  "gender": "female",
+  "asr": "The word is cowbell.",
+  "ok": true
+ },
+ {
+  "word": "cowbell",
+  "gender": "male",
+  "asr": "The word is cowbell.",
+  "ok": true
+ },
+ {
+  "word": "cuckoo",
+  "gender": "female",
+  "asr": "The word is cuckoo.",
+  "ok": true
+ },
+ {
+  "word": "cuckoo",
+  "gender": "male",
+  "asr": "The word is cuckoo.",
+  "ok": true
+ },
+ {
+  "word": "dimple",
+  "gender": "female",
+  "asr": "The word is dimple.",
+  "ok": true
+ },
+ {
+  "word": "dimple",
+  "gender": "male",
+  "asr": "The word is dimple.",
+  "ok": true
+ },
+ {
+  "word": "doorknob",
+  "gender": "female",
+  "asr": "The word is doorknob.",
+  "ok": true
+ },
+ {
+  "word": "doorknob",
+  "gender": "male",
+  "asr": "The word is doorknob.",
+  "ok": true
+ },
+ {
+  "word": "driftwood",
+  "gender": "female",
+  "asr": "The word is driftwood.",
+  "ok": true
+ },
+ {
+  "word": "driftwood",
+  "gender": "male",
+  "asr": "The word is driftwood.",
+  "ok": true
+ },
+ {
+  "word": "eggplant",
+  "gender": "female",
+  "asr": "The word is eggplant.",
+  "ok": true
+ },
+ {
+  "word": "eggplant",
+  "gender": "male",
+  "asr": "The word is eggplant.",
+  "ok": true
+ },
+ {
+  "word": "elbow",
+  "gender": "female",
+  "asr": "The word is elbow.",
+  "ok": true
+ },
+ {
+  "word": "elbow",
+  "gender": "male",
+  "asr": "The word is elbow.",
+  "ok": true
+ },
+ {
+  "word": "fireplace",
+  "gender": "female",
+  "asr": "The word is fireplace.",
+  "ok": true
+ },
+ {
+  "word": "fireplace",
+  "gender": "male",
+  "asr": "The word is fireplace.",
+  "ok": true
+ },
+ {
+  "word": "flagpole",
+  "gender": "female",
+  "asr": "The word is flagpole.",
+  "ok": true
+ },
+ {
+  "word": "flagpole",
+  "gender": "male",
+  "asr": "The word is flagpole.",
+  "ok": true
+ },
+ {
+  "word": "furnace",
+  "gender": "female",
+  "asr": "The word is furnace.",
+  "ok": true
+ },
+ {
+  "word": "furnace",
+  "gender": "male",
+  "asr": "The word is furnace.",
+  "ok": true
+ },
+ {
+  "word": "goldfish",
+  "gender": "female",
+  "asr": "The word is goldfish.",
+  "ok": true
+ },
+ {
+  "word": "goldfish",
+  "gender": "male",
+  "asr": "The word is goldfish.",
+  "ok": true
+ },
+ {
+  "word": "gumdrop",
+  "gender": "female",
+  "asr": "The word is gumdrop.",
+  "ok": true
+ },
+ {
+  "word": "gumdrop",
+  "gender": "male",
+  "asr": "The word is gumdrop.",
+  "ok": true
+ },
+ {
+  "word": "hairbrush",
+  "gender": "female",
+  "asr": "The word is hairbrush.",
+  "ok": true
+ },
+ {
+  "word": "hairbrush",
+  "gender": "male",
+  "asr": "The word is hairbrush.",
+  "ok": true
+ },
+ {
+  "word": "haystack",
+  "gender": "female",
+  "asr": "The word is haystack.",
+  "ok": true
+ },
+ {
+  "word": "haystack",
+  "gender": "male",
+  "asr": "The word is haystack.",
+  "ok": true
+ },
+ {
+  "word": "hiccup",
+  "gender": "female",
+  "asr": "The word is hiccup.",
+  "ok": true
+ },
+ {
+  "word": "hiccup",
+  "gender": "male",
+  "asr": "The word is hiccup.",
+  "ok": true
+ },
+ {
+  "word": "honey",
+  "gender": "female",
+  "asr": "The word is honey.",
+  "ok": true
+ },
+ {
+  "word": "honey",
+  "gender": "male",
+  "asr": "The word is honey.",
+  "ok": true
+ },
+ {
+  "word": "horseshoe",
+  "gender": "female",
+  "asr": "The word is horseshoe.",
+  "ok": true
+ },
+ {
+  "word": "horseshoe",
+  "gender": "male",
+  "asr": "The word is horseshoe.",
+  "ok": true
+ },
+ {
+  "word": "kazoo",
+  "gender": "female",
+  "asr": "The word is kazoo.",
+  "ok": true
+ },
+ {
+  "word": "kazoo",
+  "gender": "male",
+  "asr": "The word is kazoo.",
+  "ok": true
+ },
+ {
+  "word": "keepsake",
+  "gender": "female",
+  "asr": "The word is keepsake.",
+  "ok": true
+ },
+ {
+  "word": "keepsake",
+  "gender": "male",
+  "asr": "The word is keepsake.",
+  "ok": true
+ },
+ {
+  "word": "lampshade",
+  "gender": "female",
+  "asr": "The word is lampshade.",
+  "ok": true
+ },
+ {
+  "word": "lampshade",
+  "gender": "male",
+  "asr": "The word is lampshade.",
+  "ok": true
+ },
+ {
+  "word": "lettuce",
+  "gender": "female",
+  "asr": "The word is lettuce.",
+  "ok": true
+ },
+ {
+  "word": "lettuce",
+  "gender": "male",
+  "asr": "The word is lettuce.",
+  "ok": true
+ },
+ {
+  "word": "lighthouse",
+  "gender": "female",
+  "asr": "The word is lighthouse.",
+  "ok": true
+ },
+ {
+  "word": "lighthouse",
+  "gender": "male",
+  "asr": "The word is lighthouse.",
+  "ok": true
+ },
+ {
+  "word": "mailbox",
+  "gender": "female",
+  "asr": "The word is mailbox.",
+  "ok": true
+ },
+ {
+  "word": "mailbox",
+  "gender": "male",
+  "asr": "The word is mailbox.",
+  "ok": true
+ },
+ {
+  "word": "mascot",
+  "gender": "female",
+  "asr": "The word is mascot.",
+  "ok": true
+ },
+ {
+  "word": "mascot",
+  "gender": "male",
+  "asr": "The word is mascot.",
+  "ok": true
+ },
+ {
+  "word": "mermaid",
+  "gender": "female",
+  "asr": "The word is mermaid.",
+  "ok": true
+ },
+ {
+  "word": "mermaid",
+  "gender": "male",
+  "asr": "The word is mermaid.",
+  "ok": true
+ },
+ {
+  "word": "milkshake",
+  "gender": "female",
+  "asr": "The word is milkshake.",
+  "ok": true
+ },
+ {
+  "word": "milkshake",
+  "gender": "male",
+  "asr": "The word is milkshake.",
+  "ok": true
+ },
+ {
+  "word": "moonbeam",
+  "gender": "female",
+  "asr": "The word is moonbeam.",
+  "ok": true
+ },
+ {
+  "word": "moonbeam",
+  "gender": "male",
+  "asr": "The word is moonbeam.",
+  "ok": true
+ },
+ {
+  "word": "moped",
+  "gender": "female",
+  "asr": "The word is moped.",
+  "ok": true
+ },
+ {
+  "word": "moped",
+  "gender": "male",
+  "asr": "The word is moped.",
+  "ok": true
+ },
+ {
+  "word": "mushroom",
+  "gender": "female",
+  "asr": "The word is mushroom.",
+  "ok": true
+ },
+ {
+  "word": "mushroom",
+  "gender": "male",
+  "asr": "The word is mushroom.",
+  "ok": true
+ },
+ {
+  "word": "oboe",
+  "gender": "female",
+  "asr": "The word is oboe.",
+  "ok": true
+ },
+ {
+  "word": "oboe",
+  "gender": "male",
+  "asr": "The word is oboe.",
+  "ok": true
+ },
+ {
+  "word": "padlock",
+  "gender": "female",
+  "asr": "The word is padlock.",
+  "ok": true
+ },
+ {
+  "word": "padlock",
+  "gender": "male",
+  "asr": "The word is padlock.",
+  "ok": true
+ },
+ {
+  "word": "peapod",
+  "gender": "female",
+  "asr": "The word is peapod.",
+  "ok": true
+ },
+ {
+  "word": "peapod",
+  "gender": "male",
+  "asr": "The word is P-Pod.",
+  "ok": false
+ },
+ {
+  "word": "pegboard",
+  "gender": "female",
+  "asr": "The word is pegboard.",
+  "ok": true
+ },
+ {
+  "word": "pegboard",
+  "gender": "male",
+  "asr": "The word is pegboard.",
+  "ok": true
+ },
+ {
+  "word": "pigtail",
+  "gender": "female",
+  "asr": "The word is pigtail.",
+  "ok": true
+ },
+ {
+  "word": "pigtail",
+  "gender": "male",
+  "asr": "The word is pigtail.",
+  "ok": true
+ },
+ {
+  "word": "pinwheel",
+  "gender": "female",
+  "asr": "The word is pinwheel.",
+  "ok": true
+ },
+ {
+  "word": "pinwheel",
+  "gender": "male",
+  "asr": "The word is pinwheel.",
+  "ok": true
+ },
+ {
+  "word": "pitchfork",
+  "gender": "female",
+  "asr": "The word is pitchfork.",
+  "ok": true
+ },
+ {
+  "word": "pitchfork",
+  "gender": "male",
+  "asr": "The word is pitchfork.",
+  "ok": true
+ },
+ {
+  "word": "postcard",
+  "gender": "female",
+  "asr": "The word is postcard.",
+  "ok": true
+ },
+ {
+  "word": "postcard",
+  "gender": "male",
+  "asr": "The word is postcard.",
+  "ok": true
+ },
+ {
+  "word": "raincoat",
+  "gender": "female",
+  "asr": "The word is raincoat.",
+  "ok": true
+ },
+ {
+  "word": "raincoat",
+  "gender": "male",
+  "asr": "The word is raincoat.",
+  "ok": true
+ },
+ {
+  "word": "rhubarb",
+  "gender": "female",
+  "asr": "The word is rhubarb.",
+  "ok": true
+ },
+ {
+  "word": "rhubarb",
+  "gender": "male",
+  "asr": "The word is rhubarb.",
+  "ok": true
+ },
+ {
+  "word": "rosebud",
+  "gender": "female",
+  "asr": "The word is rosebud.",
+  "ok": true
+ },
+ {
+  "word": "rosebud",
+  "gender": "male",
+  "asr": "The word is rosebud.",
+  "ok": true
+ },
+ {
+  "word": "rucksack",
+  "gender": "female",
+  "asr": "The word is rucksack.",
+  "ok": true
+ },
+ {
+  "word": "rucksack",
+  "gender": "male",
+  "asr": "The word is rucksack.",
+  "ok": true
+ },
+ {
+  "word": "sandbox",
+  "gender": "female",
+  "asr": "The word is sandbox.",
+  "ok": true
+ },
+ {
+  "word": "sandbox",
+  "gender": "male",
+  "asr": "The word is sandbox.",
+  "ok": true
+ },
+ {
+  "word": "sawdust",
+  "gender": "female",
+  "asr": "The word is sawdust.",
+  "ok": true
+ },
+ {
+  "word": "sawdust",
+  "gender": "male",
+  "asr": "The word is sawdust.",
+  "ok": true
+ },
+ {
+  "word": "scarecrow",
+  "gender": "female",
+  "asr": "The word is scarecrow.",
+  "ok": true
+ },
+ {
+  "word": "scarecrow",
+  "gender": "male",
+  "asr": "The word is scarecrow.",
+  "ok": true
+ },
+ {
+  "word": "seashell",
+  "gender": "female",
+  "asr": "The word is seashell.",
+  "ok": true
+ },
+ {
+  "word": "seashell",
+  "gender": "male",
+  "asr": "The word is seashell.",
+  "ok": true
+ },
+ {
+  "word": "shoelace",
+  "gender": "female",
+  "asr": "The word is shoelace.",
+  "ok": true
+ },
+ {
+  "word": "shoelace",
+  "gender": "male",
+  "asr": "The word is shoelace.",
+  "ok": true
+ },
+ {
+  "word": "skateboard",
+  "gender": "female",
+  "asr": "The word is skateboard.",
+  "ok": true
+ },
+ {
+  "word": "skateboard",
+  "gender": "male",
+  "asr": "The word is skateboard.",
+  "ok": true
+ },
+ {
+  "word": "snorkel",
+  "gender": "female",
+  "asr": "The word is snorkel.",
+  "ok": true
+ },
+ {
+  "word": "snorkel",
+  "gender": "male",
+  "asr": "The word is snorkel.",
+  "ok": true
+ },
+ {
+  "word": "snowman",
+  "gender": "female",
+  "asr": "The word is snowman.",
+  "ok": true
+ },
+ {
+  "word": "snowman",
+  "gender": "male",
+  "asr": "The word is snowman.",
+  "ok": true
+ },
+ {
+  "word": "stapler",
+  "gender": "female",
+  "asr": "The word is stapler.",
+  "ok": true
+ },
+ {
+  "word": "stapler",
+  "gender": "male",
+  "asr": "The word is stapler.",
+  "ok": true
+ },
+ {
+  "word": "sundial",
+  "gender": "female",
+  "asr": "The word is sundial.",
+  "ok": true
+ },
+ {
+  "word": "sundial",
+  "gender": "male",
+  "asr": "The word is sundial.",
+  "ok": true
+ },
+ {
+  "word": "surfboard",
+  "gender": "female",
+  "asr": "The word is surfboard.",
+  "ok": true
+ },
+ {
+  "word": "surfboard",
+  "gender": "male",
+  "asr": "The word is surfboard.",
+  "ok": true
+ },
+ {
+  "word": "teacup",
+  "gender": "female",
+  "asr": "The word is teacup.",
+  "ok": true
+ },
+ {
+  "word": "teacup",
+  "gender": "male",
+  "asr": "The word is teacup.",
+  "ok": true
+ },
+ {
+  "word": "teaspoon",
+  "gender": "female",
+  "asr": "The word is teaspoon.",
+  "ok": true
+ },
+ {
+  "word": "teaspoon",
+  "gender": "male",
+  "asr": "The word is teaspoon.",
+  "ok": true
+ },
+ {
+  "word": "tiptoe",
+  "gender": "female",
+  "asr": "The word is tiptoe.",
+  "ok": true
+ },
+ {
+  "word": "tiptoe",
+  "gender": "male",
+  "asr": "The word is tiptoe.",
+  "ok": true
+ },
+ {
+  "word": "toadstool",
+  "gender": "female",
+  "asr": "The word is toadstool.",
+  "ok": true
+ },
+ {
+  "word": "toadstool",
+  "gender": "male",
+  "asr": "The word is toadstool.",
+  "ok": true
+ },
+ {
+  "word": "tomcat",
+  "gender": "female",
+  "asr": "The word is tomcat.",
+  "ok": true
+ },
+ {
+  "word": "tomcat",
+  "gender": "male",
+  "asr": "The word is tomcat.",
+  "ok": true
+ },
+ {
+  "word": "toothbrush",
+  "gender": "female",
+  "asr": "The word is toothbrush.",
+  "ok": true
+ },
+ {
+  "word": "toothbrush",
+  "gender": "male",
+  "asr": "The word is toothbrush.",
+  "ok": true
+ },
+ {
+  "word": "treehouse",
+  "gender": "female",
+  "asr": "The word is tree house.",
+  "ok": false
+ },
+ {
+  "word": "treehouse",
+  "gender": "male",
+  "asr": "The word is treehouse.",
+  "ok": true
+ },
+ {
+  "word": "tugboat",
+  "gender": "female",
+  "asr": "The word is tugboat.",
+  "ok": true
+ },
+ {
+  "word": "tugboat",
+  "gender": "male",
+  "asr": "The word is tugboat.",
+  "ok": true
+ },
+ {
+  "word": "walkway",
+  "gender": "female",
+  "asr": "The word is walkway.",
+  "ok": true
+ },
+ {
+  "word": "walkway",
+  "gender": "male",
+  "asr": "The word is walkway.",
+  "ok": true
+ },
+ {
+  "word": "washtub",
+  "gender": "female",
+  "asr": "The word is washtub.",
+  "ok": true
+ },
+ {
+  "word": "washtub",
+  "gender": "male",
+  "asr": "The word is washtub.",
+  "ok": true
+ },
+ {
+  "word": "wetsuit",
+  "gender": "female",
+  "asr": "The word is wetsuit.",
+  "ok": true
+ },
+ {
+  "word": "wetsuit",
+  "gender": "male",
+  "asr": "The word is wetsuit.",
+  "ok": true
+ },
+ {
+  "word": "wildcat",
+  "gender": "female",
+  "asr": "The word is wildcat.",
+  "ok": true
+ },
+ {
+  "word": "wildcat",
+  "gender": "male",
+  "asr": "The word is wildcat.",
+  "ok": true
+ },
+ {
+  "word": "wishbone",
+  "gender": "female",
+  "asr": "The word is wishbone.",
+  "ok": true
+ },
+ {
+  "word": "wishbone",
+  "gender": "male",
+  "asr": "The word is wishbone.",
+  "ok": true
+ },
+ {
+  "word": "woodchuck",
+  "gender": "female",
+  "asr": "The word is woodchuck.",
+  "ok": true
+ },
+ {
+  "word": "woodchuck",
+  "gender": "male",
+  "asr": "The word is woodchuck.",
+  "ok": true
+ }
+]

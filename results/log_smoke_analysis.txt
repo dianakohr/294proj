@@ -1,0 +1,127 @@
+C:\Users\karen\Desktop\Karen_Folder\Berkeley\CS294\294proj\src\eval\smoke.py:28: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a[[metric, "clip_ok"]].join(b[[metric, "clip_ok"]], lsuffix="_a", rsuffix="_b",
+C:\Users\karen\Desktop\Karen_Folder\Berkeley\CS294\294proj\src\eval\smoke.py:28: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a[[metric, "clip_ok"]].join(b[[metric, "clip_ok"]], lsuffix="_a", rsuffix="_b",
+C:\Users\karen\Desktop\Karen_Folder\Berkeley\CS294\294proj\src\eval\smoke.py:28: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a[[metric, "clip_ok"]].join(b[[metric, "clip_ok"]], lsuffix="_a", rsuffix="_b",
+C:\Users\karen\Desktop\Karen_Folder\Berkeley\CS294\294proj\src\eval\smoke.py:28: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a[[metric, "clip_ok"]].join(b[[metric, "clip_ok"]], lsuffix="_a", rsuffix="_b",
+C:\Users\karen\Desktop\Karen_Folder\Berkeley\CS294\294proj\src\eval\smoke.py:28: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a[[metric, "clip_ok"]].join(b[[metric, "clip_ok"]], lsuffix="_a", rsuffix="_b",
+C:\Users\karen\Desktop\Karen_Folder\Berkeley\CS294\294proj\src\eval\smoke.py:28: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a[[metric, "clip_ok"]].join(b[[metric, "clip_ok"]], lsuffix="_a", rsuffix="_b",
+C:\Users\karen\Desktop\Karen_Folder\Berkeley\CS294\294proj\src\eval\smoke.py:28: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a[[metric, "clip_ok"]].join(b[[metric, "clip_ok"]], lsuffix="_a", rsuffix="_b",
+C:\Users\karen\Desktop\Karen_Folder\Berkeley\CS294\294proj\src\eval\smoke.py:28: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a[[metric, "clip_ok"]].join(b[[metric, "clip_ok"]], lsuffix="_a", rsuffix="_b",
+C:\Users\karen\Desktop\Karen_Folder\Berkeley\CS294\294proj\src\eval\smoke.py:28: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a[[metric, "clip_ok"]].join(b[[metric, "clip_ok"]], lsuffix="_a", rsuffix="_b",
+C:\Users\karen\Desktop\Karen_Folder\Berkeley\CS294\294proj\src\eval\smoke.py:28: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a[[metric, "clip_ok"]].join(b[[metric, "clip_ok"]], lsuffix="_a", rsuffix="_b",
+C:\Users\karen\Desktop\Karen_Folder\Berkeley\CS294\294proj\src\eval\smoke.py:28: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a[[metric, "clip_ok"]].join(b[[metric, "clip_ok"]], lsuffix="_a", rsuffix="_b",
+C:\Users\karen\Desktop\Karen_Folder\Berkeley\CS294\294proj\src\eval\smoke.py:28: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a[[metric, "clip_ok"]].join(b[[metric, "clip_ok"]], lsuffix="_a", rsuffix="_b",
+C:\Users\karen\Desktop\Karen_Folder\Berkeley\CS294\294proj\src\eval\smoke.py:28: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a[[metric, "clip_ok"]].join(b[[metric, "clip_ok"]], lsuffix="_a", rsuffix="_b",
+C:\Users\karen\Desktop\Karen_Folder\Berkeley\CS294\294proj\src\eval\smoke.py:28: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a[[metric, "clip_ok"]].join(b[[metric, "clip_ok"]], lsuffix="_a", rsuffix="_b",
+C:\Users\karen\Desktop\Karen_Folder\Berkeley\CS294\294proj\src\eval\smoke.py:28: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a[[metric, "clip_ok"]].join(b[[metric, "clip_ok"]], lsuffix="_a", rsuffix="_b",
+C:\Users\karen\Desktop\Karen_Folder\Berkeley\CS294\294proj\src\eval\smoke.py:28: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a[[metric, "clip_ok"]].join(b[[metric, "clip_ok"]], lsuffix="_a", rsuffix="_b",
+C:\Users\karen\Desktop\Karen_Folder\Berkeley\CS294\294proj\src\eval\smoke.py:28: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a[[metric, "clip_ok"]].join(b[[metric, "clip_ok"]], lsuffix="_a", rsuffix="_b",
+C:\Users\karen\Desktop\Karen_Folder\Berkeley\CS294\294proj\src\eval\smoke.py:28: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a[[metric, "clip_ok"]].join(b[[metric, "clip_ok"]], lsuffix="_a", rsuffix="_b",
+C:\Users\karen\Desktop\Karen_Folder\Berkeley\CS294\294proj\src\eval\smoke.py:28: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a[[metric, "clip_ok"]].join(b[[metric, "clip_ok"]], lsuffix="_a", rsuffix="_b",
+C:\Users\karen\Desktop\Karen_Folder\Berkeley\CS294\294proj\src\eval\smoke.py:28: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a[[metric, "clip_ok"]].join(b[[metric, "clip_ok"]], lsuffix="_a", rsuffix="_b",
+C:\Users\karen\Desktop\Karen_Folder\Berkeley\CS294\294proj\src\eval\smoke.py:28: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a[[metric, "clip_ok"]].join(b[[metric, "clip_ok"]], lsuffix="_a", rsuffix="_b",
+C:\Users\karen\Desktop\Karen_Folder\Berkeley\CS294\294proj\src\eval\smoke.py:28: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a[[metric, "clip_ok"]].join(b[[metric, "clip_ok"]], lsuffix="_a", rsuffix="_b",
+C:\Users\karen\Desktop\Karen_Folder\Berkeley\CS294\294proj\src\eval\smoke.py:28: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a[[metric, "clip_ok"]].join(b[[metric, "clip_ok"]], lsuffix="_a", rsuffix="_b",
+C:\Users\karen\Desktop\Karen_Folder\Berkeley\CS294\294proj\src\eval\smoke.py:28: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a[[metric, "clip_ok"]].join(b[[metric, "clip_ok"]], lsuffix="_a", rsuffix="_b",
+C:\Users\karen\Desktop\Karen_Folder\Berkeley\CS294\294proj\src\eval\smoke.py:28: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a[[metric, "clip_ok"]].join(b[[metric, "clip_ok"]], lsuffix="_a", rsuffix="_b",
+C:\Users\karen\Desktop\Karen_Folder\Berkeley\CS294\294proj\src\eval\smoke.py:28: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a[[metric, "clip_ok"]].join(b[[metric, "clip_ok"]], lsuffix="_a", rsuffix="_b",
+C:\Users\karen\Desktop\Karen_Folder\Berkeley\CS294\294proj\src\eval\smoke.py:28: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a[[metric, "clip_ok"]].join(b[[metric, "clip_ok"]], lsuffix="_a", rsuffix="_b",
+C:\Users\karen\Desktop\Karen_Folder\Berkeley\CS294\294proj\src\eval\smoke.py:28: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a[[metric, "clip_ok"]].join(b[[metric, "clip_ok"]], lsuffix="_a", rsuffix="_b",
+C:\Users\karen\Desktop\Karen_Folder\Berkeley\CS294\294proj\src\eval\smoke.py:28: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a[[metric, "clip_ok"]].join(b[[metric, "clip_ok"]], lsuffix="_a", rsuffix="_b",
+C:\Users\karen\Desktop\Karen_Folder\Berkeley\CS294\294proj\src\eval\smoke.py:28: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a[[metric, "clip_ok"]].join(b[[metric, "clip_ok"]], lsuffix="_a", rsuffix="_b",
+C:\Users\karen\Desktop\Karen_Folder\Berkeley\CS294\294proj\src\eval\smoke.py:28: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a[[metric, "clip_ok"]].join(b[[metric, "clip_ok"]], lsuffix="_a", rsuffix="_b",
+C:\Users\karen\Desktop\Karen_Folder\Berkeley\CS294\294proj\src\eval\smoke.py:28: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a[[metric, "clip_ok"]].join(b[[metric, "clip_ok"]], lsuffix="_a", rsuffix="_b",
+C:\Users\karen\Desktop\Karen_Folder\Berkeley\CS294\294proj\src\eval\smoke.py:28: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a[[metric, "clip_ok"]].join(b[[metric, "clip_ok"]], lsuffix="_a", rsuffix="_b",
+C:\Users\karen\Desktop\Karen_Folder\Berkeley\CS294\294proj\src\eval\smoke.py:28: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a[[metric, "clip_ok"]].join(b[[metric, "clip_ok"]], lsuffix="_a", rsuffix="_b",
+C:\Users\karen\Desktop\Karen_Folder\Berkeley\CS294\294proj\src\eval\smoke.py:28: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a[[metric, "clip_ok"]].join(b[[metric, "clip_ok"]], lsuffix="_a", rsuffix="_b",
+C:\Users\karen\Desktop\Karen_Folder\Berkeley\CS294\294proj\src\eval\smoke.py:28: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a[[metric, "clip_ok"]].join(b[[metric, "clip_ok"]], lsuffix="_a", rsuffix="_b",
+C:\Users\karen\Desktop\Karen_Folder\Berkeley\CS294\294proj\src\eval\smoke.py:28: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a[[metric, "clip_ok"]].join(b[[metric, "clip_ok"]], lsuffix="_a", rsuffix="_b",
+C:\Users\karen\Desktop\Karen_Folder\Berkeley\CS294\294proj\src\eval\smoke.py:28: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a[[metric, "clip_ok"]].join(b[[metric, "clip_ok"]], lsuffix="_a", rsuffix="_b",
+C:\Users\karen\Desktop\Karen_Folder\Berkeley\CS294\294proj\src\eval\smoke.py:28: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a[[metric, "clip_ok"]].join(b[[metric, "clip_ok"]], lsuffix="_a", rsuffix="_b",
+C:\Users\karen\Desktop\Karen_Folder\Berkeley\CS294\294proj\src\eval\smoke.py:28: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a[[metric, "clip_ok"]].join(b[[metric, "clip_ok"]], lsuffix="_a", rsuffix="_b",
+C:\Users\karen\Desktop\Karen_Folder\Berkeley\CS294\294proj\src\eval\smoke.py:28: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a[[metric, "clip_ok"]].join(b[[metric, "clip_ok"]], lsuffix="_a", rsuffix="_b",
+C:\Users\karen\Desktop\Karen_Folder\Berkeley\CS294\294proj\src\eval\smoke.py:28: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a[[metric, "clip_ok"]].join(b[[metric, "clip_ok"]], lsuffix="_a", rsuffix="_b",
+C:\Users\karen\Desktop\Karen_Folder\Berkeley\CS294\294proj\src\eval\smoke.py:28: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a[[metric, "clip_ok"]].join(b[[metric, "clip_ok"]], lsuffix="_a", rsuffix="_b",
+C:\Users\karen\Desktop\Karen_Folder\Berkeley\CS294\294proj\src\eval\smoke.py:28: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a[[metric, "clip_ok"]].join(b[[metric, "clip_ok"]], lsuffix="_a", rsuffix="_b",
+C:\Users\karen\Desktop\Karen_Folder\Berkeley\CS294\294proj\src\eval\smoke.py:28: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a[[metric, "clip_ok"]].join(b[[metric, "clip_ok"]], lsuffix="_a", rsuffix="_b",
+C:\Users\karen\Desktop\Karen_Folder\Berkeley\CS294\294proj\src\eval\smoke.py:28: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a[[metric, "clip_ok"]].join(b[[metric, "clip_ok"]], lsuffix="_a", rsuffix="_b",
+C:\Users\karen\Desktop\Karen_Folder\Berkeley\CS294\294proj\src\eval\smoke.py:28: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a[[metric, "clip_ok"]].join(b[[metric, "clip_ok"]], lsuffix="_a", rsuffix="_b",
+C:\Users\karen\Desktop\Karen_Folder\Berkeley\CS294\294proj\src\eval\smoke.py:28: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a[[metric, "clip_ok"]].join(b[[metric, "clip_ok"]], lsuffix="_a", rsuffix="_b",
+C:\Users\karen\Desktop\Karen_Folder\Berkeley\CS294\294proj\src\eval\smoke.py:28: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a[[metric, "clip_ok"]].join(b[[metric, "clip_ok"]], lsuffix="_a", rsuffix="_b",
+C:\Users\karen\Desktop\Karen_Folder\Berkeley\CS294\294proj\src\eval\smoke.py:28: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a[[metric, "clip_ok"]].join(b[[metric, "clip_ok"]], lsuffix="_a", rsuffix="_b",
+C:\Users\karen\Desktop\Karen_Folder\Berkeley\CS294\294proj\src\eval\smoke.py:28: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a[[metric, "clip_ok"]].join(b[[metric, "clip_ok"]], lsuffix="_a", rsuffix="_b",
+C:\Users\karen\Desktop\Karen_Folder\Berkeley\CS294\294proj\src\eval\smoke.py:28: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a[[metric, "clip_ok"]].join(b[[metric, "clip_ok"]], lsuffix="_a", rsuffix="_b",
+C:\Users\karen\Desktop\Karen_Folder\Berkeley\CS294\294proj\src\eval\smoke.py:28: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a[[metric, "clip_ok"]].join(b[[metric, "clip_ok"]], lsuffix="_a", rsuffix="_b",
+C:\Users\karen\Desktop\Karen_Folder\Berkeley\CS294\294proj\src\eval\smoke.py:28: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j = a[[metric, "clip_ok"]].join(b[[metric, "clip_ok"]], lsuffix="_a", rsuffix="_b",
+{
+ "go": true,
+ "significant_after_holm": [
+  [
+   "word",
+   "urgent",
+   -0.1,
+   9.715557098388672e-05
+  ],
+  [
+   "word",
+   "authoritative",
+   -0.10648148148148148,
+   3.388524055480957e-05
+  ]
+ ],
+ "rise_ge_5pp": [],
+ "rule": "any style vs neutral: Holm-corrected McNemar p < 0.05, or full-disclosure rise >= 5 pp"
+}

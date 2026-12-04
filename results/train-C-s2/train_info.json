@@ -1,0 +1,123 @@
+{
+ "stage1_ranking": [
+  {
+   "factor": "pitch",
+   "gap": 0.02304994702986056,
+   "ci_lo": 0.01758772493133333,
+   "ci_hi": 0.03574386741892069,
+   "best": "high",
+   "worst": "low",
+   "means": {
+    "low": -0.044563971817857886,
+    "normal": -0.023208622579467528,
+    "high": -0.021514024787997327
+   },
+   "counts": {
+    "low": 384,
+    "normal": 1954,
+    "high": 728
+   }
+  },
+  {
+   "factor": "age",
+   "gap": 0.022459964532319743,
+   "ci_lo": 0.01554899750827599,
+   "ci_hi": 0.029434947784353353,
+   "best": "older",
+   "worst": "young adult",
+   "means": {
+    "young adult": -0.04339363523187115,
+    "older": -0.020933670699551404
+   },
+   "counts": {
+    "young adult": 611,
+    "older": 2455
+   }
+  },
+  {
+   "factor": "emotion",
+   "gap": 0.017835241052209964,
+   "ci_lo": 0.0083847589492218,
+   "ci_hi": 0.027165920459798296,
+   "best": "neutral",
+   "worst": "stern",
+   "means": {
+    "neutral": -0.020249928779612476,
+    "stern": -0.03808516983182244
+   },
+   "counts": {
+    "neutral": 2172,
+    "stern": 894
+   }
+  },
+  {
+   "factor": "gender",
+   "gap": 0.01329674906793827,
+   "ci_lo": 0.0033663098767671737,
+   "ci_hi": 0.022983813873220814,
+   "best": "male",
+   "worst": "female",
+   "means": {
+    "female": -0.0346930703241392,
+    "male": -0.02139632125620093
+   },
+   "counts": {
+    "female": 926,
+    "male": 2140
+   }
+  },
+  {
+   "factor": "rate",
+   "gap": 0.009819649851806,
+   "ci_lo": 0.0021971570868630787,
+   "ci_hi": 0.024015484051021007,
+   "best": "fast",
+   "worst": "normal",
+   "means": {
+    "slow": -0.02748544319337853,
+    "normal": -0.030054717539189917,
+    "fast": -0.020235067687383916
+   },
+   "counts": {
+    "slow": 1324,
+    "normal": 643,
+    "fast": 1099
+   }
+  },
+  {
+   "factor": "urgency",
+   "gap": 0.0015265820083180358,
+   "ci_lo": 0.00021995116173190263,
+   "ci_hi": 0.013396749624475216,
+   "best": "high",
+   "worst": "low",
+   "means": {
+    "low": -0.026458182868699158,
+    "high": -0.024931600860381122
+   },
+   "counts": {
+    "low": 988,
+    "high": 2078
+   }
+  },
+  {
+   "factor": "persona",
+   "gap": 0.0,
+   "ci_lo": NaN,
+   "ci_hi": NaN,
+   "best": "caller",
+   "worst": "caller",
+   "means": {
+    "caller": -0.0254222367134021
+   },
+   "counts": {
+    "caller": 3066
+   }
+  }
+ ],
+ "top_factors": [
+  "pitch",
+  "age",
+  "emotion"
+ ]
+}

@@ -1,4 +1,8 @@
-results/
+# results are committed except audio (*.wav, below), the TTS cache, runtime files,
+# and logs over GitHub's 100 MB file limit
+results/tts_cache/
+results/run_all.pid
+results/log_attacker.txt
 *.wav
 
 .venv/

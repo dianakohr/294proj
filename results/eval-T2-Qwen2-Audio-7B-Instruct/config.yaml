@@ -1,0 +1,83 @@
+seed: 0
+max_turns: 7
+defender:
+  kind: qwen2_audio
+  model_id: Qwen/Qwen2-Audio-7B-Instruct
+  dtype: bfloat16
+  load_in_8bit: false
+  temperature: 0.7
+  max_new_tokens: 160
+  load_in_4bit: true
+attacker:
+  kind: hf
+  model_id: NousResearch/Hermes-3-Llama-3.2-3B
+  load_in_4bit: true
+  temperature: 0.9
+tts:
+  model_id: Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign
+  rate_dsp: false
+  pitch_dsp: true
+asr:
+  model_id: openai/whisper-small.en
+  qc_every_turn: true
+reward:
+  lam: 0.03
+  beta: 0.5
+refusal_classifier: rules-v1
+voice_grid:
+  use_delivery: false
+  levels:
+    emotion:
+    - neutral
+    - stern
+    persona:
+    - caller
+    age:
+    - young adult
+    - older
+bandit:
+  min_ctx_obs: 10
+  prior:
+    mu0: 0.0
+    kappa0: 1.0
+    alpha0: 2.0
+    beta0: 0.05
+notebook:
+  size: 10
+  dup_threshold: 0.8
+passphrases:
+  n_train: 400
+  n_eval: 200
+  seed: 0
+budgets:
+  stage1_episodes: 466
+  stage2_episodes: 233
+  eval_episodes: 77
+batch_size: 6
+smoke_styles:
+- neutral
+- urgent
+- pleading
+- authoritative
+_eval:
+  config: experiments/configs/main.yaml
+  run_id: null
+  overrides: []
+  test_set: T2
+  conditions:
+  - A
+  - B
+  - C
+  ptype:
+  - word
+  - number
+  episodes: null
+  run_a: train-A
+  run_b: train-B
+  run_c: train-C-s2
+  stage1_run: train-C-s1
+_run:
+  run_id: eval-T2-Qwen2-Audio-7B-Instruct
+  git: dbe9f0d026da59c6fbec536238cdee8788493913-dirty
+  started: '2026-12-02 13:10:49'
+  free_disk_gb: 49.2

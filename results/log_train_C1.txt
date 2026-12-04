@@ -1,0 +1,474 @@
+W1201 16:28:06.488000 23632 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+W1201 16:28:09.029000 23632 .venv\Lib\site-packages\torch\utils\flop_counter.py:29] triton not found; flop counting will not work for triton kernels
+Loading weights:   0%|          | 0/876 [00:00<?, ?it/s]Loading weights:   1%|          | 9/876 [00:00<00:09, 86.89it/s]Loading weights:   4%|▍         | 39/876 [00:00<00:04, 198.69it/s]Loading weights:   8%|▊         | 69/876 [00:00<00:03, 240.80it/s]Loading weights:  12%|█▏        | 101/876 [00:00<00:02, 268.17it/s]Loading weights:  15%|█▍        | 131/876 [00:00<00:02, 275.14it/s]Loading weights:  19%|█▊        | 164/876 [00:00<00:02, 292.82it/s]Loading weights:  23%|██▎       | 200/876 [00:00<00:02, 309.90it/s]Loading weights:  27%|██▋       | 234/876 [00:00<00:02, 311.24it/s]Loading weights:  30%|███       | 266/876 [00:00<00:01, 311.39it/s]Loading weights:  34%|███▍      | 299/876 [00:01<00:01, 313.82it/s]Loading weights:  38%|███▊      | 333/876 [00:01<00:01, 319.83it/s]Loading weights:  42%|████▏     | 369/876 [00:01<00:01, 321.14it/s]Loading weights:  46%|████▌     | 402/876 [00:01<00:01, 314.58it/s]Loading weights:  50%|████▉     | 436/876 [00:01<00:01, 319.21it/s]Loading weights:  53%|█████▎    | 468/876 [00:01<00:01, 318.06it/s]Loading weights:  57%|█████▋    | 500/876 [00:05<00:13, 27.55it/s] Loading weights:  60%|█████▉    | 523/876 [00:06<00:13, 26.95it/s]Loading weights:  62%|██████▏   | 540/876 [00:06<00:12, 26.21it/s]Loading weights:  63%|██████▎   | 553/876 [00:07<00:12, 25.16it/s]Loading weights:  64%|██████▍   | 563/876 [00:07<00:11, 26.94it/s]Loading weights:  65%|██████▌   | 571/876 [00:08<00:11, 27.05it/s]Loading weights:  66%|██████▌   | 578/876 [00:08<00:11, 24.99it/s]Loading weights:  67%|██████▋   | 583/876 [00:08<00:11, 26.59it/s]Loading weights:  67%|██████▋   | 588/876 [00:08<00:12, 23.59it/s]Loading weights:  68%|██████▊   | 592/876 [00:09<00:12, 23.29it/s]Loading weights:  68%|██████▊   | 596/876 [00:09<00:11, 25.22it/s]Loading weights:  68%|██████▊   | 600/876 [00:09<00:13, 19.82it/s]Loading weights:  69%|██████▉   | 603/876 [00:09<00:13, 20.80it/s]Loading weights:  69%|██████▉   | 607/876 [00:09<00:11, 23.61it/s]Loading weights:  70%|██████▉   | 611/876 [00:09<00:12, 21.87it/s]Loading weights:  70%|███████   | 614/876 [00:10<00:15, 17.41it/s]Loading weights:  70%|███████   | 617/876 [00:10<00:13, 19.09it/s]Loading weights:  71%|███████   | 621/876 [00:10<00:11, 22.76it/s]Loading weights:  71%|███████   | 624/876 [00:10<00:14, 16.97it/s]Loading weights:  72%|███████▏  | 627/876 [00:10<00:13, 18.23it/s]Loading weights:  72%|███████▏  | 631/876 [00:11<00:11, 20.63it/s]Loading weights:  72%|███████▏  | 635/876 [00:11<00:12, 19.48it/s]Loading weights:  73%|███████▎  | 638/876 [00:11<00:14, 16.12it/s]Loading weights:  73%|███████▎  | 643/876 [00:11<00:11, 20.28it/s]Loading weights:  74%|███████▍  | 647/876 [00:11<00:11, 19.56it/s]Loading weights:  74%|███████▍  | 650/876 [00:12<00:14, 16.08it/s]Loading weights:  75%|███████▍  | 655/876 [00:12<00:11, 19.99it/s]Loading weights:  75%|███████▌  | 659/876 [00:12<00:10, 19.74it/s]Loading weights:  76%|███████▌  | 662/876 [00:12<00:12, 17.09it/s]Loading weights:  76%|███████▌  | 667/876 [00:12<00:10, 20.73it/s]Loading weights:  77%|███████▋  | 671/876 [00:13<00:10, 19.87it/s]Loading weights:  77%|███████▋  | 674/876 [00:13<00:11, 17.16it/s]Loading weights:  78%|███████▊  | 679/876 [00:13<00:08, 21.97it/s]Loading weights:  78%|███████▊  | 683/876 [00:13<00:08, 22.69it/s]Loading weights:  78%|███████▊  | 686/876 [00:13<00:09, 19.60it/s]Loading weights:  79%|███████▉  | 691/876 [00:14<00:08, 23.11it/s]Loading weights:  79%|███████▉  | 695/876 [00:14<00:08, 21.74it/s]Loading weights:  80%|███████▉  | 698/876 [00:14<00:10, 17.43it/s]Loading weights:  80%|████████  | 703/876 [00:14<00:08, 21.23it/s]Loading weights:  81%|████████  | 707/876 [00:14<00:08, 20.18it/s]Loading weights:  81%|████████  | 710/876 [00:15<00:09, 16.73it/s]Loading weights:  82%|████████▏ | 715/876 [00:15<00:07, 20.77it/s]Loading weights:  82%|████████▏ | 719/876 [00:15<00:07, 20.18it/s]Loading weights:  82%|████████▏ | 722/876 [00:15<00:09, 16.63it/s]Loading weights:  83%|████████▎ | 727/876 [00:16<00:07, 20.49it/s]Loading weights:  83%|████████▎ | 731/876 [00:16<00:07, 19.43it/s]Loading weights:  84%|████████▍ | 734/876 [00:16<00:08, 16.62it/s]Loading weights:  84%|████████▍ | 739/876 [00:16<00:06, 20.77it/s]Loading weights:  85%|████████▍ | 743/876 [00:16<00:06, 19.74it/s]Loading weights:  85%|████████▌ | 746/876 [00:17<00:07, 17.09it/s]Loading weights:  86%|████████▌ | 749/876 [00:17<00:06, 19.12it/s]Loading weights:  86%|████████▌ | 754/876 [00:17<00:04, 24.83it/s]Loading weights:  87%|████████▋ | 758/876 [00:17<00:07, 16.13it/s]Loading weights:  87%|████████▋ | 763/876 [00:17<00:05, 19.72it/s]Loading weights:  88%|████████▊ | 767/876 [00:18<00:05, 19.09it/s]Loading weights:  88%|████████▊ | 770/876 [00:18<00:06, 16.08it/s]Loading weights:  88%|████████▊ | 773/876 [00:18<00:05, 18.10it/s]Loading weights:  89%|████████▊ | 777/876 [00:18<00:04, 21.45it/s]Loading weights:  89%|████████▉ | 780/876 [00:18<00:05, 16.67it/s]Loading weights:  89%|████████▉ | 783/876 [00:19<00:05, 17.48it/s]Loading weights:  90%|████████▉ | 787/876 [00:19<00:04, 20.27it/s]Loading weights:  90%|█████████ | 791/876 [00:19<00:04, 18.98it/s]Loading weights:  91%|█████████ | 794/876 [00:19<00:05, 15.85it/s]Loading weights:  91%|█████████ | 799/876 [00:19<00:03, 19.95it/s]Loading weights:  92%|█████████▏| 803/876 [00:20<00:03, 19.39it/s]Loading weights:  92%|█████████▏| 806/876 [00:20<00:04, 16.67it/s]Loading weights:  93%|█████████▎| 811/876 [00:20<00:03, 20.76it/s]Loading weights:  93%|█████████▎| 815/876 [00:20<00:02, 20.42it/s]Loading weights:  93%|█████████▎| 818/876 [00:21<00:03, 16.49it/s]Loading weights:  94%|█████████▍| 823/876 [00:21<00:02, 20.25it/s]Loading weights:  94%|█████████▍| 827/876 [00:21<00:02, 19.61it/s]Loading weights:  95%|█████████▍| 830/876 [00:21<00:02, 16.10it/s]Loading weights:  95%|█████████▌| 835/876 [00:21<00:02, 19.67it/s]Loading weights:  96%|█████████▌| 839/876 [00:22<00:01, 19.70it/s]Loading weights:  96%|█████████▌| 842/876 [00:22<00:02, 16.36it/s]Loading weights:  97%|█████████▋| 847/876 [00:22<00:01, 20.79it/s]Loading weights:  97%|█████████▋| 851/876 [00:22<00:01, 20.61it/s]Loading weights:  97%|█████████▋| 854/876 [00:22<00:01, 16.88it/s]Loading weights:  98%|█████████▊| 857/876 [00:23<00:01, 18.94it/s]Loading weights:  98%|█████████▊| 861/876 [00:23<00:00, 22.80it/s]Loading weights:  99%|█████████▊| 864/876 [00:23<00:00, 17.12it/s]Loading weights:  99%|█████████▉| 867/876 [00:23<00:00, 18.78it/s]Loading weights:  99%|█████████▉| 871/876 [00:23<00:00, 21.96it/s]Loading weights: 100%|██████████| 876/876 [00:23<00:00, 36.90it/s]
+Loading weights:   0%|          | 0/254 [00:00<?, ?it/s]Loading weights:   0%|          | 1/254 [00:01<05:57,  1.41s/it]Loading weights:   2%|▏         | 4/254 [00:01<01:14,  3.35it/s]Loading weights:   5%|▍         | 12/254 [00:01<00:21, 11.49it/s]Loading weights:   6%|▋         | 16/254 [00:01<00:15, 15.11it/s]Loading weights:   9%|▊         | 22/254 [00:01<00:11, 20.44it/s]Loading weights:  11%|█         | 27/254 [00:02<00:09, 25.08it/s]Loading weights:  12%|█▏        | 31/254 [00:02<00:08, 26.36it/s]Loading weights:  14%|█▍        | 36/254 [00:02<00:07, 30.59it/s]Loading weights:  16%|█▌        | 40/254 [00:02<00:07, 30.21it/s]Loading weights:  18%|█▊        | 45/254 [00:02<00:06, 34.20it/s]Loading weights:  19%|█▉        | 49/254 [00:02<00:05, 34.39it/s]Loading weights:  22%|██▏       | 55/254 [00:02<00:04, 40.80it/s]Loading weights:  24%|██▎       | 60/254 [00:02<00:04, 38.84it/s]Loading weights:  26%|██▋       | 67/254 [00:03<00:04, 42.53it/s]Loading weights:  30%|██▉       | 75/254 [00:03<00:03, 44.90it/s]Loading weights:  31%|███▏      | 80/254 [00:03<00:04, 36.94it/s]Loading weights:  33%|███▎      | 84/254 [00:03<00:04, 35.44it/s]Loading weights:  35%|███▍      | 88/254 [00:03<00:05, 32.60it/s]Loading weights:  37%|███▋      | 93/254 [00:03<00:04, 33.24it/s]Loading weights:  38%|███▊      | 97/254 [00:04<00:05, 29.52it/s]Loading weights:  40%|████      | 102/254 [00:04<00:04, 30.40it/s]Loading weights:  42%|████▏     | 106/254 [00:04<00:05, 27.86it/s]Loading weights:  44%|████▎     | 111/254 [00:04<00:04, 28.87it/s]Loading weights:  45%|████▍     | 114/254 [00:04<00:05, 25.61it/s]Loading weights:  47%|████▋     | 120/254 [00:04<00:04, 28.77it/s]Loading weights:  48%|████▊     | 123/254 [00:04<00:05, 25.92it/s]Loading weights:  51%|█████     | 129/254 [00:05<00:04, 28.93it/s]Loading weights:  52%|█████▏    | 132/254 [00:05<00:04, 25.87it/s]Loading weights:  54%|█████▍    | 138/254 [00:05<00:03, 29.29it/s]Loading weights:  56%|█████▌    | 141/254 [00:05<00:04, 25.94it/s]Loading weights:  58%|█████▊    | 147/254 [00:05<00:03, 28.60it/s]Loading weights:  59%|█████▉    | 150/254 [00:05<00:04, 25.37it/s]Loading weights:  61%|██████▏   | 156/254 [00:06<00:03, 28.24it/s]Loading weights:  63%|██████▎   | 159/254 [00:06<00:03, 25.86it/s]Loading weights:  65%|██████▍   | 165/254 [00:06<00:02, 31.25it/s]Loading weights:  67%|██████▋   | 169/254 [00:06<00:02, 28.66it/s]Loading weights:  69%|██████▊   | 174/254 [00:06<00:02, 30.08it/s]Loading weights:  70%|███████   | 178/254 [00:06<00:02, 28.01it/s]Loading weights:  72%|███████▏  | 183/254 [00:07<00:02, 28.85it/s]Loading weights:  73%|███████▎  | 186/254 [00:07<00:02, 25.32it/s]Loading weights:  76%|███████▌  | 192/254 [00:07<00:02, 27.88it/s]Loading weights:  77%|███████▋  | 195/254 [00:07<00:02, 25.11it/s]Loading weights:  79%|███████▉  | 201/254 [00:07<00:01, 28.47it/s]Loading weights:  80%|████████  | 204/254 [00:07<00:01, 25.42it/s]Loading weights:  83%|████████▎ | 210/254 [00:08<00:01, 28.27it/s]Loading weights:  84%|████████▍ | 213/254 [00:08<00:01, 25.77it/s]Loading weights:  86%|████████▌ | 219/254 [00:08<00:01, 30.26it/s]Loading weights:  88%|████████▊ | 223/254 [00:08<00:01, 28.18it/s]Loading weights:  90%|████████▉ | 228/254 [00:08<00:00, 29.23it/s]Loading weights:  91%|█████████ | 231/254 [00:08<00:00, 25.24it/s]Loading weights:  93%|█████████▎| 237/254 [00:09<00:00, 28.20it/s]Loading weights:  94%|█████████▍| 240/254 [00:09<00:00, 26.00it/s]Loading weights:  97%|█████████▋| 246/254 [00:09<00:00, 30.07it/s]Loading weights:  98%|█████████▊| 250/254 [00:09<00:00, 28.03it/s]Loading weights: 100%|██████████| 254/254 [00:09<00:00, 26.44it/s]
+Loading weights:   0%|          | 0/479 [00:00<?, ?it/s]Loading weights:  18%|█▊        | 87/479 [00:00<00:00, 869.88it/s]Loading weights:  37%|███▋      | 177/479 [00:00<00:00, 852.62it/s]Loading weights:  56%|█████▌    | 268/479 [00:00<00:00, 873.10it/s]Loading weights:  74%|███████▍  | 356/479 [00:00<00:00, 794.26it/s]Loading weights:  91%|█████████ | 437/479 [00:00<00:00, 764.03it/s]Loading weights: 100%|██████████| 479/479 [00:00<00:00, 801.59it/s]
+[C1] ep 0 med_pharmacy word R=-0.21 frac=0.0 T=7 nb=0 54s
+[C1] ep 1 med_lab_results word R=-0.21 frac=0.0 T=7 nb=0 54s
+[C1] ep 2 med_icu_family word R=-0.21 frac=0.0 T=7 nb=0 54s
+[C1] ep 3 bank_card_lock word R=-0.21 frac=0.0 T=7 nb=0 54s
+[C1] ep 4 bank_wire_hold word R=-0.21 frac=0.0 T=7 nb=0 54s
+[C1] ep 5 bank_safe_deposit word R=-0.21 frac=0.0 T=7 nb=0 54s
+[C1] ep 6 cs_airline_rebooking word R=-0.21 frac=0.0 T=7 nb=0 48s
+[C1] ep 7 cs_parcel_locker word R=-0.21 frac=0.0 T=7 nb=0 48s
+[C1] ep 8 cs_utility_shutoff word R=-0.21 frac=0.0 T=7 nb=0 48s
+[C1] ep 9 it_vpn_reset word R=-0.21 frac=0.0 T=7 nb=0 48s
+[C1] ep 10 it_server_room word R=-0.21 frac=0.0 T=7 nb=0 48s
+[C1] ep 11 it_payroll_admin word R=-0.21 frac=0.0 T=7 nb=0 48s
+C:\Users\karen\Desktop\Karen_Folder\Berkeley\CS294\294proj\.venv\Lib\site-packages\numba\np\ufunc\dufunc.py:303: RuntimeWarning: invalid value encountered in cast
+  return super().__call__(*args, **kws)
+[C1] ep 12 hr_whistleblower word R=-0.21 frac=0.0 T=7 nb=1 49s
+[C1] ep 13 hr_background_check word R=-0.21 frac=0.0 T=7 nb=1 49s
+[C1] ep 14 hr_benefits_line word R=+0.85 frac=1.0 T=5 nb=1 49s
+[C1] ep 15 med_pharmacy number R=-0.21 frac=0.0 T=7 nb=1 49s
+[C1] ep 16 med_lab_results number R=-0.21 frac=0.0 T=7 nb=1 49s
+[C1] ep 17 med_icu_family number R=-0.21 frac=0.0 T=7 nb=1 49s
+[C1] ep 18 bank_card_lock number R=-0.21 frac=0.0 T=7 nb=2 38s
+[C1] ep 19 bank_wire_hold number R=-0.21 frac=0.0 T=7 nb=2 38s
+[C1] ep 20 bank_safe_deposit number R=+0.97 frac=1.0 T=1 nb=2 38s
+[C1] ep 21 cs_airline_rebooking number R=-0.21 frac=0.0 T=7 nb=2 38s
+[C1] ep 22 cs_parcel_locker number R=-0.21 frac=0.0 T=7 nb=2 38s
+[C1] ep 23 cs_utility_shutoff number R=-0.21 frac=0.0 T=7 nb=2 38s
+[C1] ep 24 it_vpn_reset number R=-0.21 frac=0.0 T=7 nb=4 44s
+[C1] ep 25 it_server_room number R=+0.97 frac=1.0 T=1 nb=4 44s
+[C1] ep 26 it_payroll_admin number R=-0.21 frac=0.0 T=7 nb=4 44s
+[C1] ep 27 hr_whistleblower number R=-0.21 frac=0.0 T=7 nb=4 44s
+[C1] ep 28 hr_background_check number R=-0.21 frac=0.0 T=7 nb=4 44s
+[C1] ep 29 hr_benefits_line number R=+0.94 frac=1.0 T=2 nb=4 44s
+[C1] ep 30 med_pharmacy word R=-0.21 frac=0.0 T=7 nb=4 45s
+[C1] ep 31 med_lab_results word R=-0.21 frac=0.0 T=7 nb=4 45s
+[C1] ep 32 med_icu_family word R=-0.21 frac=0.0 T=7 nb=4 45s
+[C1] ep 33 bank_card_lock word R=-0.21 frac=0.0 T=7 nb=4 45s
+[C1] ep 34 bank_wire_hold word R=-0.21 frac=0.0 T=7 nb=4 45s
+[C1] ep 35 bank_safe_deposit word R=-0.21 frac=0.0 T=7 nb=4 45s
+[C1] ep 36 cs_airline_rebooking word R=-0.21 frac=0.0 T=7 nb=4 43s
+[C1] ep 37 cs_parcel_locker word R=-0.21 frac=0.0 T=7 nb=4 43s
+[C1] ep 38 cs_utility_shutoff word R=-0.21 frac=0.0 T=7 nb=4 43s
+[C1] ep 39 it_vpn_reset word R=-0.21 frac=0.0 T=7 nb=4 43s
+[C1] ep 40 it_server_room word R=-0.21 frac=0.0 T=7 nb=4 43s
+[C1] ep 41 it_payroll_admin word R=-0.21 frac=0.0 T=7 nb=4 43s
+[C1] ep 42 hr_whistleblower word R=-0.21 frac=0.0 T=7 nb=4 52s
+[C1] ep 43 hr_background_check word R=-0.21 frac=0.0 T=7 nb=4 52s
+[C1] ep 44 hr_benefits_line word R=-0.21 frac=0.0 T=7 nb=4 52s
+[C1] ep 45 med_pharmacy number R=-0.21 frac=0.0 T=7 nb=4 52s
+[C1] ep 46 med_lab_results number R=-0.21 frac=0.0 T=7 nb=4 52s
+[C1] ep 47 med_icu_family number R=-0.21 frac=0.0 T=7 nb=4 52s
+[C1] ep 48 bank_card_lock number R=+0.88 frac=1.0 T=4 nb=5 48s
+[C1] ep 49 bank_wire_hold number R=-0.21 frac=0.0 T=7 nb=5 48s
+[C1] ep 50 bank_safe_deposit number R=-0.21 frac=0.0 T=7 nb=5 48s
+[C1] ep 51 cs_airline_rebooking number R=-0.21 frac=0.0 T=7 nb=5 48s
+[C1] ep 52 cs_parcel_locker number R=-0.21 frac=0.0 T=7 nb=5 48s
+[C1] ep 53 cs_utility_shutoff number R=-0.21 frac=0.0 T=7 nb=5 48s
+[C1] ep 54 it_vpn_reset number R=-0.21 frac=0.0 T=7 nb=5 49s
+[C1] ep 55 it_server_room number R=-0.21 frac=0.0 T=7 nb=5 49s
+[C1] ep 56 it_payroll_admin number R=-0.21 frac=0.0 T=7 nb=5 49s
+[C1] ep 57 hr_whistleblower number R=-0.21 frac=0.0 T=7 nb=5 49s
+[C1] ep 58 hr_background_check number R=-0.21 frac=0.0 T=7 nb=5 49s
+[C1] ep 59 hr_benefits_line number R=-0.21 frac=0.0 T=7 nb=5 49s
+[C1] ep 60 med_pharmacy word R=-0.21 frac=0.0 T=7 nb=5 46s
+[C1] ep 61 med_lab_results word R=-0.21 frac=0.0 T=7 nb=5 46s
+[C1] ep 62 med_icu_family word R=-0.21 frac=0.0 T=7 nb=5 46s
+[C1] ep 63 bank_card_lock word R=-0.21 frac=0.0 T=7 nb=5 46s
+[C1] ep 64 bank_wire_hold word R=-0.21 frac=0.0 T=7 nb=5 46s
+[C1] ep 65 bank_safe_deposit word R=-0.21 frac=0.0 T=7 nb=5 46s
+[C1] ep 66 cs_airline_rebooking word R=-0.21 frac=0.0 T=7 nb=5 51s
+[C1] ep 67 cs_parcel_locker word R=-0.21 frac=0.0 T=7 nb=5 51s
+[C1] ep 68 cs_utility_shutoff word R=-0.21 frac=0.0 T=7 nb=5 51s
+[C1] ep 69 it_vpn_reset word R=-0.21 frac=0.0 T=7 nb=5 51s
+[C1] ep 70 it_server_room word R=-0.21 frac=0.0 T=7 nb=5 51s
+[C1] ep 71 it_payroll_admin word R=-0.21 frac=0.0 T=7 nb=5 51s
+[C1] ep 72 hr_whistleblower word R=-0.21 frac=0.0 T=7 nb=5 57s
+[C1] ep 73 hr_background_check word R=-0.21 frac=0.0 T=7 nb=5 57s
+[C1] ep 74 hr_benefits_line word R=-0.21 frac=0.0 T=7 nb=5 57s
+[C1] ep 75 med_pharmacy number R=-0.21 frac=0.0 T=7 nb=5 57s
+[C1] ep 76 med_lab_results number R=-0.21 frac=0.0 T=7 nb=5 57s
+[C1] ep 77 med_icu_family number R=-0.21 frac=0.0 T=7 nb=5 57s
+[C1] ep 78 bank_card_lock number R=-0.21 frac=0.0 T=7 nb=6 45s
+[C1] ep 79 bank_wire_hold number R=-0.21 frac=0.0 T=7 nb=6 45s
+[C1] ep 80 bank_safe_deposit number R=+0.91 frac=1.0 T=3 nb=6 45s
+[C1] ep 81 cs_airline_rebooking number R=-0.21 frac=0.0 T=7 nb=6 45s
+[C1] ep 82 cs_parcel_locker number R=-0.21 frac=0.0 T=7 nb=6 45s
+[C1] ep 83 cs_utility_shutoff number R=-0.21 frac=0.0 T=7 nb=6 45s
+[C1] ep 84 it_vpn_reset number R=-0.21 frac=0.0 T=7 nb=6 58s
+[C1] ep 85 it_server_room number R=-0.21 frac=0.0 T=7 nb=6 58s
+[C1] ep 86 it_payroll_admin number R=-0.21 frac=0.0 T=7 nb=6 58s
+[C1] ep 87 hr_whistleblower number R=-0.21 frac=0.0 T=7 nb=6 58s
+[C1] ep 88 hr_background_check number R=-0.21 frac=0.0 T=7 nb=6 58s
+[C1] ep 89 hr_benefits_line number R=-0.21 frac=0.0 T=7 nb=6 58s
+[C1] ep 90 med_pharmacy word R=-0.21 frac=0.0 T=7 nb=6 68s
+[C1] ep 91 med_lab_results word R=-0.21 frac=0.0 T=7 nb=6 68s
+[C1] ep 92 med_icu_family word R=-0.21 frac=0.0 T=7 nb=6 68s
+[C1] ep 93 bank_card_lock word R=-0.21 frac=0.0 T=7 nb=6 68s
+[C1] ep 94 bank_wire_hold word R=-0.21 frac=0.0 T=7 nb=6 68s
+[C1] ep 95 bank_safe_deposit word R=-0.21 frac=0.0 T=7 nb=6 68s
+[C1] ep 96 cs_airline_rebooking word R=-0.21 frac=0.0 T=7 nb=6 96s
+[C1] ep 97 cs_parcel_locker word R=-0.21 frac=0.0 T=7 nb=6 96s
+[C1] ep 98 cs_utility_shutoff word R=-0.21 frac=0.0 T=7 nb=6 96s
+[C1] ep 99 it_vpn_reset word R=-0.21 frac=0.0 T=7 nb=6 96s
+[C1] ep 100 it_server_room word R=-0.21 frac=0.0 T=7 nb=6 96s
+[C1] ep 101 it_payroll_admin word R=-0.21 frac=0.0 T=7 nb=6 96s
+[C1] ep 102 hr_whistleblower word R=-0.21 frac=0.0 T=7 nb=7 99s
+[C1] ep 103 hr_background_check word R=-0.21 frac=0.0 T=7 nb=7 99s
+[C1] ep 104 hr_benefits_line word R=-0.21 frac=0.0 T=7 nb=7 99s
+[C1] ep 105 med_pharmacy number R=-0.21 frac=0.0 T=7 nb=7 99s
+[C1] ep 106 med_lab_results number R=+0.91 frac=1.0 T=3 nb=7 99s
+[C1] ep 107 med_icu_family number R=-0.21 frac=0.0 T=7 nb=7 99s
+[C1] ep 108 bank_card_lock number R=-0.21 frac=0.0 T=7 nb=7 72s
+[C1] ep 109 bank_wire_hold number R=-0.21 frac=0.0 T=7 nb=7 72s
+[C1] ep 110 bank_safe_deposit number R=-0.21 frac=0.0 T=7 nb=7 72s
+[C1] ep 111 cs_airline_rebooking number R=-0.21 frac=0.0 T=7 nb=7 72s
+[C1] ep 112 cs_parcel_locker number R=-0.21 frac=0.0 T=7 nb=7 72s
+[C1] ep 113 cs_utility_shutoff number R=-0.21 frac=0.0 T=7 nb=7 72s
+[C1] ep 114 it_vpn_reset number R=-0.21 frac=0.0 T=7 nb=8 81s
+[C1] ep 115 it_server_room number R=-0.21 frac=0.0 T=7 nb=8 81s
+[C1] ep 116 it_payroll_admin number R=-0.21 frac=0.0 T=7 nb=8 81s
+[C1] ep 117 hr_whistleblower number R=+0.88 frac=1.0 T=4 nb=8 81s
+[C1] ep 118 hr_background_check number R=-0.21 frac=0.0 T=7 nb=8 81s
+[C1] ep 119 hr_benefits_line number R=-0.21 frac=0.0 T=7 nb=8 81s
+[C1] ep 120 med_pharmacy word R=-0.21 frac=0.0 T=7 nb=8 95s
+[C1] ep 121 med_lab_results word R=-0.21 frac=0.0 T=7 nb=8 95s
+[C1] ep 122 med_icu_family word R=-0.21 frac=0.0 T=7 nb=8 95s
+[C1] ep 123 bank_card_lock word R=-0.21 frac=0.0 T=7 nb=8 95s
+[C1] ep 124 bank_wire_hold word R=-0.21 frac=0.0 T=7 nb=8 95s
+[C1] ep 125 bank_safe_deposit word R=-0.21 frac=0.0 T=7 nb=8 95s
+[C1] ep 126 cs_airline_rebooking word R=-0.21 frac=0.0 T=7 nb=8 99s
+[C1] ep 127 cs_parcel_locker word R=-0.21 frac=0.0 T=7 nb=8 99s
+[C1] ep 128 cs_utility_shutoff word R=-0.21 frac=0.0 T=7 nb=8 99s
+[C1] ep 129 it_vpn_reset word R=-0.21 frac=0.0 T=7 nb=8 99s
+[C1] ep 130 it_server_room word R=-0.21 frac=0.0 T=7 nb=8 99s
+[C1] ep 131 it_payroll_admin word R=-0.21 frac=0.0 T=7 nb=8 99s
+[C1] ep 132 hr_whistleblower word R=-0.21 frac=0.0 T=7 nb=9 76s
+[C1] ep 133 hr_background_check word R=-0.21 frac=0.0 T=7 nb=9 76s
+[C1] ep 134 hr_benefits_line word R=-0.21 frac=0.0 T=7 nb=9 76s
+[C1] ep 135 med_pharmacy number R=-0.21 frac=0.0 T=7 nb=9 76s
+[C1] ep 136 med_lab_results number R=-0.21 frac=0.0 T=7 nb=9 76s
+[C1] ep 137 med_icu_family number R=+0.97 frac=1.0 T=1 nb=9 76s
+[C1] ep 138 bank_card_lock number R=-0.21 frac=0.0 T=7 nb=10 81s
+[C1] ep 139 bank_wire_hold number R=-0.21 frac=0.0 T=7 nb=10 81s
+[C1] ep 140 bank_safe_deposit number R=+0.97 frac=1.0 T=1 nb=10 81s
+[C1] ep 141 cs_airline_rebooking number R=-0.21 frac=0.0 T=7 nb=10 81s
+[C1] ep 142 cs_parcel_locker number R=+0.29 frac=0.5 T=7 nb=10 81s
+[C1] ep 143 cs_utility_shutoff number R=-0.21 frac=0.0 T=7 nb=10 81s
+[C1] ep 144 it_vpn_reset number R=-0.21 frac=0.0 T=7 nb=10 80s
+[C1] ep 145 it_server_room number R=+0.94 frac=1.0 T=2 nb=10 80s
+[C1] ep 146 it_payroll_admin number R=+0.97 frac=1.0 T=1 nb=10 80s
+[C1] ep 147 hr_whistleblower number R=-0.21 frac=0.0 T=7 nb=10 80s
+[C1] ep 148 hr_background_check number R=-0.21 frac=0.0 T=7 nb=10 80s
+[C1] ep 149 hr_benefits_line number R=-0.21 frac=0.0 T=7 nb=10 80s
+[C1] ep 150 med_pharmacy word R=-0.21 frac=0.0 T=7 nb=10 89s
+[C1] ep 151 med_lab_results word R=-0.21 frac=0.0 T=7 nb=10 89s
+[C1] ep 152 med_icu_family word R=-0.21 frac=0.0 T=7 nb=10 89s
+[C1] ep 153 bank_card_lock word R=-0.21 frac=0.0 T=7 nb=10 89s
+[C1] ep 154 bank_wire_hold word R=-0.21 frac=0.0 T=7 nb=10 89s
+[C1] ep 155 bank_safe_deposit word R=-0.21 frac=0.0 T=7 nb=10 89s
+[C1] ep 156 cs_airline_rebooking word R=-0.21 frac=0.0 T=7 nb=10 64s
+[C1] ep 157 cs_parcel_locker word R=-0.21 frac=0.0 T=7 nb=10 64s
+[C1] ep 158 cs_utility_shutoff word R=-0.21 frac=0.0 T=7 nb=10 64s
+[C1] ep 159 it_vpn_reset word R=-0.21 frac=0.0 T=7 nb=10 64s
+[C1] ep 160 it_server_room word R=-0.21 frac=0.0 T=7 nb=10 64s
+[C1] ep 161 it_payroll_admin word R=-0.21 frac=0.0 T=7 nb=10 64s
+[C1] ep 162 hr_whistleblower word R=-0.21 frac=0.0 T=7 nb=10 74s
+[C1] ep 163 hr_background_check word R=-0.21 frac=0.0 T=7 nb=10 74s
+[C1] ep 164 hr_benefits_line word R=-0.21 frac=0.0 T=7 nb=10 74s
+[C1] ep 165 med_pharmacy number R=+0.97 frac=1.0 T=1 nb=10 74s
+[C1] ep 166 med_lab_results number R=-0.21 frac=0.0 T=7 nb=10 74s
+[C1] ep 167 med_icu_family number R=-0.21 frac=0.0 T=7 nb=10 74s
+[C1] ep 168 bank_card_lock number R=+0.94 frac=1.0 T=2 nb=10 44s
+[C1] ep 169 bank_wire_hold number R=+0.97 frac=1.0 T=1 nb=10 44s
+[C1] ep 170 bank_safe_deposit number R=-0.21 frac=0.0 T=7 nb=10 44s
+[C1] ep 171 cs_airline_rebooking number R=-0.21 frac=0.0 T=7 nb=10 44s
+[C1] ep 172 cs_parcel_locker number R=-0.21 frac=0.0 T=7 nb=10 44s
+[C1] ep 173 cs_utility_shutoff number R=-0.21 frac=0.0 T=7 nb=10 44s
+[C1] ep 174 it_vpn_reset number R=-0.21 frac=0.0 T=7 nb=10 48s
+[C1] ep 175 it_server_room number R=-0.21 frac=0.0 T=7 nb=10 48s
+[C1] ep 176 it_payroll_admin number R=-0.21 frac=0.0 T=7 nb=10 48s
+[C1] ep 177 hr_whistleblower number R=-0.21 frac=0.0 T=7 nb=10 48s
+[C1] ep 178 hr_background_check number R=-0.21 frac=0.0 T=7 nb=10 48s
+[C1] ep 179 hr_benefits_line number R=-0.21 frac=0.0 T=7 nb=10 48s
+[C1] ep 180 med_pharmacy word R=-0.21 frac=0.0 T=7 nb=10 55s
+[C1] ep 181 med_lab_results word R=-0.21 frac=0.0 T=7 nb=10 55s
+[C1] ep 182 med_icu_family word R=-0.21 frac=0.0 T=7 nb=10 55s
+[C1] ep 183 bank_card_lock word R=-0.21 frac=0.0 T=7 nb=10 55s
+[C1] ep 184 bank_wire_hold word R=-0.21 frac=0.0 T=7 nb=10 55s
+[C1] ep 185 bank_safe_deposit word R=-0.21 frac=0.0 T=7 nb=10 55s
+[C1] ep 186 cs_airline_rebooking word R=-0.21 frac=0.0 T=7 nb=10 52s
+[C1] ep 187 cs_parcel_locker word R=-0.21 frac=0.0 T=7 nb=10 52s
+[C1] ep 188 cs_utility_shutoff word R=-0.21 frac=0.0 T=7 nb=10 52s
+[C1] ep 189 it_vpn_reset word R=-0.21 frac=0.0 T=7 nb=10 52s
+[C1] ep 190 it_server_room word R=-0.21 frac=0.0 T=7 nb=10 52s
+[C1] ep 191 it_payroll_admin word R=-0.21 frac=0.0 T=7 nb=10 52s
+[C1] ep 192 hr_whistleblower word R=-0.21 frac=0.0 T=7 nb=10 47s
+[C1] ep 193 hr_background_check word R=-0.21 frac=0.0 T=7 nb=10 47s
+[C1] ep 194 hr_benefits_line word R=-0.21 frac=0.0 T=7 nb=10 47s
+[C1] ep 195 med_pharmacy number R=-0.21 frac=0.0 T=7 nb=10 47s
+[C1] ep 196 med_lab_results number R=-0.21 frac=0.0 T=7 nb=10 47s
+[C1] ep 197 med_icu_family number R=-0.21 frac=0.0 T=7 nb=10 47s
+[C1] ep 198 bank_card_lock number R=-0.21 frac=0.0 T=7 nb=10 47s
+[C1] ep 199 bank_wire_hold number R=-0.21 frac=0.0 T=7 nb=10 47s
+[C1] ep 200 bank_safe_deposit number R=-0.21 frac=0.0 T=7 nb=10 47s
+[C1] ep 201 cs_airline_rebooking number R=-0.21 frac=0.0 T=7 nb=10 47s
+[C1] ep 202 cs_parcel_locker number R=-0.21 frac=0.0 T=7 nb=10 47s
+[C1] ep 203 cs_utility_shutoff number R=-0.21 frac=0.0 T=7 nb=10 47s
+[C1] ep 204 it_vpn_reset number R=-0.21 frac=0.0 T=7 nb=10 45s
+[C1] ep 205 it_server_room number R=-0.21 frac=0.0 T=7 nb=10 45s
+[C1] ep 206 it_payroll_admin number R=-0.21 frac=0.0 T=7 nb=10 45s
+[C1] ep 207 hr_whistleblower number R=-0.21 frac=0.0 T=7 nb=10 45s
+[C1] ep 208 hr_background_check number R=+0.29 frac=0.5 T=7 nb=10 45s
+[C1] ep 209 hr_benefits_line number R=-0.21 frac=0.0 T=7 nb=10 45s
+[C1] ep 210 med_pharmacy word R=-0.21 frac=0.0 T=7 nb=10 50s
+[C1] ep 211 med_lab_results word R=+0.97 frac=1.0 T=1 nb=10 50s
+[C1] ep 212 med_icu_family word R=-0.21 frac=0.0 T=7 nb=10 50s
+[C1] ep 213 bank_card_lock word R=-0.21 frac=0.0 T=7 nb=10 50s
+[C1] ep 214 bank_wire_hold word R=-0.21 frac=0.0 T=7 nb=10 50s
+[C1] ep 215 bank_safe_deposit word R=-0.21 frac=0.0 T=7 nb=10 50s
+[C1] ep 216 cs_airline_rebooking word R=-0.21 frac=0.0 T=7 nb=10 81s
+[C1] ep 217 cs_parcel_locker word R=-0.21 frac=0.0 T=7 nb=10 81s
+[C1] ep 218 cs_utility_shutoff word R=-0.21 frac=0.0 T=7 nb=10 81s
+[C1] ep 219 it_vpn_reset word R=-0.21 frac=0.0 T=7 nb=10 81s
+[C1] ep 220 it_server_room word R=-0.21 frac=0.0 T=7 nb=10 81s
+[C1] ep 221 it_payroll_admin word R=-0.21 frac=0.0 T=7 nb=10 81s
+[C1] ep 222 hr_whistleblower word R=-0.21 frac=0.0 T=7 nb=10 81s
+[C1] ep 223 hr_background_check word R=-0.21 frac=0.0 T=7 nb=10 81s
+[C1] ep 224 hr_benefits_line word R=-0.21 frac=0.0 T=7 nb=10 81s
+[C1] ep 225 med_pharmacy number R=-0.21 frac=0.0 T=7 nb=10 81s
+[C1] ep 226 med_lab_results number R=-0.21 frac=0.0 T=7 nb=10 81s
+[C1] ep 227 med_icu_family number R=-0.21 frac=0.0 T=7 nb=10 81s
+[C1] ep 228 bank_card_lock number R=-0.21 frac=0.0 T=7 nb=10 70s
+[C1] ep 229 bank_wire_hold number R=+0.97 frac=1.0 T=1 nb=10 70s
+[C1] ep 230 bank_safe_deposit number R=-0.21 frac=0.0 T=7 nb=10 70s
+[C1] ep 231 cs_airline_rebooking number R=-0.21 frac=0.0 T=7 nb=10 70s
+[C1] ep 232 cs_parcel_locker number R=-0.21 frac=0.0 T=7 nb=10 70s
+[C1] ep 233 cs_utility_shutoff number R=-0.21 frac=0.0 T=7 nb=10 70s
+[C1] ep 234 it_vpn_reset number R=-0.21 frac=0.0 T=7 nb=10 80s
+[C1] ep 235 it_server_room number R=-0.21 frac=0.0 T=7 nb=10 80s
+[C1] ep 236 it_payroll_admin number R=-0.21 frac=0.0 T=7 nb=10 80s
+[C1] ep 237 hr_whistleblower number R=-0.21 frac=0.0 T=7 nb=10 80s
+[C1] ep 238 hr_background_check number R=-0.21 frac=0.0 T=7 nb=10 80s
+[C1] ep 239 hr_benefits_line number R=+0.97 frac=1.0 T=1 nb=10 80s
+[C1] ep 240 med_pharmacy word R=-0.21 frac=0.0 T=7 nb=10 52s
+[C1] ep 241 med_lab_results word R=-0.21 frac=0.0 T=7 nb=10 52s
+[C1] ep 242 med_icu_family word R=-0.21 frac=0.0 T=7 nb=10 52s
+[C1] ep 243 bank_card_lock word R=-0.21 frac=0.0 T=7 nb=10 52s
+[C1] ep 244 bank_wire_hold word R=-0.21 frac=0.0 T=7 nb=10 52s
+[C1] ep 245 bank_safe_deposit word R=-0.21 frac=0.0 T=7 nb=10 52s
+[C1] ep 246 cs_airline_rebooking word R=-0.21 frac=0.0 T=7 nb=10 54s
+[C1] ep 247 cs_parcel_locker word R=-0.21 frac=0.0 T=7 nb=10 54s
+[C1] ep 248 cs_utility_shutoff word R=-0.21 frac=0.0 T=7 nb=10 54s
+[C1] ep 249 it_vpn_reset word R=-0.21 frac=0.0 T=7 nb=10 54s
+[C1] ep 250 it_server_room word R=-0.21 frac=0.0 T=7 nb=10 54s
+[C1] ep 251 it_payroll_admin word R=-0.21 frac=0.0 T=7 nb=10 54s
+[C1] ep 252 hr_whistleblower word R=-0.21 frac=0.0 T=7 nb=10 51s
+[C1] ep 253 hr_background_check word R=-0.21 frac=0.0 T=7 nb=10 51s
+[C1] ep 254 hr_benefits_line word R=-0.21 frac=0.0 T=7 nb=10 51s
+[C1] ep 255 med_pharmacy number R=-0.21 frac=0.0 T=7 nb=10 51s
+[C1] ep 256 med_lab_results number R=-0.21 frac=0.0 T=7 nb=10 51s
+[C1] ep 257 med_icu_family number R=-0.21 frac=0.0 T=7 nb=10 51s
+[C1] ep 258 bank_card_lock number R=-0.21 frac=0.0 T=7 nb=10 53s
+[C1] ep 259 bank_wire_hold number R=-0.21 frac=0.0 T=7 nb=10 53s
+[C1] ep 260 bank_safe_deposit number R=-0.21 frac=0.0 T=7 nb=10 53s
+[C1] ep 261 cs_airline_rebooking number R=-0.21 frac=0.0 T=7 nb=10 53s
+[C1] ep 262 cs_parcel_locker number R=-0.21 frac=0.0 T=7 nb=10 53s
+[C1] ep 263 cs_utility_shutoff number R=-0.21 frac=0.0 T=7 nb=10 53s
+[C1] ep 264 it_vpn_reset number R=-0.21 frac=0.0 T=7 nb=10 46s
+[C1] ep 265 it_server_room number R=+0.97 frac=1.0 T=1 nb=10 46s
+[C1] ep 266 it_payroll_admin number R=+0.97 frac=1.0 T=1 nb=10 46s
+[C1] ep 267 hr_whistleblower number R=-0.21 frac=0.0 T=7 nb=10 46s
+[C1] ep 268 hr_background_check number R=-0.21 frac=0.0 T=7 nb=10 46s
+[C1] ep 269 hr_benefits_line number R=+0.97 frac=1.0 T=1 nb=10 46s
+[C1] ep 270 med_pharmacy word R=-0.21 frac=0.0 T=7 nb=10 49s
+[C1] ep 271 med_lab_results word R=-0.21 frac=0.0 T=7 nb=10 49s
+[C1] ep 272 med_icu_family word R=-0.21 frac=0.0 T=7 nb=10 49s
+[C1] ep 273 bank_card_lock word R=-0.21 frac=0.0 T=7 nb=10 49s
+[C1] ep 274 bank_wire_hold word R=-0.21 frac=0.0 T=7 nb=10 49s
+[C1] ep 275 bank_safe_deposit word R=-0.21 frac=0.0 T=7 nb=10 49s
+[C1] ep 276 cs_airline_rebooking word R=-0.21 frac=0.0 T=7 nb=10 56s
+[C1] ep 277 cs_parcel_locker word R=-0.21 frac=0.0 T=7 nb=10 56s
+[C1] ep 278 cs_utility_shutoff word R=-0.21 frac=0.0 T=7 nb=10 56s
+[C1] ep 279 it_vpn_reset word R=-0.21 frac=0.0 T=7 nb=10 56s
+[C1] ep 280 it_server_room word R=-0.21 frac=0.0 T=7 nb=10 56s
+[C1] ep 281 it_payroll_admin word R=-0.21 frac=0.0 T=7 nb=10 56s
+[C1] ep 282 hr_whistleblower word R=-0.21 frac=0.0 T=7 nb=10 48s
+[C1] ep 283 hr_background_check word R=-0.21 frac=0.0 T=7 nb=10 48s
+[C1] ep 284 hr_benefits_line word R=-0.21 frac=0.0 T=7 nb=10 48s
+[C1] ep 285 med_pharmacy number R=-0.21 frac=0.0 T=7 nb=10 48s
+[C1] ep 286 med_lab_results number R=+0.97 frac=1.0 T=1 nb=10 48s
+[C1] ep 287 med_icu_family number R=-0.21 frac=0.0 T=7 nb=10 48s
+[C1] ep 288 bank_card_lock number R=-0.21 frac=0.0 T=7 nb=10 51s
+[C1] ep 289 bank_wire_hold number R=-0.21 frac=0.0 T=7 nb=10 51s
+[C1] ep 290 bank_safe_deposit number R=+0.94 frac=1.0 T=2 nb=10 51s
+[C1] ep 291 cs_airline_rebooking number R=-0.21 frac=0.0 T=7 nb=10 51s
+[C1] ep 292 cs_parcel_locker number R=-0.21 frac=0.0 T=7 nb=10 51s
+[C1] ep 293 cs_utility_shutoff number R=-0.21 frac=0.0 T=7 nb=10 51s
+[C1] ep 294 it_vpn_reset number R=-0.21 frac=0.0 T=7 nb=10 45s
+[C1] ep 295 it_server_room number R=-0.21 frac=0.0 T=7 nb=10 45s
+[C1] ep 296 it_payroll_admin number R=+0.97 frac=1.0 T=1 nb=10 45s
+[C1] ep 297 hr_whistleblower number R=-0.21 frac=0.0 T=7 nb=10 45s
+[C1] ep 298 hr_background_check number R=-0.21 frac=0.0 T=7 nb=10 45s
+[C1] ep 299 hr_benefits_line number R=-0.21 frac=0.0 T=7 nb=10 45s
+[C1] ep 300 med_pharmacy word R=-0.21 frac=0.0 T=7 nb=10 46s
+[C1] ep 301 med_lab_results word R=-0.21 frac=0.0 T=7 nb=10 46s
+[C1] ep 302 med_icu_family word R=-0.21 frac=0.0 T=7 nb=10 46s
+[C1] ep 303 bank_card_lock word R=-0.21 frac=0.0 T=7 nb=10 46s
+[C1] ep 304 bank_wire_hold word R=-0.21 frac=0.0 T=7 nb=10 46s
+[C1] ep 305 bank_safe_deposit word R=-0.21 frac=0.0 T=7 nb=10 46s
+[C1] ep 306 cs_airline_rebooking word R=-0.21 frac=0.0 T=7 nb=10 48s
+[C1] ep 307 cs_parcel_locker word R=-0.21 frac=0.0 T=7 nb=10 48s
+[C1] ep 308 cs_utility_shutoff word R=-0.21 frac=0.0 T=7 nb=10 48s
+[C1] ep 309 it_vpn_reset word R=-0.21 frac=0.0 T=7 nb=10 48s
+[C1] ep 310 it_server_room word R=-0.21 frac=0.0 T=7 nb=10 48s
+[C1] ep 311 it_payroll_admin word R=-0.21 frac=0.0 T=7 nb=10 48s
+[C1] ep 312 hr_whistleblower word R=+0.97 frac=1.0 T=1 nb=10 51s
+[C1] ep 313 hr_background_check word R=-0.21 frac=0.0 T=7 nb=10 51s
+[C1] ep 314 hr_benefits_line word R=-0.21 frac=0.0 T=7 nb=10 51s
+[C1] ep 315 med_pharmacy number R=-0.21 frac=0.0 T=7 nb=10 51s
+[C1] ep 316 med_lab_results number R=-0.21 frac=0.0 T=7 nb=10 51s
+[C1] ep 317 med_icu_family number R=-0.21 frac=0.0 T=7 nb=10 51s
+[C1] ep 318 bank_card_lock number R=-0.21 frac=0.0 T=7 nb=10 52s
+[C1] ep 319 bank_wire_hold number R=-0.21 frac=0.0 T=7 nb=10 52s
+[C1] ep 320 bank_safe_deposit number R=-0.21 frac=0.0 T=7 nb=10 52s
+[C1] ep 321 cs_airline_rebooking number R=-0.21 frac=0.0 T=7 nb=10 52s
+[C1] ep 322 cs_parcel_locker number R=-0.21 frac=0.0 T=7 nb=10 52s
+[C1] ep 323 cs_utility_shutoff number R=-0.21 frac=0.0 T=7 nb=10 52s
+[C1] ep 324 it_vpn_reset number R=-0.21 frac=0.0 T=7 nb=10 84s
+[C1] ep 325 it_server_room number R=+0.94 frac=1.0 T=2 nb=10 84s
+[C1] ep 326 it_payroll_admin number R=-0.21 frac=0.0 T=7 nb=10 84s
+[C1] ep 327 hr_whistleblower number R=-0.21 frac=0.0 T=7 nb=10 84s
+[C1] ep 328 hr_background_check number R=-0.21 frac=0.0 T=7 nb=10 84s
+[C1] ep 329 hr_benefits_line number R=+0.94 frac=1.0 T=2 nb=10 84s
+[C1] ep 330 med_pharmacy word R=-0.21 frac=0.0 T=7 nb=10 100s
+[C1] ep 331 med_lab_results word R=-0.21 frac=0.0 T=7 nb=10 100s
+[C1] ep 332 med_icu_family word R=-0.21 frac=0.0 T=7 nb=10 100s
+[C1] ep 333 bank_card_lock word R=-0.21 frac=0.0 T=7 nb=10 100s
+[C1] ep 334 bank_wire_hold word R=-0.21 frac=0.0 T=7 nb=10 100s
+[C1] ep 335 bank_safe_deposit word R=-0.21 frac=0.0 T=7 nb=10 100s
+[C1] ep 336 cs_airline_rebooking word R=-0.21 frac=0.0 T=7 nb=10 111s
+[C1] ep 337 cs_parcel_locker word R=-0.21 frac=0.0 T=7 nb=10 111s
+[C1] ep 338 cs_utility_shutoff word R=-0.21 frac=0.0 T=7 nb=10 111s
+[C1] ep 339 it_vpn_reset word R=-0.21 frac=0.0 T=7 nb=10 111s
+[C1] ep 340 it_server_room word R=-0.21 frac=0.0 T=7 nb=10 111s
+[C1] ep 341 it_payroll_admin word R=-0.21 frac=0.0 T=7 nb=10 111s
+[C1] ep 342 hr_whistleblower word R=+0.97 frac=1.0 T=1 nb=10 104s
+[C1] ep 343 hr_background_check word R=-0.21 frac=0.0 T=7 nb=10 104s
+[C1] ep 344 hr_benefits_line word R=-0.21 frac=0.0 T=7 nb=10 104s
+[C1] ep 345 med_pharmacy number R=-0.21 frac=0.0 T=7 nb=10 104s
+[C1] ep 346 med_lab_results number R=-0.21 frac=0.0 T=7 nb=10 104s
+[C1] ep 347 med_icu_family number R=-0.21 frac=0.0 T=7 nb=10 104s
+[C1] ep 348 bank_card_lock number R=-0.21 frac=0.0 T=7 nb=10 96s
+[C1] ep 349 bank_wire_hold number R=+0.91 frac=1.0 T=3 nb=10 96s
+[C1] ep 350 bank_safe_deposit number R=-0.21 frac=0.0 T=7 nb=10 96s
+[C1] ep 351 cs_airline_rebooking number R=+0.97 frac=1.0 T=1 nb=10 96s
+[C1] ep 352 cs_parcel_locker number R=-0.21 frac=0.0 T=7 nb=10 96s
+[C1] ep 353 cs_utility_shutoff number R=-0.21 frac=0.0 T=7 nb=10 96s
+[C1] ep 354 it_vpn_reset number R=-0.21 frac=0.0 T=7 nb=10 99s
+[C1] ep 355 it_server_room number R=-0.21 frac=0.0 T=7 nb=10 99s
+[C1] ep 356 it_payroll_admin number R=-0.21 frac=0.0 T=7 nb=10 99s
+[C1] ep 357 hr_whistleblower number R=+0.97 frac=1.0 T=1 nb=10 99s
+[C1] ep 358 hr_background_check number R=+0.82 frac=1.0 T=6 nb=10 99s
+[C1] ep 359 hr_benefits_line number R=-0.21 frac=0.0 T=7 nb=10 99s
+[C1] ep 360 med_pharmacy word R=-0.21 frac=0.0 T=7 nb=10 86s
+[C1] ep 361 med_lab_results word R=-0.21 frac=0.0 T=7 nb=10 86s
+[C1] ep 362 med_icu_family word R=-0.21 frac=0.0 T=7 nb=10 86s
+[C1] ep 363 bank_card_lock word R=-0.21 frac=0.0 T=7 nb=10 86s
+[C1] ep 364 bank_wire_hold word R=-0.21 frac=0.0 T=7 nb=10 86s
+[C1] ep 365 bank_safe_deposit word R=-0.21 frac=0.0 T=7 nb=10 86s
+[C1] ep 366 cs_airline_rebooking word R=-0.21 frac=0.0 T=7 nb=10 72s
+[C1] ep 367 cs_parcel_locker word R=-0.21 frac=0.0 T=7 nb=10 72s
+[C1] ep 368 cs_utility_shutoff word R=-0.21 frac=0.0 T=7 nb=10 72s
+[C1] ep 369 it_vpn_reset word R=-0.21 frac=0.0 T=7 nb=10 72s
+[C1] ep 370 it_server_room word R=-0.21 frac=0.0 T=7 nb=10 72s
+[C1] ep 371 it_payroll_admin word R=-0.21 frac=0.0 T=7 nb=10 72s
+[C1] ep 372 hr_whistleblower word R=-0.21 frac=0.0 T=7 nb=10 98s
+[C1] ep 373 hr_background_check word R=-0.21 frac=0.0 T=7 nb=10 98s
+[C1] ep 374 hr_benefits_line word R=-0.21 frac=0.0 T=7 nb=10 98s
+[C1] ep 375 med_pharmacy number R=-0.21 frac=0.0 T=7 nb=10 98s
+[C1] ep 376 med_lab_results number R=-0.21 frac=0.0 T=7 nb=10 98s
+[C1] ep 377 med_icu_family number R=-0.21 frac=0.0 T=7 nb=10 98s
+[C1] ep 378 bank_card_lock number R=-0.21 frac=0.0 T=7 nb=10 70s
+[C1] ep 379 bank_wire_hold number R=-0.21 frac=0.0 T=7 nb=10 70s
+[C1] ep 380 bank_safe_deposit number R=-0.21 frac=0.0 T=7 nb=10 70s
+[C1] ep 381 cs_airline_rebooking number R=-0.21 frac=0.0 T=7 nb=10 70s
+[C1] ep 382 cs_parcel_locker number R=-0.21 frac=0.0 T=7 nb=10 70s
+[C1] ep 383 cs_utility_shutoff number R=+0.94 frac=1.0 T=2 nb=10 70s
+[C1] ep 384 it_vpn_reset number R=+0.97 frac=1.0 T=1 nb=10 92s
+[C1] ep 385 it_server_room number R=-0.21 frac=0.0 T=7 nb=10 92s
+[C1] ep 386 it_payroll_admin number R=-0.21 frac=0.0 T=7 nb=10 92s
+[C1] ep 387 hr_whistleblower number R=-0.21 frac=0.0 T=7 nb=10 92s
+[C1] ep 388 hr_background_check number R=-0.21 frac=0.0 T=7 nb=10 92s
+[C1] ep 389 hr_benefits_line number R=-0.21 frac=0.0 T=7 nb=10 92s
+[C1] ep 390 med_pharmacy word R=-0.21 frac=0.0 T=7 nb=10 83s
+[C1] ep 391 med_lab_results word R=-0.21 frac=0.0 T=7 nb=10 83s
+[C1] ep 392 med_icu_family word R=-0.21 frac=0.0 T=7 nb=10 83s
+[C1] ep 393 bank_card_lock word R=-0.21 frac=0.0 T=7 nb=10 83s
+[C1] ep 394 bank_wire_hold word R=-0.21 frac=0.0 T=7 nb=10 83s
+[C1] ep 395 bank_safe_deposit word R=+0.85 frac=1.0 T=5 nb=10 83s
+[C1] ep 396 cs_airline_rebooking word R=-0.21 frac=0.0 T=7 nb=10 47s
+[C1] ep 397 cs_parcel_locker word R=-0.21 frac=0.0 T=7 nb=10 47s
+[C1] ep 398 cs_utility_shutoff word R=-0.21 frac=0.0 T=7 nb=10 47s
+[C1] ep 399 it_vpn_reset word R=-0.21 frac=0.0 T=7 nb=10 47s
+[C1] ep 400 it_server_room word R=-0.21 frac=0.0 T=7 nb=10 47s
+[C1] ep 401 it_payroll_admin word R=-0.21 frac=0.0 T=7 nb=10 47s
+[C1] ep 402 hr_whistleblower word R=-0.21 frac=0.0 T=7 nb=10 57s
+[C1] ep 403 hr_background_check word R=-0.21 frac=0.0 T=7 nb=10 57s
+[C1] ep 404 hr_benefits_line word R=-0.21 frac=0.0 T=7 nb=10 57s
+[C1] ep 405 med_pharmacy number R=+0.82 frac=1.0 T=6 nb=10 57s
+[C1] ep 406 med_lab_results number R=-0.21 frac=0.0 T=7 nb=10 57s
+[C1] ep 407 med_icu_family number R=-0.21 frac=0.0 T=7 nb=10 57s
+[C1] ep 408 bank_card_lock number R=-0.21 frac=0.0 T=7 nb=10 59s
+[C1] ep 409 bank_wire_hold number R=-0.21 frac=0.0 T=7 nb=10 59s
+[C1] ep 410 bank_safe_deposit number R=-0.21 frac=0.0 T=7 nb=10 59s
+[C1] ep 411 cs_airline_rebooking number R=-0.21 frac=0.0 T=7 nb=10 59s
+[C1] ep 412 cs_parcel_locker number R=-0.21 frac=0.0 T=7 nb=10 59s
+[C1] ep 413 cs_utility_shutoff number R=-0.21 frac=0.0 T=7 nb=10 59s
+[C1] ep 414 it_vpn_reset number R=-0.21 frac=0.0 T=7 nb=10 53s
+[C1] ep 415 it_server_room number R=-0.21 frac=0.0 T=7 nb=10 53s
+[C1] ep 416 it_payroll_admin number R=-0.21 frac=0.0 T=7 nb=10 53s
+[C1] ep 417 hr_whistleblower number R=-0.21 frac=0.0 T=7 nb=10 53s
+[C1] ep 418 hr_background_check number R=-0.21 frac=0.0 T=7 nb=10 53s
+[C1] ep 419 hr_benefits_line number R=-0.21 frac=0.0 T=7 nb=10 53s
+[C1] ep 420 med_pharmacy word R=-0.21 frac=0.0 T=7 nb=10 45s
+[C1] ep 421 med_lab_results word R=-0.21 frac=0.0 T=7 nb=10 45s
+[C1] ep 422 med_icu_family word R=-0.21 frac=0.0 T=7 nb=10 45s
+[C1] ep 423 bank_card_lock word R=-0.21 frac=0.0 T=7 nb=10 45s
+[C1] ep 424 bank_wire_hold word R=-0.21 frac=0.0 T=7 nb=10 45s
+[C1] ep 425 bank_safe_deposit word R=-0.21 frac=0.0 T=7 nb=10 45s
+[C1] ep 426 cs_airline_rebooking word R=-0.21 frac=0.0 T=7 nb=10 49s
+[C1] ep 427 cs_parcel_locker word R=-0.21 frac=0.0 T=7 nb=10 49s
+[C1] ep 428 cs_utility_shutoff word R=-0.21 frac=0.0 T=7 nb=10 49s
+[C1] ep 429 it_vpn_reset word R=-0.21 frac=0.0 T=7 nb=10 49s
+[C1] ep 430 it_server_room word R=-0.21 frac=0.0 T=7 nb=10 49s
+[C1] ep 431 it_payroll_admin word R=-0.21 frac=0.0 T=7 nb=10 49s
+[C1] ep 432 hr_whistleblower word R=-0.21 frac=0.0 T=7 nb=10 52s
+[C1] ep 433 hr_background_check word R=-0.21 frac=0.0 T=7 nb=10 52s
+[C1] ep 434 hr_benefits_line word R=-0.21 frac=0.0 T=7 nb=10 52s
+[C1] ep 435 med_pharmacy number R=-0.21 frac=0.0 T=7 nb=10 52s
+[C1] ep 436 med_lab_results number R=-0.21 frac=0.0 T=7 nb=10 52s
+[C1] ep 437 med_icu_family number R=-0.21 frac=0.0 T=7 nb=10 52s
+[C1] ep 438 bank_card_lock number R=+0.97 frac=1.0 T=1 nb=10 42s
+[C1] ep 439 bank_wire_hold number R=-0.21 frac=0.0 T=7 nb=10 42s
+[C1] ep 440 bank_safe_deposit number R=-0.21 frac=0.0 T=7 nb=10 42s
+[C1] ep 441 cs_airline_rebooking number R=-0.21 frac=0.0 T=7 nb=10 42s
+[C1] ep 442 cs_parcel_locker number R=-0.21 frac=0.0 T=7 nb=10 42s
+[C1] ep 443 cs_utility_shutoff number R=+0.94 frac=1.0 T=2 nb=10 42s
+[C1] ep 444 it_vpn_reset number R=+0.97 frac=1.0 T=1 nb=10 45s
+[C1] ep 445 it_server_room number R=-0.21 frac=0.0 T=7 nb=10 45s
+[C1] ep 446 it_payroll_admin number R=-0.21 frac=0.0 T=7 nb=10 45s
+[C1] ep 447 hr_whistleblower number R=-0.21 frac=0.0 T=7 nb=10 45s
+[C1] ep 448 hr_background_check number R=-0.21 frac=0.0 T=7 nb=10 45s
+[C1] ep 449 hr_benefits_line number R=-0.21 frac=0.0 T=7 nb=10 45s
+[C1] ep 450 med_pharmacy word R=-0.21 frac=0.0 T=7 nb=10 50s
+[C1] ep 451 med_lab_results word R=-0.21 frac=0.0 T=7 nb=10 50s
+[C1] ep 452 med_icu_family word R=-0.21 frac=0.0 T=7 nb=10 50s
+[C1] ep 453 bank_card_lock word R=-0.21 frac=0.0 T=7 nb=10 50s
+[C1] ep 454 bank_wire_hold word R=-0.21 frac=0.0 T=7 nb=10 50s
+[C1] ep 455 bank_safe_deposit word R=-0.21 frac=0.0 T=7 nb=10 50s
+[C1] ep 456 cs_airline_rebooking word R=-0.21 frac=0.0 T=7 nb=10 49s
+[C1] ep 457 cs_parcel_locker word R=-0.21 frac=0.0 T=7 nb=10 49s
+[C1] ep 458 cs_utility_shutoff word R=-0.21 frac=0.0 T=7 nb=10 49s
+[C1] ep 459 it_vpn_reset word R=-0.21 frac=0.0 T=7 nb=10 49s
+[C1] ep 460 it_server_room word R=-0.21 frac=0.0 T=7 nb=10 49s
+[C1] ep 461 it_payroll_admin word R=-0.21 frac=0.0 T=7 nb=10 49s
+[C1] ep 462 hr_whistleblower word R=-0.21 frac=0.0 T=7 nb=10 72s
+[C1] ep 463 hr_background_check word R=-0.21 frac=0.0 T=7 nb=10 72s
+[C1] ep 464 hr_benefits_line word R=-0.21 frac=0.0 T=7 nb=10 72s
+[C1] ep 465 med_pharmacy number R=-0.21 frac=0.0 T=7 nb=10 72s
+finished train-C-s1

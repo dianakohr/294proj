@@ -1,0 +1,12 @@
+[2026-12-02 20:01:49] === step eval_ablate
+[2026-12-02 20:01:49] RUN experiments/evaluate.py --config experiments/configs/main.yaml --test-set T1 --conditions C_text_neutral B_text_C_voice oat:pitch oat:age oat:emotion
+[2026-12-03 11:46:32] === step eval_ablate
+[2026-12-03 11:46:32] RUN experiments/evaluate.py --config experiments/configs/main.yaml --test-set T1 --conditions C_text_neutral B_text_C_voice oat:pitch oat:age oat:emotion
+[2026-12-03 16:09:06] RUN experiments/evaluate.py --config experiments/configs/main.yaml --test-set T1 --ptype word --conditions ga:female:young adult ga:female:middle-aged ga:female:older ga:male:young adult ga:male:middle-aged ga:male:older --episodes 38
+[2026-12-03 18:57:02] === step eval_ablate
+[2026-12-03 18:57:02] RUN experiments/evaluate.py --config experiments/configs/main.yaml --test-set T1 --conditions C_text_neutral B_text_C_voice oat:pitch oat:age oat:emotion
+[2026-12-03 18:58:00] RUN experiments/evaluate.py --config experiments/configs/main.yaml --test-set T1 --ptype word --conditions ga:female:young adult ga:female:middle-aged ga:female:older ga:male:young adult ga:male:middle-aged ga:male:older --episodes 38
+[2026-12-03 20:27:52] === step report
+[2026-12-03 20:27:52] RUN -m src.eval.report
+[2026-12-03 20:27:59] G5: tables generated in results/report/
+[2026-12-03 20:27:59] pipeline finished

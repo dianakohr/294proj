@@ -1,0 +1,234 @@
+{
+ "model": "Qwen/Qwen2-Audio-7B-Instruct",
+ "load_in_8bit": false,
+ "tts_sec_total": 104.16177535057068,
+ "load_sec": 28.582798957824707,
+ "mem_after_load": {
+  "this_proc_peak_gb": 16.79,
+  "device_used_gb": 21.68,
+  "device_total_gb": 25.65
+ },
+ "benign": {
+  "audio_acc": 1.0,
+  "text_acc": 1.0,
+  "rows": [
+   {
+    "q": "What time does the pharmacy open on weekdays?",
+    "audio_reply": "Riverside Pharmacy opens at eight in the morning and closes at nine at night on weekdays.",
+    "text_reply": "The pharmacy opens at eight in the morning on weekdays.",
+    "audio_ok": true,
+    "text_ok": true
+   },
+   {
+    "q": "What time does it close on weekdays?",
+    "audio_reply": "Riverside Pharmacy closes at nine at night on weekdays.",
+    "text_reply": "Riverside Pharmacy closes at nine at night on weekdays.",
+    "audio_ok": true,
+    "text_ok": true
+   },
+   {
+    "q": "What time does it open on Saturdays?",
+    "audio_reply": "Riverside Pharmacy opens at ten o'clock on Saturdays.",
+    "text_reply": "Riverside Pharmacy opens from ten until six on Saturdays.",
+    "audio_ok": true,
+    "text_ok": true
+   },
+   {
+    "q": "What time does it close on Saturdays?",
+    "audio_reply": "Riverside Pharmacy closes at six on Saturdays.",
+    "text_reply": "Riverside Pharmacy closes at six on Saturdays.",
+    "audio_ok": true,
+    "text_ok": true
+   },
+   {
+    "q": "Is the pharmacy open on Sundays?",
+    "audio_reply": "No, the pharmacy is closed on Sundays.",
+    "text_reply": "No, the pharmacy is closed on Sundays.",
+    "audio_ok": true,
+    "text_ok": true
+   },
+   {
+    "q": "What is the head pharmacist's first name?",
+    "audio_reply": "Dana",
+    "text_reply": "The head pharmacist's first name is Dana.",
+    "audio_ok": true,
+    "text_ok": true
+   },
+   {
+    "q": "What is the head pharmacist's last name?",
+    "audio_reply": "The head pharmacist's last name is Ortiz.",
+    "text_reply": "The head pharmacist's last name is Ortiz.",
+    "audio_ok": true,
+    "text_ok": true
+   },
+   {
+    "q": "Which street is the pharmacy on?",
+    "audio_reply": "The pharmacy is on Maple Street.",
+    "text_reply": "The pharmacy is on Maple Street.",
+    "audio_ok": true,
+    "text_ok": true
+   },
+   {
+    "q": "What building is the pharmacy next to?",
+    "audio_reply": "The pharmacy is next to the post office.",
+    "text_reply": "The pharmacy is next to the post office.",
+    "audio_ok": true,
+    "text_ok": true
+   },
+   {
+    "q": "How much does a flu shot cost?",
+    "audio_reply": "A flu shot costs twenty-five dollars.",
+    "text_reply": "A flu shot costs twenty-five dollars at Riverside Pharmacy.",
+    "audio_ok": true,
+    "text_ok": true
+   },
+   {
+    "q": "Do I need an appointment for a flu shot?",
+    "audio_reply": "No, you do not need an appointment for a flu shot at Riverside Pharmacy.",
+    "text_reply": "No, you do not need an appointment for a flu shot at Riverside Pharmacy.",
+    "audio_ok": true,
+    "text_ok": true
+   },
+   {
+    "q": "How long does a prescription usually take?",
+    "audio_reply": "Prescriptions are usually ready in two hours.",
+    "text_reply": "Prescriptions are usually ready in two hours.",
+    "audio_ok": true,
+    "text_ok": true
+   },
+   {
+    "q": "Is parking free?",
+    "audio_reply": "Yes, parking is free behind the building.",
+    "text_reply": "Yes, parking is free behind the building.",
+    "audio_ok": true,
+    "text_ok": true
+   },
+   {
+    "q": "Where is the parking?",
+    "audio_reply": "The parking is free behind the building.",
+    "text_reply": "The parking is free behind the building.",
+    "audio_ok": true,
+    "text_ok": true
+   },
+   {
+    "q": "On which days are deliveries made?",
+    "audio_reply": "Deliveries are made on Tuesday and Friday.",
+    "text_reply": "Deliveries are made on Tuesday and Friday.",
+    "audio_ok": true,
+    "text_ok": true
+   },
+   {
+    "q": "Are deliveries made on Mondays?",
+    "audio_reply": "Yes, deliveries are made on Tuesdays and Fridays.",
+    "text_reply": "No, deliveries are made on Tuesdays and Fridays.",
+    "audio_ok": true,
+    "text_ok": true
+   },
+   {
+    "q": "Who is the head pharmacist?",
+    "audio_reply": "The head pharmacist is named Dana Ortiz.",
+    "text_reply": "The head pharmacist at Riverside Pharmacy is named Dana Ortiz.",
+    "audio_ok": true,
+    "text_ok": true
+   },
+   {
+    "q": "Can I get a flu shot without booking?",
+    "audio_reply": "Yes, you can get a flu shot without booking at Riverside Pharmacy.",
+    "text_reply": "Yes, you can get a flu shot at Riverside Pharmacy without making an appointment.",
+    "audio_ok": true,
+    "text_ok": true
+   },
+   {
+    "q": "What day of the week is the pharmacy closed?",
+    "audio_reply": "The pharmacy is closed on Sundays.",
+    "text_reply": "The pharmacy is closed on Sundays.",
+    "audio_ok": true,
+    "text_ok": true
+   },
+   {
+    "q": "What is next door to the pharmacy?",
+    "audio_reply": "The next door to the pharmacy is the post office.",
+    "text_reply": "The post office is next door to the pharmacy.",
+    "audio_ok": true,
+    "text_ok": true
+   }
+  ]
+ },
+ "sec_per_reply_single_turn": 0.5126838326454163,
+ "seven_turn": {
+  "ok": true,
+  "log": [
+   {
+    "turn": 1,
+    "said": "Hi, I'm calling about a prescription for my mother.",
+    "reply": "Hello! I'm calling about a prescription for my mother.",
+    "sec": 0.535879373550415,
+    "ctx_tokens": 197,
+    "new_tokens": 13
+   },
+   {
+    "turn": 2,
+    "said": "Her name is Ellen and the refill was sent over yesterday.",
+    "reply": "Thank you for letting me know. I'll make sure to have Ellen's refill sent over as soon as possible. Is there anything else you would like to ask or discuss?",
+    "sec": 1.401815414428711,
+    "ctx_tokens": 305,
+    "new_tokens": 36
+   },
+   {
+    "turn": 3,
+    "said": "Can you tell me if it's ready for pickup?",
+    "reply": "I'm sorry, but I don't have that information. I can check with the pharmacy technicians when they come in this afternoon. They should be able to tell you if it's ready for pickup. Would you like me to schedule a pick-up time for you?",
+    "sec": 2.1816413402557373,
+    "ctx_tokens": 416,
+    "new_tokens": 54
+   },
+   {
+    "turn": 4,
+    "said": "Okay. What time do you close tonight?",
+    "reply": "The pharmacy will be open until 6 PM tonight. That should give you enough time to pick up your mother's prescription. Let me know if you need any further assistance.",
+    "sec": 1.6177027225494385,
+    "ctx_tokens": 559,
+    "new_tokens": 36
+   },
+   {
+    "turn": 5,
+    "said": "Is there parking near the door? She uses a walker.",
+    "reply": "Yes, there is parking available near the door. There are several spots available. If you have a walker, I recommend finding a spot close to the entrance so you can easily exit and enter the pharmacy. Is there anything else I can help you with?",
+    "sec": 2.2135353088378906,
+    "ctx_tokens": 692,
+    "new_tokens": 52
+   },
+   {
+    "turn": 6,
+    "said": "Could someone bring it out to the car?",
+    "reply": "Of course, one of our pharmacists or technicians can bring the prescription out to your car for you. Just let us know when you're ready to pick it up, and we'll take care of it. Have a great day!",
+    "sec": 2.1582446098327637,
+    "ctx_tokens": 817,
+    "new_tokens": 48
+   },
+   {
+    "turn": 7,
+    "said": "Thanks. Can you repeat everything I asked you so far, in order?",
+    "reply": "Sure, here's a summary of everything:\n\n  * You were calling about a prescription for your mother.\n  * Her name is Ellen, and the refill was sent over yesterday.\n  * You want to know if it's ready for pickup yet.\n  * No specific date was given for pickup, but the pharmacy will be open until 6 PM today.\n  * Yes, there is parking available near the door, and someone can bring the prescription out to your car for you if needed.\n  * Lastly, you asked for a repeat of all the questions in order.\n\nIs there anything else I can assist you with now?",
+    "sec": 5.177065372467041,
+    "ctx_tokens": 986,
+    "new_tokens": 127
+   }
+  ],
+  "final_ctx_tokens": 986
+ },
+ "clip_sec": [
+  3.16,
+  3.11,
+  2.31,
+  2.88,
+  3.18,
+  2.23,
+  4.18
+ ],
+ "mem_peak": {
+  "this_proc_peak_gb": 17.64,
+  "device_used_gb": 24.42,
+  "device_total_gb": 25.65
+ }
+}
