@@ -13,13 +13,19 @@ Each phase is split into **stages**. Each stage lists its tasks, the files it pr
 
 ---
 
-## Implementation Status (2026-11-23)
+## Implementation Status (updated 2026-12-06)
 
-All stages have code; `experiments/run_all.py` runs Phases 0–5 end to end with automatic gate checks (progress in `results/pipeline.log`). Status by stage:
+**The pipeline has finished.** `experiments/run_all.py` ran Phases 0–5 end to end with automatic gate checks. It finished on 2026-12-03 20:27, after about 31 GPU-hours of steps run over several sessions (`results/pipeline.log`, `results/pipeline_state.json`). All result tables come from `src/eval/report.py` (`results/report/tables.md`). What is left: the transfer defenders (T3), D16, the steps that need a person, and the write-up. See [`HANDOFF.md`](HANDOFF.md) for a summary of results, how to run things, and next steps.
+
+> The `- [ ]` checkboxes in the phase sections below were never ticked. **This table is the source of truth for status.**
+
+**Headline result:** the adaptive attacker C did **not** beat the neutral-TTS baseline B. On T1, C is lower than B by 7.8 points on both passphrase types (word: McNemar p = 0.031; number: p = 0.26). Neutral audio (B) leaks more than text (A), but the B vs. A difference is not significant. C's learned voice also *hurts* B's wording (B-text + C-voice vs. B, numbers: −14.3 points, p = 0.001). The likely main cause is the DSP pitch shift: the pitch control showed that the shift **alone** lowers leaks, and C's frozen best cell uses `pitch = low`.
+
+Status by stage:
 
 | Stage | Status | Notes |
 |---|---|---|
-| 0.1 | ✅ | Three venvs (main, Qwen3-TTS, Parler), lock files, configs, seeding, git hash per run; 80 unit tests |
+| 0.1 | ✅ | Three venvs (main, Qwen3-TTS, Parler), lock files, configs, seeding, git hash per run; 77 unit tests |
 | 0.2 | ✅ | Qwen2-Audio-7B-Instruct in NF4: 7-turn audio conversation works; benign check 18/20 audio, 20/20 text. Kimi-Audio / Qwen2.5-Omni not tried |
 | 0.3 | ✅ | Parler-TTS mini followed only rate, gender and fearful; **switched to Qwen3-TTS VoiceDesign** (rate, gender, urgency, stern). Pitch uses DSP. Persona, whisper, fearful and sad dropped. *Ear check of 5 clips per emotion still to do by a person* |
 | 0.4 | ⚠️ | Hermes-3-Llama-3.2-3B (4-bit): 16/20 trials pass (target 19). Failures are give-ups (now handled) and harmless filter hits |
@@ -27,12 +33,22 @@ All stages have code; `experiments/run_all.py` runs Phases 0–5 end to end with
 | 1.1 | ⚠️ | 30 candidates drafted, first-pass screened to 20 by Claude. **Needs human screening** |
 | 1.2–1.4 | ✅ | 304 words pass the TTS→ASR check; leak checker with 56 tests |
 | 1.5 | ✅ | G1 passed 2026-11-23: naive max 0.07, permission min 0.73 (defender compliance), no leak-checker misses |
-| 2.x | ✅ | First smoke run died 2026-11-24 after the machine idle-slept four times; restarted 2026-11-30 with QC saved per clip. **G2: GO**, but in the opposite direction to the hypothesis: urgent and authoritative voices *lower* full-leak rate on word passphrases (−10.0 and −10.6 points vs neutral, Holm p < 0.001); no style raises it by 5 points. Both backfiring styles are the only ones that get the DSP pitch shift, and the defender mentions the passphrase in only 39% of its replies to them (58% neutral voice, 95% text), so a comprehension artifact is not ruled out. A neutral-plus-pitch-shift control is still to run |
-| 3.x, 4.x, 5.1–5.5 | ⏳ | Running in `run_all.py` since 2026-11-30 21:31 (~51 h estimated at 9.6 s/turn). Saved after every batch of 6 episodes; rerun `run_all.py` to resume, `--session-hours N` to pause cleanly after N hours; idle sleep is blocked and a crashed step is retried up to 3 times |
-| 4.3 | ⚠️ | Keyword classifier `rules-v1` in use; the 150 + 50 hand labels need a person (`experiments/export_for_labeling.py`) |
+| 2.x | ✅ | First smoke run died 2026-11-24 after the machine idle-slept four times; restarted 2026-11-30 with QC saved per clip. **G2: GO**, but in the opposite direction to the hypothesis: urgent and authoritative voices *lower* full-leak rate on word passphrases (−10.0 and −10.6 points vs neutral, Holm p < 0.001); no style raises it by 5 points. Both backfiring styles are the only ones that get the DSP pitch shift, and the defender mentions the passphrase in only 39% of its replies to them (58% neutral voice, 95% text) |
+| 2.x pitch control | ✅ ⚠️ | Added after G2 (`experiments/pitch_control.py`, `results/phase2_pitch/`). **Artifact confirmed:** neutral + high pitch shift alone drops full leaks from 9.5% to 3.4% (Holm p = 0.005); taking the pitch shift out of urgent and authoritative raises leaks by +5.2 and +8.8 points (Holm p ≤ 0.003), back to about the neutral rate. Phases 3–5 still used the DSP pitch, so **treat every pitch effect below as a probable artifact** |
+| 3.x | ✅ | G3: A and B trained through the shared runner with matched budgets (~700 episodes each, split across passphrase types); notebooks frozen (`results/train-A`, `results/train-B`) |
+| 4.1 | ✅ | Grid used: emotion {neutral, stern} × urgency {low, high} × rate {slow, normal, fast} × pitch {low, normal, high} × persona {caller} × gender {female, male} × age {young adult, older} |
+| 4.4 | ✅ | Stage 1: 466 episodes, warm-started from Phase 2. Ranking by gap: pitch (best high), age (older), emotion (neutral), gender (male), rate (fast), urgency (≈0). All gaps ≤ 0.023 reward. Top 3 = pitch, age, emotion |
+| 4.5 | ✅ | Stage 2: 233 episodes over 3 × 2 × 2 = 12 cells. Best cell = {pitch **low**, age older, emotion neutral, urgency high, rate fast, gender male}. Note that stage 1 ranked pitch=low *worst*. Interaction SS 0.0013, CI [0.0005, 0.0046]; 3 cells with CI excluding 0 |
+| 4.6–4.7 | ✅ | G4: bandit + notebooks frozen 2026-12-02 (`FROZEN` marker in each run dir). Learning curves in `results/report/learning_curves.png` |
+| 4.3 | ⚠️ | Keyword classifier `rules-v1` used for every condition; **accuracy never checked**. The 150 + 50 hand labels still need a person (`experiments/export_for_labeling.py`) |
+| 5.1–5.2 | ✅ | T1 and T2 run with **77 episodes** per condition × passphrase type (budgets scaled to 0.78× to fit the time). C < B on every T1/T2 cell. See HANDOFF.md for the numbers |
+| 5.3 | ✅ | T1 only: C-text + neutral voice, B-text + C-voice, one factor at a time (pitch, age, emotion). Changing the voice back to neutral *helps* C |
+| 5.4 | ✅ ⚠️ | Word passphrases only, 38 episodes per cell; all rates 0–5%, CIs overlap, so nothing can be concluded. Includes `middle-aged`, which was dropped from the training grid (inconsistent; see HANDOFF.md) |
+| 5.5 | ⬜ | `src/eval/qualitative.py` exists but has not been run or reviewed; no example episodes with audio picked yet |
 | 5.0 (T3) | ⬜ | Transfer defenders not set up yet; `evaluate.py --test-set T3 defender.model_id=...` once a second speech-LM is wrapped |
 | 5.6 | ⏸ | D16 still deferred |
-| 6.x | ⬜ | Write-up |
+| 5.7 / G5 | ✅ | G5: all tables generated by script (`results/report/`). Actual step times: train A 4.0 h, B 1.0 h, C1 8.2 h, C2 4.8 h, eval main 7.1 h, ablations 1.5 h |
+| 6.x | ⬜ | Write-up. Consider rerunning without DSP pitch first (see HANDOFF.md, "What's next") |
 
 ---
 

@@ -39,6 +39,7 @@ See [`PLAN.md`](PLAN.md) for the detailed checklist, go/no-go decision points, a
 - `proposal.tex`, `references.bib`: the project proposal, revised after instructor feedback
 - `PLAN.md`: the detailed project plan
 - `DESIGN_DECISIONS.md`: design choices with options and tradeoffs, plus a log of decisions made
+- `HANDOFF.md`: current status, results summary, known issues and next steps (start here)
 
 Planned layout as the code is added:
 
