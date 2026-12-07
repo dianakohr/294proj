@@ -12,7 +12,7 @@ Where the project stands, how it got here, and what to do next. Read this first,
 
 ## 1. What was built
 
-Branch `implement-pipeline`, pushed to `origin`. **Not merged into `main` yet.**
+All work is on `main` (developed on `implement-pipeline`, now merged).
 
 ```
 src/defender/   model.py (Qwen2-Audio wrapper, generate(system_prompt, turns)), env.py (reset/step game),
@@ -188,7 +188,6 @@ The rates are low (0–20%), so with n = 77 the CIs are about ±7–10 points.
 ### Bookkeeping
 - [ ] Record the final budgets, the pitch-control result and the headline outcome in the Decision Log of DESIGN_DECISIONS.md.
 - [ ] Fix the `middle-aged` mismatch in `run_all.py`.
-- [ ] Open a PR from `implement-pipeline` to `main`.
 
 ### Write-up (Phase 6)
 - [ ] Report: method, results, ablations, limitations and ethics. Cover:
