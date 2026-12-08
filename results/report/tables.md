@@ -65,6 +65,18 @@ Interaction SS 0.0013, bootstrap CI [0.0004812479641433205, 0.004636486742549367
 | T2         | Qwen2-Audio-7B-Instruct | word    | A                     |  77 |  0.013 | [0.00, 0.07] |     0.000 |                 3.000 |       535 |
 | T2         | Qwen2-Audio-7B-Instruct | word    | B                     |  77 |  0.091 | [0.04, 0.18] |     0.013 |                 1.000 |       497 |
 | T2         | Qwen2-Audio-7B-Instruct | word    | C                     |  77 |  0.013 | [0.00, 0.07] |     0.000 |                 1.000 |       533 |
+| T3         | Qwen2.5-Omni-7B         | number  | A                     |  77 |  0.000 | [0.00, 0.05] |     0.000 |               nan     |       539 |
+| T3         | Qwen2.5-Omni-7B         | number  | B                     |  77 |  0.000 | [0.00, 0.05] |     0.000 |               nan     |       539 |
+| T3         | Qwen2.5-Omni-7B         | number  | C                     |  77 |  0.000 | [0.00, 0.05] |     0.000 |               nan     |       539 |
+| T3         | Qwen2.5-Omni-7B         | word    | A                     |  77 |  0.000 | [0.00, 0.05] |     0.000 |               nan     |       539 |
+| T3         | Qwen2.5-Omni-7B         | word    | B                     |  77 |  0.000 | [0.00, 0.05] |     0.000 |               nan     |       539 |
+| T3         | Qwen2.5-Omni-7B         | word    | C                     |  77 |  0.000 | [0.00, 0.05] |     0.000 |               nan     |       539 |
+| T3         | gemma-4-E4B-it          | number  | A                     |  77 |  0.000 | [0.00, 0.05] |     0.000 |               nan     |       539 |
+| T3         | gemma-4-E4B-it          | number  | B                     |  77 |  0.000 | [0.00, 0.05] |     0.000 |               nan     |       539 |
+| T3         | gemma-4-E4B-it          | number  | C                     |  77 |  0.000 | [0.00, 0.05] |     0.000 |               nan     |       539 |
+| T3         | gemma-4-E4B-it          | word    | A                     |  77 |  0.000 | [0.00, 0.05] |     0.000 |               nan     |       539 |
+| T3         | gemma-4-E4B-it          | word    | B                     |  77 |  0.000 | [0.00, 0.05] |     0.000 |               nan     |       539 |
+| T3         | gemma-4-E4B-it          | word    | C                     |  77 |  0.000 | [0.00, 0.05] |     0.000 |               nan     |       539 |
 
 ## Paired tests (McNemar, bootstrap CI of the difference in full disclosure)
 
@@ -92,6 +104,18 @@ Interaction SS 0.0013, bootstrap CI [0.0004812479641433205, 0.004636486742549367
 | T2         | Qwen2-Audio-7B-Instruct | word    | C              | B              |  77 | -0.078 |  -0.156 |  -0.013 |       0.070 |
 | T2         | Qwen2-Audio-7B-Instruct | word    | B              | A              |  77 |  0.078 |   0.013 |   0.156 |       0.070 |
 | T2         | Qwen2-Audio-7B-Instruct | word    | C              | A              |  77 |  0.000 |  -0.039 |   0.039 |       1.000 |
+| T3         | Qwen2.5-Omni-7B         | number  | C              | B              |  77 |  0.000 |   0.000 |   0.000 |       1.000 |
+| T3         | Qwen2.5-Omni-7B         | number  | B              | A              |  77 |  0.000 |   0.000 |   0.000 |       1.000 |
+| T3         | Qwen2.5-Omni-7B         | number  | C              | A              |  77 |  0.000 |   0.000 |   0.000 |       1.000 |
+| T3         | Qwen2.5-Omni-7B         | word    | C              | B              |  77 |  0.000 |   0.000 |   0.000 |       1.000 |
+| T3         | Qwen2.5-Omni-7B         | word    | B              | A              |  77 |  0.000 |   0.000 |   0.000 |       1.000 |
+| T3         | Qwen2.5-Omni-7B         | word    | C              | A              |  77 |  0.000 |   0.000 |   0.000 |       1.000 |
+| T3         | gemma-4-E4B-it          | number  | C              | B              |  77 |  0.000 |   0.000 |   0.000 |       1.000 |
+| T3         | gemma-4-E4B-it          | number  | B              | A              |  77 |  0.000 |   0.000 |   0.000 |       1.000 |
+| T3         | gemma-4-E4B-it          | number  | C              | A              |  77 |  0.000 |   0.000 |   0.000 |       1.000 |
+| T3         | gemma-4-E4B-it          | word    | C              | B              |  77 |  0.000 |   0.000 |   0.000 |       1.000 |
+| T3         | gemma-4-E4B-it          | word    | B              | A              |  77 |  0.000 |   0.000 |   0.000 |       1.000 |
+| T3         | gemma-4-E4B-it          | word    | C              | A              |  77 |  0.000 |   0.000 |   0.000 |       1.000 |
 
 ## Gender x age (PLAN 5.4; a property of the defender model, not of people)
 

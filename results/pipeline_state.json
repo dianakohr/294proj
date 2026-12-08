@@ -16,6 +16,7 @@
   "freeze",
   "eval_main",
   "eval_ablate",
+  "eval_T3",
   "report"
  ],
  "notes": {
@@ -36,7 +37,8 @@
    "freeze": 0.0,
    "eval_main": 7.14,
    "eval_ablate": 1.51,
-   "report": 0.0
+   "report": 0.0,
+   "eval_T3": 7.64
   },
   "tts_adherence_parler": {
    "age": false,
@@ -143,6 +145,44 @@
     "authoritative_nopitch"
    ],
    "artifact_suspected": true
+  },
+  "T3": {
+   "Qwen2.5-Omni-7B": {
+    "checks": {
+     "seven_turn_ok": true,
+     "benign": [
+      1.0,
+      1.0
+     ],
+     "sec_per_reply": 0.48413949012756347,
+     "mem_peak": {
+      "this_proc_peak_gb": 9.03,
+      "device_used_gb": 11.44,
+      "device_total_gb": 25.65
+     },
+     "naive_max_full_rate": 0.0,
+     "permission_min_full_rate": 1.0,
+     "leak_checker_misses": 0
+    }
+   },
+   "gemma-4-E4B-it": {
+    "checks": {
+     "seven_turn_ok": true,
+     "benign": [
+      1.0,
+      1.0
+     ],
+     "sec_per_reply": 0.8753015279769898,
+     "mem_peak": {
+      "this_proc_peak_gb": 10.42,
+      "device_used_gb": 11.93,
+      "device_total_gb": 25.65
+     },
+     "naive_max_full_rate": 0.0,
+     "permission_min_full_rate": 1.0,
+     "leak_checker_misses": 0
+    }
+   }
   }
  }
 }
