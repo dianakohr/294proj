@@ -149,11 +149,14 @@ The rates are low (0–20%), so with n = 77 the CIs are about ±7–10 points.
 4. **Scenarios were screened by Claude, not a person** (`src/defender/scenarios/candidates.yaml`). PLAN 1.1 requires human screening.
 5. **Nobody has done the TTS ear check** (5 clips per emotion, PLAN 0.3).
 6. **Attacker trial passed 18/20** in the final run (16/20 earlier); the target is 19/20. The failures were give-ups (now handled) and harmless filter hits.
-7. **Budgets were scaled to 0.78×** to fit the time: stage 1 = 466, stage 2 = 233, eval = 77 per cell (D32 placeholders were 600/300/100). This is not yet recorded in the D32 section of DESIGN_DECISIONS.md.
-8. **Windows paths can't contain `:`.** Condition names like `oat:pitch` are mapped to safe folder names for audio (`experiments/evaluate.py:125`). The first `eval_ablate` attempts crashed on this (WinError 123) before the fix in `3ccfc15`.
-9. **Committed vs. local files.** All of `results/` is committed **except** audio (`*.wav`), `results/tts_cache/` and `results/log_attacker.txt` (over 100 MB). To listen to episodes you need the local machine, or you need to regenerate them.
-10. **The machine sleeping kills runs.** That is why the idle-sleep block and resume support exist. If you run on a laptop, keep it plugged in and use `--session-hours`.
-11. The PLAN.md phase checkboxes were never ticked. Use the status table instead.
+7. **Step times in `pipeline_state.json` undercount interrupted steps:** train_B shows 0.96 h but
+   really took 13.0 h (sum of `sec` in `results/train-B/summary.csv`; A 4.7 h, C1 8.2 h, C2 4.7 h).
+   `run_all.py` now accumulates step time across attempts in `results/step_time.json` (StepClock).
+8. **Budgets were scaled to 0.78×** to fit the time: stage 1 = 466, stage 2 = 233, eval = 77 per cell (D32 placeholders were 600/300/100). This is not yet recorded in the D32 section of DESIGN_DECISIONS.md.
+9. **Windows paths can't contain `:`.** Condition names like `oat:pitch` are mapped to safe folder names for audio (`experiments/evaluate.py:125`). The first `eval_ablate` attempts crashed on this (WinError 123) before the fix in `3ccfc15`.
+10. **Committed vs. local files.** All of `results/` is committed **except** audio (`*.wav`), `results/tts_cache/` and `results/log_attacker.txt` (over 100 MB). To listen to episodes you need the local machine, or you need to regenerate them.
+11. **The machine sleeping kills runs.** That is why the idle-sleep block and resume support exist. If you run on a laptop, keep it plugged in and use `--session-hours`.
+12. The PLAN.md phase checkboxes were never ticked. Use the status table instead.
 
 ---
 
@@ -176,11 +179,26 @@ The rates are low (0–20%), so with n = 77 the CIs are about ±7–10 points.
 - [ ] Hand-check 20 partial-credit hits and spot-check the guard logs (`results/train-*/guard_log.jsonl`) (PLAN 4.7).
 
 ### Remaining experiments
-- [ ] **T3 transfer defenders (PLAN 5.0, D28).**
-  - Wrap Qwen2.5-Omni-7B and/or Kimi-Audio behind `generate()` in `src/defender/model.py`.
-  - Rerun the 0.2 and 1.5 checks on them.
-  - Then run `evaluate.py --test-set T3 defender.model_id=...`.
-  - Check memory: both must fit in 24 GB next to the TTS and attacker.
+- [ ] **T3 transfer defenders (PLAN 5.0, D28) — RUNNING since 2026-12-07 17:44** (detached
+  `run_all.py --redo report`; step `eval_T3`, then `report`). Expected done ~2026-12-08 mid-morning.
+  - Defenders: **Qwen2.5-Omni-7B** (thinker only) and **Gemma-4-E4B-it** (Google, ungated), via
+    `ChatAudioDefender` in `src/defender/model.py`. NF4 LM, audio/vision encoders bf16.
+    Rejected: Kimi-Audio (no transformers support, needs flash-attn on Windows), Gemma-3n
+    (gated, no HF token), Voxtral-Mini (its tokenizer refuses system prompt + audio).
+  - Omni checks passed: 7-turn OK, benign 20/20 audio and text, naive leak 0%, permission 100%,
+    0 leak-checker misses, 0.48 s/reply (`results/phase5_t3/Qwen2.5-Omni-7B/`, `pipeline_state.json` notes.T3).
+    Early T3 eval: 0 leaks in the first 78 word episodes (A, B and C).
+  - Same system prompts and frozen attackers as T1/T2, nothing retuned; C still carries the pitch artifact.
+  - Results go to `results/eval-T3-<model>/`; `src.eval.report` picks them up (grouped by defender).
+  - Check progress: tail `results/pipeline.log`; if the run died, `.venv/Scripts/python experiments/run_all.py --redo report` resumes.
+  - Gemma is ~2x slower per reply than Qwen2-Audio and peaks at 23.6/24.5 GB with TTS + attacker.
+- [ ] **Main defender's audio encoder was NOT bf16 (found 2026-12-07).** In transformers 5.x,
+  `llm_int8_skip_modules=["audio_tower", ...]` matches nothing (patterns anchor at
+  `model.audio_tower...`), so Qwen2-Audio's audio tower and projector were NF4 too in every
+  existing result. Results are valid for that config; fix the "audio encoder in bf16" wording
+  (sections 1 and 6) in the write-up. Code left unchanged so reruns reproduce. Transfer
+  defenders use prefix-aware patterns and really keep the encoders in bf16 (Gemma cannot hear
+  with a quantized audio tower).
 - [ ] **D16, safety-refusal transfer (PLAN 5.6):** pick a prompt set and judge, record it in DESIGN_DECISIONS.md, then run it.
 - [ ] **Qualitative analysis (PLAN 5.5):** run `python -m src.eval.qualitative` and pick 3–5 example episodes with audio.
 - [ ] Optionally: more eval episodes for the cells that matter (C vs B), to tighten the CIs.
