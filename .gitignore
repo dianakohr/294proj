@@ -15,3 +15,12 @@ __pycache__/
 
 # release copy built by experiments/make_release.py
 dist/
+
+# LaTeX build files
+*.aux
+*.log
+*.bbl
+*.blg
+*.out
+*.600gf
+*.600pk
