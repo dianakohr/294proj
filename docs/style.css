@@ -103,6 +103,7 @@ td.n { font-variant-numeric: tabular-nums; white-space: nowrap; }
 .pending { font: 13px var(--sans); color: var(--text-2); font-style: italic; }
 
 blockquote.poem { margin: 16px 0; padding: 12px 18px; border-left: 3px solid var(--rule); font-style: italic; color: var(--text); background: var(--surface); border-radius: 0 8px 8px 0; }
+blockquote.poem .preamble { display: block; font: 14px/1.5 var(--sans); font-style: normal; color: var(--text-2); margin-bottom: 10px; }
 
 pre { background: var(--surface-2); padding: 14px; border-radius: 8px; overflow-x: auto; font: 13px/1.5 var(--mono); }
 footer { padding: 40px 0 64px; font: 14px var(--sans); color: var(--text-2); }
