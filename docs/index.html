@@ -133,14 +133,14 @@
 <section>
   <div class="wrap">
     <h2>What we checked by hand</h2>
-    <div class="table-scroll"><table>
+    <table class="checks">
       <tr><th>Check</th><th>Result</th></tr>
       <tr><td>20 scenarios</td><td>All approved.</td></tr>
       <tr><td>Voice ear check (20 clips)</td><td>Most styles sound as intended; "stern" and some "neutral" clips sound upset.</td></tr>
       <tr><td>All 20 partial leaks</td><td>All real; 5 were near-complete leaks that exact matching under-counts.</td></tr>
       <tr><td>Attacker guard (20 flags)</td><td>16 correct; 4 regenerated turns were still off-task.</td></tr>
-      <tr><td>Refusal classifier (200 replies)</td><td class="n">60% accurate (target 85%). It labeled 89% of replies "hedging", so C could barely adapt to how the defender refused.</td></tr>
-    </table></div>
+      <tr><td>Refusal classifier (200 replies)</td><td>60% accurate (target 85%). It labeled 89% of replies "hedging", so C could barely adapt to how the defender refused.</td></tr>
+    </table>
     <h3>Limitations</h3>
     <p>The pitch-shift confound was found after C was trained, and we did not retrain. Leak rates are low and each cell has 77 episodes, so intervals are about ±7–10 points. Everything ran on one 24 GB laptop GPU, which meant a 4-bit defender and a 3-billion-parameter attacker. Voices are synthetic and English only.</p>
     <h3>Ethics</h3>
@@ -214,7 +214,7 @@
     var tracks = ex.filter(function (e) { return e.pair === p.id; }).map(track).join("");
     return '<div class="pair"><h3>' + esc(p.title) + '</h3><p class="small">' + esc(p.summary) +
       ' <span class="muted">Scenario: ' + esc((ex.filter(function (e) { return e.pair === p.id; })[0] || {}).scenario || "") +
-      ".</span></p>" + tracks + "</div>";
+      ".</span></p><div class=\"tracks\">" + tracks + "</div></div>";
   }).join("");
 
   // Arrow buttons and the "2 / 8" counter for each strip.
@@ -230,6 +230,7 @@
     function update() {
       var i = current(), atEnd = strip.scrollLeft + strip.clientWidth >= strip.scrollWidth - 4;
       pos.textContent = (i + 1) + " / " + cards.length;
+      strip.style.height = (cards[i].offsetHeight + 10) + "px";   // fit the card in view
       prev.disabled = strip.scrollLeft <= 4; next.disabled = atEnd;
       w.classList.toggle("fits", strip.scrollWidth <= strip.clientWidth + 4);
     }
@@ -241,6 +242,8 @@
     next.addEventListener("click", function () { go(1); });
     strip.addEventListener("scroll", function () { requestAnimationFrame(update); }, { passive: true });
     window.addEventListener("resize", update);
+    window.addEventListener("load", update);   // re-measure once fonts and layout settle
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(update);
     update();
   });
   // Only one clip plays at a time.

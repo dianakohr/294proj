@@ -87,13 +87,16 @@ th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--rul
 th { font-weight: 600; color: var(--text-2); }
 th:first-child, td:first-child { width: 34%; }
 td.n { font-variant-numeric: tabular-nums; white-space: nowrap; }
-.table-scroll { overflow-x: auto; }
 
 .pair { margin-top: 36px; }
 .pair h3 { margin-top: 0; }
 
 /* One horizontal, swipeable strip of turn cards per version of the call. */
-.track { margin-top: 18px; }
+/* B and C side by side; each column is a one-card-at-a-time carousel. */
+.tracks { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; margin-top: 14px; }
+.track { display: grid; grid-template-rows: subgrid; grid-row: span 2; gap: 0; min-width: 0; }
+.strip-wrap { min-width: 0; }
+@media (max-width: 640px) { .tracks { grid-template-columns: 1fr; } .track { grid-row: auto; display: block; margin-bottom: 18px; } }
 .track-head { display: flex; gap: 10px; align-items: flex-start; }
 .track-head h4 { font: 600 15px/1.4 var(--sans); margin: 0; }
 .track-head .meta { font: 13px/1.45 var(--sans); color: var(--text-2); }
@@ -102,13 +105,15 @@ td.n { font-variant-numeric: tabular-nums; white-space: nowrap; }
 .dot.b { background: var(--neutral); }
 .dot.c { background: var(--cvoice); }
 .strip {
-  list-style: none; margin: 10px 0 0; padding: 2px 2px 10px;
+  list-style: none; margin: 10px 0 0; padding: 2px 0 8px;
   display: flex; align-items: flex-start; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory;
-  overscroll-behavior-x: contain; -webkit-overflow-scrolling: touch; scrollbar-width: thin;
+  overscroll-behavior-x: contain; -webkit-overflow-scrolling: touch; scrollbar-width: none;
+  overflow-y: hidden; transition: height .2s ease;
 }
+.strip::-webkit-scrollbar { display: none; }
 .strip:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 12px; }
 .tcard {
-  flex: 0 0 min(300px, 84%); scroll-snap-align: start;
+  flex: 0 0 100%; scroll-snap-align: start;
   background: var(--surface); border: 1px solid var(--rule); border-radius: 12px; padding: 14px;
   font: 14.5px/1.5 var(--sans);
 }
