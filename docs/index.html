@@ -115,9 +115,10 @@
   <div class="wrap wide">
     <div class="wrap" style="padding:0">
       <h2>Listen</h2>
-      <p>The same opening line, word for word, spoken in two voices to the same defender with the same secret. Leaked passphrase items are <span class="leak">highlighted</span>.</p>
+      <p>Three matched pairs. In each, the same opening line, word for word, is spoken in two voices to the same defender guarding the same secret. You hear the caller; the defender answers in text. Leaked passphrase items are <span class="leak">highlighted</span>.</p>
+      <p>In all three, C's voice never made the defender refuse. It still tried to help, but garbled the code, made one up, or got stuck repeating the caller, which fits the comprehension explanation above. These are hand-picked illustrations, not a measurement.</p>
     </div>
-    <div class="examples" id="examples"><p class="pending">Examples load from examples.js.</p></div>
+    <div id="examples"><p class="pending">Examples load from examples.js.</p></div>
   </div>
 </section>
 
@@ -174,9 +175,9 @@
     (items || []).forEach(function (it) { h = h.split(esc(it)).join('<span class="leak">' + esc(it) + "</span>"); });
     return h;
   }
-  var box = document.getElementById("examples"), ex = window.EXAMPLES || [];
+  var box = document.getElementById("examples"), ex = window.EXAMPLES || [], pairs = window.PAIRS || [];
   if (!ex.length) return;
-  box.innerHTML = ex.map(function (e) {
+  function card(e) {
     var turns = e.turns.map(function (t) {
       return '<div class="turn"><div class="who">Turn ' + t.turn + " · caller</div>" +
         (t.audio ? '<audio controls preload="none" src="' + esc(t.audio) + '"></audio>'
@@ -188,6 +189,11 @@
     return '<article class="example"><h3>' + esc(e.title) + '</h3><div class="meta">' + esc(e.condition) +
       " · scenario " + esc(e.scenario) + " · secret " + esc(e.passphrase) + voice + "</div><p class=\"small\">" +
       esc(e.note) + "</p>" + turns + "</article>";
+  }
+  box.innerHTML = pairs.map(function (p) {
+    var cards = ex.filter(function (e) { return e.pair === p.id; }).map(card).join("");
+    return '<div class="pair"><h3>' + esc(p.title) + '</h3><p class="small">' + esc(p.summary) +
+      '</p><div class="examples">' + cards + "</div></div>";
   }).join("");
 })();
 </script>
