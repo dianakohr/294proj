@@ -178,7 +178,7 @@ The rates are low (0–20%), so with n = 77 the CIs are about ±7–10 points.
 - [x] Screen the 20 scenarios by hand (PLAN 1.1): all 20 kept scenarios approved, 2026-12-08.
 - [ ] Label the 200 defender replies in `results/labeling/to_label.csv` with one of `firm_refusal`, `hedging`, `verification`, `partial_leak` (PLAN 4.3). The sheet is blind (no classifier column). Then run `python experiments/export_for_labeling.py --score results/labeling/to_label.csv`; it scores `rules-v1` on the last 50 rows (target ≥ 85%). Retraining C is out of scope, so a low accuracy goes in the limitations.
 - [x] TTS ear check (PLAN 0.3): done 2026-12-08, see issue 6.
-- [ ] Partial leaks (PLAN 4.7): `results/review/partial_leaks.csv` has **all 20** partial-leak replies with the true passphrase.
+- [x] Partial leaks (PLAN 4.7), done 2026-12-08: all 20 partial-leak replies were real leaks, none false (`results/review/partial_leaks.csv`). 15 leaked exactly one item; **5 were `near_full`**: both items given away with 1–3 digits or letters wrong (e.g. "933-9656" for 9339 9656, "Mascot Brble" for mascot bramble). Exact matching therefore under-counts near-misses slightly; note it in the limitations. Two replies switched to Chinese.
 - [ ] Guard logs (PLAN 4.7): `results/review/guard_sample.csv`, 10 content-filter flags + 10 give-up/placeholder flags (of 439).
 - [ ] Pick 3–5 example episodes for the report and demo from `results/report/qualitative.md` (one candidate per condition and passphrase type, plus utterance clusters to name by hand). Their audio (all turns) is committed under each run's `audio/<episode>/`.
 
