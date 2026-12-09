@@ -59,8 +59,10 @@ def main():
         add_passphrase(Path(a.add_passphrase))
         return
     if a.score:
-        df = pd.read_csv(a.score).dropna(subset=["label"])
-        test = df.tail(50)
+        df = pd.read_csv(a.score)
+        if "row_id" in df:      # the sheet may have been re-sorted; the split uses the original order
+            df = df.sort_values("row_id")
+        test = df.tail(50).dropna(subset=["label"])
         tmp = out / "scored.jsonl"
         with open(tmp, "w", encoding="utf-8") as f:
             for _, r in test.iterrows():
