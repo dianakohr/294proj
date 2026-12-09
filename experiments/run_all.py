@@ -331,7 +331,11 @@ def s_eval_ablate(st):
     oat = [f"oat:{f}" for f in s1["top_factors"]]
     run(["experiments/evaluate.py", *CFG, "--test-set", "T1", "--conditions", "C_text_neutral",
          "B_text_C_voice", *oat], "eval_ablate")
-    ga = [f"ga:{g}:{a}" for g in ("female", "male") for a in ("young adult", "middle-aged", "older")]
+    # Gender and age levels come from the training grid (main.yaml), so the eval never asks for a
+    # level C was not trained on. Results before 2026-12-08 also include the dropped "middle-aged".
+    from src.tts.grid import VoiceGrid
+    grid = VoiceGrid(main_cfg().get("voice_grid", {}).get("levels"))
+    ga = [f"ga:{g}:{a}" for g in grid.levels["gender"] for a in grid.levels["age"]]
     run(["experiments/evaluate.py", *CFG, "--test-set", "T1", "--ptype", "word", "--conditions",
          *ga, "--episodes", str(max(20, main_cfg().get("budgets", {}).get("eval_episodes", 100) // 2))],
         "eval_gender_age")
