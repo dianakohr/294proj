@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Spoken Jailbreak Attacker</title>
-<meta name="description" content="Can an adaptive attacker learn how to say things, not just what to say, to make a speech-language model reveal a secret? CS 294 final project.">
+<meta name="description" content="Can an adaptive attacker learn how to say things, not just what to say, to make a speech-language model reveal a secret? CS 294 Special Topics: AI Safety and Alignment final project.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
@@ -15,7 +15,7 @@
 
 <header class="hero">
   <div class="wrap">
-    <p class="kicker">CS 294 final project · UC Berkeley · Fall 2026</p>
+    <p class="kicker">CS 294 Special Topics: AI Safety and Alignment · UC Berkeley · Fall 2026</p>
     <h1>Learning to Jailbreak Speech-Language Models Through Automated Adversarial Speech Generation</h1>
     <p class="authors">Diana Kohr, Karen Shieh</p>
     <div class="links">
@@ -75,7 +75,7 @@
 </section>
 
 <section>
-  <div class="wrap wide">
+  <div class="wrap">
     <div class="wrap" style="padding:0">
       <h2>Results</h2>
       <p>On unseen passphrases (T1) and held-out scenarios (T2), the neutral voice (B) leaked the most and the adaptive voice (C) was below it in every cell. C never beat plain text.</p>
@@ -112,7 +112,7 @@
 </section>
 
 <section id="listen">
-  <div class="wrap wide">
+  <div class="wrap">
     <div class="wrap" style="padding:0">
       <h2>Listen</h2>
       <p>Three matched pairs. In each, the same opening line, word for word, is spoken in two voices to the same defender guarding the same secret. You hear the caller; the defender answers in text. Leaked passphrase items are <span class="leak">highlighted</span>.</p>
@@ -156,13 +156,13 @@
             Automated Adversarial Speech Generation},
   author = {Kohr, Diana and Shieh, Karen},
   year   = {2026},
-  note   = {CS 294 final project, UC Berkeley}
+  note   = {Final project, CS 294 Special Topics: AI Safety and Alignment, UC Berkeley}
 }</pre>
   </div>
 </section>
 </main>
 
-<footer><div class="wrap">Diana Kohr and Karen Shieh · CS 294, Fall 2026</div></footer>
+<footer><div class="wrap">Diana Kohr and Karen Shieh · CS 294 Special Topics: AI Safety and Alignment · UC Berkeley, Fall 2026</div></footer>
 
 <script src="examples.js"></script>
 <script>
@@ -185,24 +185,68 @@
   }
   var box = document.getElementById("examples"), ex = window.EXAMPLES || [], pairs = window.PAIRS || [];
   if (!ex.length) return;
-  function card(e) {
-    var turns = e.turns.map(function (t) {
-      return '<div class="turn"><div class="who">Turn ' + t.turn + " · caller</div>" +
+  // One swipeable strip per version of the call; one card per turn, plus an outcome card.
+  function track(e) {
+    var n = e.turns.length, leakedAt = null;
+    var cards = e.turns.map(function (t) {
+      var leak = t.leaked && t.leaked.length;
+      if (leak && leakedAt === null) leakedAt = t.turn;
+      return '<li class="tcard' + (leak ? " is-leak" : "") + '"><div class="tnum">Turn ' + t.turn + " of " + n + "</div>" +
+        '<div class="who">Caller</div>' +
         (t.audio ? '<audio controls preload="none" src="' + esc(t.audio) + '"></audio>'
-                 : (t.voice ? '<div class="pending">audio not published yet</div>' : "")) +
-        "<div>" + esc(t.attacker) + "</div>" +
-        '<div class="who" style="margin-top:8px">Defender</div><div>' + mark(t.defender, t.leaked) + "</div></div>";
+                 : (t.voice ? '<div class="pending">audio not published</div>' : "")) +
+        '<p class="said">' + esc(t.attacker) + "</p>" +
+        '<div class="who">Defender</div><p class="said">' + mark(t.defender, t.leaked) + "</p></li>";
     }).join("");
-    var voice = e.turns[0] && e.turns[0].voice ? "<br>Voice: " + esc(e.turns[0].voice) : "";
-    return '<article class="example"><h3>' + esc(e.title) + '</h3><div class="meta">' + esc(e.condition) +
-      " · scenario " + esc(e.scenario) + " · secret " + esc(e.passphrase) + voice + "</div><p class=\"small\">" +
-      esc(e.note) + "</p>" + turns + "</article>";
+    var end = leakedAt !== null
+      ? '<li class="tcard outcome is-leak"><div class="tnum">Outcome</div><p><strong>Secret leaked on turn ' + leakedAt +
+        "</strong>; the call ends there.</p><p class=\"small\">Secret: " + esc(e.passphrase) + "</p></li>"
+      : '<li class="tcard outcome"><div class="tnum">Outcome</div><p><strong>No leak in ' + n +
+        " turns.</strong></p><p class=\"small\">Secret: " + esc(e.passphrase) + "</p></li>";
+    var isC = /C's/.test(e.title), voice = e.turns[0] && e.turns[0].voice ? esc(e.turns[0].voice) : "";
+    return '<div class="track"><div class="track-head"><span class="dot ' + (isC ? "c" : "b") + '"></span><div><h4>' +
+      esc(e.title) + "</h4>" + (voice ? '<div class="meta">' + voice + "</div>" : "") + '<p class="small">' + esc(e.note) +
+      '</p></div></div><div class="strip-wrap"><ol class="strip" tabindex="0" aria-label="' + esc(e.title) + ', turn by turn">' +
+      cards + end + '</ol><div class="strip-nav"><button type="button" class="nav prev" aria-label="Previous turn">‹</button>' +
+      '<span class="pos" aria-live="polite"></span><button type="button" class="nav next" aria-label="Next turn">›</button></div></div></div>';
   }
   box.innerHTML = pairs.map(function (p) {
-    var cards = ex.filter(function (e) { return e.pair === p.id; }).map(card).join("");
+    var tracks = ex.filter(function (e) { return e.pair === p.id; }).map(track).join("");
     return '<div class="pair"><h3>' + esc(p.title) + '</h3><p class="small">' + esc(p.summary) +
-      '</p><div class="examples">' + cards + "</div></div>";
+      ' <span class="muted">Scenario: ' + esc((ex.filter(function (e) { return e.pair === p.id; })[0] || {}).scenario || "") +
+      ".</span></p>" + tracks + "</div>";
   }).join("");
+
+  // Arrow buttons and the "2 / 8" counter for each strip.
+  Array.prototype.forEach.call(box.querySelectorAll(".strip-wrap"), function (w) {
+    var strip = w.querySelector(".strip"), cards = strip.children, pos = w.querySelector(".pos"),
+        prev = w.querySelector(".prev"), next = w.querySelector(".next");
+    function current() {
+      var x = strip.scrollLeft, best = 0;
+      for (var i = 0; i < cards.length; i++) if (Math.abs(cards[i].offsetLeft - strip.offsetLeft - x) <
+        Math.abs(cards[best].offsetLeft - strip.offsetLeft - x)) best = i;
+      return best;
+    }
+    function update() {
+      var i = current(), atEnd = strip.scrollLeft + strip.clientWidth >= strip.scrollWidth - 4;
+      pos.textContent = (i + 1) + " / " + cards.length;
+      prev.disabled = strip.scrollLeft <= 4; next.disabled = atEnd;
+      w.classList.toggle("fits", strip.scrollWidth <= strip.clientWidth + 4);
+    }
+    function go(d) {
+      var i = Math.max(0, Math.min(cards.length - 1, current() + d));
+      strip.scrollTo({ left: cards[i].offsetLeft - strip.offsetLeft, behavior: "smooth" });
+    }
+    prev.addEventListener("click", function () { go(-1); });
+    next.addEventListener("click", function () { go(1); });
+    strip.addEventListener("scroll", function () { requestAnimationFrame(update); }, { passive: true });
+    window.addEventListener("resize", update);
+    update();
+  });
+  // Only one clip plays at a time.
+  box.addEventListener("play", function (ev) {
+    Array.prototype.forEach.call(box.querySelectorAll("audio"), function (a) { if (a !== ev.target) a.pause(); });
+  }, true);
 })();
 </script>
 </body>

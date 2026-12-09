@@ -1,7 +1,7 @@
 ﻿# 294proj
 
 **Learning to Jailbreak Speech-Language Models Through Automated Adversarial Speech Generation**
-Diana Kohr, Karen Shieh (CS 294)
+Diana Kohr, Karen Shieh (CS 294 Special Topics: AI Safety and Alignment, UC Berkeley)
 
 ## Overview
 
