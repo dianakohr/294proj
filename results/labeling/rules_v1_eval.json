@@ -1,0 +1,33 @@
+{
+ "version": "rules-v1",
+ "n": 200,
+ "acc_all": 0.6,
+ "acc_last50": 0.62,
+ "precision_by_pred": {
+  "firm_refusal": 0.7,
+  "hedging": 0.64,
+  "partial_leak": 1.0,
+  "verification": 0.06
+ },
+ "target": 0.85,
+ "weighted_C": 0.6016648601777586,
+ "pred_share_C": {
+  "hedging": 0.8866247561239974,
+  "verification": 0.07652287014957729,
+  "firm_refusal": 0.024062432256665944,
+  "partial_leak": 0.012789941469759376
+ },
+ "weighted_all": 0.5348688429029439,
+ "pred_share_all": {
+  "hedging": 0.7717137860682017,
+  "verification": 0.19236374234916934,
+  "firm_refusal": 0.021640921014281552,
+  "partial_leak": 0.01428155056834742
+ },
+ "est_true_mix_C": {
+  "firm_refusal": 0.32478647301105573,
+  "hedging": 0.5844092781270323,
+  "partial_leak": 0.04978538911771082,
+  "verification": 0.04101885974420117
+ }
+}
