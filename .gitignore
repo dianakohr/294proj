@@ -10,3 +10,6 @@ results/log_attacker.txt
 __pycache__/
 *.pyc
 .pytest_cache/
+
+# release copy built by experiments/make_release.py
+dist/
