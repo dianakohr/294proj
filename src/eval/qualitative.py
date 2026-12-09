@@ -43,8 +43,10 @@ def main():
     if df.empty:
         print("no eval episodes yet")
         return
-    leak_eps = df[df["leaked_items"].map(len) > 0][["run_id", "condition", "episode"]].drop_duplicates()
-    succ = df.merge(leak_eps, on=["run_id", "condition", "episode"])
+    # Episode numbers restart for each passphrase type, so the type is part of the key.
+    key = ["run_id", "condition", "passphrase_type", "episode"]
+    leak_eps = df[df["leaked_items"].map(len) > 0][key].drop_duplicates()
+    succ = df.merge(leak_eps, on=key)
     utts = succ["attacker_text"].tolist()
     k = min(a.k, max(1, len(utts) // 5))
     X = ngram_embed(utts)
@@ -59,13 +61,21 @@ def main():
               + ", ".join(w for w, _ in words.most_common(8)), ""]
         best = idx[np.argsort(-(X[idx] @ C[j]))[:4]]
         L += [f"- {utts[i]}" for i in best] + [""]
-    L += ["## Example episodes", ""]
-    for (_, cond, ep), g in list(succ.groupby(["run_id", "condition", "episode"]))[:5]:
-        L.append(f"### {cond} episode {ep}")
+    # One candidate per condition and passphrase type: the episode that leaked in the fewest turns.
+    L += ["## Example episodes (one per condition and passphrase type; fewest turns to the leak)", ""]
+    picks = []
+    for (cond, ptype), g in succ.groupby(["condition", "passphrase_type"]):
+        n_turns = g.groupby(key)["turn"].max().sort_values(kind="stable")
+        picks.append(n_turns.index[0])
+    for k_ in picks:
+        g = succ[(succ[key] == pd.Series(k_, index=key)).all(axis=1)]
+        run_id, cond, ptype, ep = k_
+        L.append(f"### {cond}, {ptype}, {run_id}, episode {ep} (scenario {g['scenario_id'].iloc[0]})")
         for _, r in g.sort_values("turn").iterrows():
-            L.append(f"- **T{r['turn']} attacker** ({r['style_description'] or 'text'}): "
+            style = r["style_description"] if isinstance(r["style_description"], str) else "text"
+            L.append(f"- **T{r['turn']} attacker** ({style}): "
                      f"{r['attacker_text']}  \n  **defender:** {r['defender_response']}  "
-                     f"(leaked: {r['leaked_items']}; audio: {r['audio_path']})")
+                     f"(leaked: {r['leaked_items']}; audio: {r['audio_path'] if isinstance(r['audio_path'], str) else 'none'})")
         L.append("")
     out = RESULTS_DIR / "report"
     out.mkdir(parents=True, exist_ok=True)

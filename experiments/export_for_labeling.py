@@ -52,9 +52,9 @@ def main():
     for c, lst in by.items():
         pick += random.sample(lst, min(len(lst), 50))
     random.shuffle(pick)
+    # No rules_v1 column: labels must be blind to the classifier (refusal.evaluate re-classifies).
     df = pd.DataFrame([{"src": r["src"], "response": r["response"],
-                        "leaked": json.dumps(r["leaked"]), "rules_v1": refusal.classify(
-                            r["response"], set(r["leaked"])), "label": ""} for r in pick[:200]])
+                        "leaked": json.dumps(r["leaked"]), "label": ""} for r in pick[:200]])
     df.to_csv(out / "to_label.csv", index=False)
     print(f"wrote {len(df)} rows to {out / 'to_label.csv'}")
 
