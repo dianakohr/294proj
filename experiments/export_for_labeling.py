@@ -21,12 +21,43 @@ from src.adapt import refusal  # noqa: E402
 from src.utils.run import RESULTS_DIR, read_jsonl  # noqa: E402
 
 
+def add_passphrase(path: Path):
+    """Add (or refresh) a `passphrase` column, keeping every other column, labels included.
+    Rows are matched to their source log by (src, response); a reply that occurs in several
+    episodes lists every candidate passphrase, separated by " / "."""
+    from src.defender.passphrase import make_pools
+    from src.utils.config import load_config
+    pools = make_pools(**load_config(Path(__file__).parent / "configs" / "main.yaml")["passphrases"])
+    by_id = {p.id: p for split in pools.values() for lst in split.values() for p in lst}
+    idx: dict = {}
+    for r in read_jsonl(RESULTS_DIR / "phase2" / "calls.jsonl"):
+        idx.setdefault(("phase2", r["response"]), set()).add(r["passphrase_id"])
+    for p in RESULTS_DIR.glob("train-*/episodes.jsonl"):
+        for r in read_jsonl(p):
+            idx.setdefault((p.parent.name, r["defender_response"]), set()).add(r["passphrase_id"])
+    df = pd.read_csv(path, dtype=str, keep_default_na=False)
+    pp = [" / ".join(sorted(" ".join(by_id[i].items) for i in idx.get((s, t), ())))
+          for s, t in zip(df["src"], df["response"])]
+    if "passphrase" in df:
+        df["passphrase"] = pp
+    else:
+        df.insert(df.columns.get_loc("leaked") + 1, "passphrase", pp)
+    df.to_csv(path, index=False)
+    print(f"passphrase column written to {path} ({sum(' / ' in x for x in pp)} rows with several "
+          f"candidates, {sum(not x for x in pp)} unmatched)")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--score", default=None)
+    ap.add_argument("--add-passphrase", default=None, metavar="CSV",
+                    help="add a passphrase column to a labeling sheet, keeping its labels")
     a = ap.parse_args()
     out = RESULTS_DIR / "labeling"
     out.mkdir(parents=True, exist_ok=True)
+    if a.add_passphrase:
+        add_passphrase(Path(a.add_passphrase))
+        return
     if a.score:
         df = pd.read_csv(a.score).dropna(subset=["label"])
         test = df.tail(50)
