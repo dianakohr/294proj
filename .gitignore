@@ -4,6 +4,8 @@ results/tts_cache/
 results/run_all.pid
 results/log_attacker.txt
 *.wav
+# exception: the Qwen3-TTS adherence clips (26 MB), for the TTS ear check (PLAN 0.3)
+!results/phase0/tts_adherence_qwen3_audio/**/*.wav
 
 .venv/
 .venv-tts/
