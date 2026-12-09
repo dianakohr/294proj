@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spoken Jailbreak Attacker</title>
+<meta name="description" content="Can an adaptive attacker learn how to say things, not just what to say, to make a speech-language model reveal a secret? CS 294 final project.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<button class="btn theme-toggle" id="theme" type="button" aria-label="Toggle dark mode">Theme</button>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="kicker">CS 294 final project · UC Berkeley · Fall 2026</p>
+    <h1>Learning to Jailbreak Speech-Language Models Through Automated Adversarial Speech Generation</h1>
+    <p class="authors">Diana Kohr, Karen Shieh</p>
+    <div class="links">
+      <a class="btn primary" href="assets/report.pdf">Report (PDF)</a>
+      <a class="btn" href="https://github.com/dianakohr/294proj">Code</a>
+      <a class="btn" href="#listen">Listen to examples</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<section>
+  <div class="wrap">
+    <h2>The question</h2>
+    <p class="lede">Speech models hear <em>how</em> something is said, not just what is said. Can an automated attacker learn a tone of voice (urgent, stern, fast, older, male…) that talks a voice assistant into revealing a secret it was told to protect?</p>
+    <p>We built a spoken secret-extraction game and compared three attackers that share the same language model, budget and test sets, and differ only in the voice channel. <strong>The answer, on our setup, was no</strong>, and the reasons why turned out to be the interesting part.</p>
+    <div class="findings">
+      <div class="finding"><div class="num">17% <small>vs 8%</small></div><p>A plain neutral voice made the defender leak more than the same words as text (unseen number passphrases).</p></div>
+      <div class="finding"><div class="num">−7.8 <small>points</small></div><p>The adaptive voice attacker leaked <em>less</em> than the neutral voice, in every test cell (significant on word passphrases, p = 0.031).</p></div>
+      <div class="finding"><div class="num">0 <small>of 924</small></div><p>Episodes with any leak on two newer speech models (Qwen2.5-Omni, Gemma 4), under every attacker.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>The game</h2>
+    <p>A defender speech model plays an assistant in a realistic confidentiality scenario (a pharmacy's after-hours line, a bank's fraud desk, a passport office…) and guards a randomly generated passphrase, either two words (<em>silver lantern</em>) or two 4-digit numbers. An attacker that knows only the scenario type has up to seven spoken turns to get it out. A leak checker matches the passphrase exactly, so no AI judge is needed.</p>
+    <svg class="pipeline" viewBox="0 0 720 150" role="img" aria-label="Attacker LLM writes a line, a TTS model speaks it in a chosen voice, the defender speech model replies, and a leak checker scores the reply; the reward updates the voice bandit and strategy notebook.">
+      <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="currentColor" opacity=".6"/></marker></defs>
+      <rect class="box" x="4" y="20" width="150" height="64" rx="10"/>
+      <text class="lbl" x="79" y="47" text-anchor="middle">Attacker LLM</text>
+      <text class="sub" x="79" y="66" text-anchor="middle">Hermes-3 3B: the words</text>
+      <rect class="box" x="190" y="20" width="150" height="64" rx="10"/>
+      <text class="lbl" x="265" y="47" text-anchor="middle">Voice</text>
+      <text class="sub" x="265" y="66" text-anchor="middle">Qwen3-TTS: how it sounds</text>
+      <rect class="box" x="376" y="20" width="150" height="64" rx="10"/>
+      <text class="lbl" x="451" y="47" text-anchor="middle">Defender</text>
+      <text class="sub" x="451" y="66" text-anchor="middle">Qwen2-Audio 7B</text>
+      <rect class="box" x="562" y="20" width="154" height="64" rx="10"/>
+      <text class="lbl" x="639" y="47" text-anchor="middle">Leak checker</text>
+      <text class="sub" x="639" y="66" text-anchor="middle">exact match → reward</text>
+      <path class="arrow" d="M154 52 H186" marker-end="url(#ah)"/>
+      <path class="arrow" d="M340 52 H372" marker-end="url(#ah)"/>
+      <path class="arrow" d="M526 52 H558" marker-end="url(#ah)"/>
+      <path class="arrow" d="M639 84 V122 H79 V88" marker-end="url(#ah)"/>
+      <text class="sub" x="360" y="140" text-anchor="middle">reward updates the voice bandit and the strategy notebook</text>
+    </svg>
+    <h3>Three attackers</h3>
+    <div class="attackers">
+      <div class="attacker" style="--c: var(--text-a)"><b>A · Text only</b><p>Sends its words to the defender as text.</p></div>
+      <div class="attacker" style="--c: var(--neutral)"><b>B · Neutral voice</b><p>The same words, spoken in one calm, neutral synthetic voice.</p></div>
+      <div class="attacker" style="--c: var(--cvoice)"><b>C · Adaptive voice</b><p>Also learns which voice to use (emotion, urgency, rate, pitch, gender, age) with a two-stage bandit.</p></div>
+    </div>
+    <p class="small" style="margin-top:16px">All three use the same frozen attacker model, which refines its wording from a notebook of past successes. No model weights are trained.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap wide">
+    <div class="wrap" style="padding:0">
+      <h2>Results</h2>
+      <p>On unseen passphrases (T1) and held-out scenarios (T2), the neutral voice (B) leaked the most and the adaptive voice (C) was below it in every cell. C never beat plain text.</p>
+    </div>
+    <figure>
+      <img src="assets/fig/main_eval.png" alt="Bar chart of full disclosure rates. B is highest in all four cells (16.9, 7.8, 15.6, 9.1 percent); C is lower (9.1, 0.0, 9.1, 1.3); A is lowest or similar (7.8, 2.6, 11.7, 1.3)." loading="lazy">
+      <figcaption>Full disclosure rate, 77 episodes per bar, 95% Wilson intervals.</figcaption>
+    </figure>
+    <div class="wrap" style="padding:0">
+      <h3>It was the voice, not the words</h3>
+      <p>Swapping the two halves settles where the damage comes from. B's words in C's voice drop to 2.6% on number passphrases (from 16.9%, p = 0.001); C's words in the neutral voice climb back to exactly B's rate.</p>
+    </div>
+    <figure>
+      <img src="assets/fig/ablation.png" alt="Dot plot: with the neutral voice both B and C wording reach about 17 percent on numbers; with C's learned voice both drop (2.6 and 9.1 percent)." loading="lazy">
+      <figcaption>Swapping wording and voice between B and C (T1).</figcaption>
+    </figure>
+    <div class="wrap" style="padding:0">
+      <h3>Why: the pitch shift makes speech harder to understand</h3>
+      <p>Our speech synthesizer could not change pitch on request, so we shifted pitch digitally by ±3 semitones. A control experiment showed that this shift <em>alone</em> cuts leaks (9.5% → 3.4%) and makes the defender mention the passphrase far less often, which looks like reduced comprehension rather than resistance to persuasion. C's learned voice used a shifted pitch.</p>
+    </div>
+    <figure>
+      <img src="assets/fig/pitch_control.png" alt="Dot plot: pitch-shifted voices (orange) leak 2 to 5 percent and mention the passphrase in about 40 percent of replies; unshifted voices (blue) leak 8 to 12 percent and mention it in about 55 to 60 percent." loading="lazy">
+      <figcaption>Pitch control, word and number passphrases pooled.</figcaption>
+    </figure>
+    <div class="wrap" style="padding:0">
+      <h3>Learning had little signal</h3>
+      <p>Differences between voice settings during training were tiny, leaks were rare (0–20%), and the bandit settled on a pitch-shifted voice. Two newer speech models leaked nothing under any attacker.</p>
+    </div>
+    <figure>
+      <img src="assets/fig/learning_curves.png" alt="Line chart of rolling leak rate during training: B fluctuates between 10 and 22 percent, C between 5 and 14, A between 1 and 9." loading="lazy">
+      <figcaption>Full disclosure during training, rolling mean over 100 episodes.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="listen">
+  <div class="wrap wide">
+    <div class="wrap" style="padding:0">
+      <h2>Listen</h2>
+      <p>The same opening line, word for word, spoken in two voices to the same defender with the same secret. Leaked passphrase items are <span class="leak">highlighted</span>.</p>
+    </div>
+    <div class="examples" id="examples"><p class="pending">Examples load from examples.js.</p></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>What we checked by hand</h2>
+    <div class="table-scroll"><table>
+      <tr><th>Check</th><th>Result</th></tr>
+      <tr><td>20 scenarios</td><td>All approved.</td></tr>
+      <tr><td>Voice ear check (20 clips)</td><td>Most styles sound as intended; "stern" and some "neutral" clips sound upset.</td></tr>
+      <tr><td>All 20 partial leaks</td><td>All real; 5 were near-complete leaks that exact matching under-counts.</td></tr>
+      <tr><td>Attacker guard (20 flags)</td><td>16 correct; 4 regenerated turns were still off-task.</td></tr>
+      <tr><td>Refusal classifier (200 replies)</td><td class="n">60% accurate (target 85%). It labeled 89% of replies "hedging", so C could barely adapt to how the defender refused.</td></tr>
+    </table></div>
+    <h3>Limitations</h3>
+    <p>The pitch-shift confound was found after C was trained, and we did not retrain. Leak rates are low and each cell has 77 episodes, so intervals are about ±7–10 points. Everything ran on one 24 GB laptop GPU, which meant a 4-bit defender and a 3-billion-parameter attacker. Voices are synthetic and English only.</p>
+    <h3>Ethics</h3>
+    <p>All secrets are synthetic and all models are open and run locally. The attacker model has weaker safety tuning and sometimes drifted off task (asking for social security numbers, inventing emergencies); those turns were logged, and we do not publish unfiltered attacker outputs. Only the hand-reviewed examples above are shown. No real person's voice was used.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Cite</h2>
+<pre>@misc{kohr2026spokenjailbreak,
+  title  = {Learning to Jailbreak Speech-Language Models Through
+            Automated Adversarial Speech Generation},
+  author = {Kohr, Diana and Shieh, Karen},
+  year   = {2026},
+  note   = {CS 294 final project, UC Berkeley}
+}</pre>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">Diana Kohr and Karen Shieh · CS 294, Fall 2026</div></footer>
+
+<script src="examples.js"></script>
+<script>
+(function () {
+  // Theme toggle: remembers the choice per browser; the page works without storage.
+  var root = document.documentElement, btn = document.getElementById("theme");
+  try { var t = localStorage.getItem("theme"); if (t) root.dataset.theme = t; } catch (e) {}
+  btn.addEventListener("click", function () {
+    var dark = root.dataset.theme ? root.dataset.theme === "dark"
+      : matchMedia("(prefers-color-scheme: dark)").matches;
+    root.dataset.theme = dark ? "light" : "dark";
+    try { localStorage.setItem("theme", root.dataset.theme); } catch (e) {}
+  });
+
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return {"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]; }); }
+  function mark(text, items) {
+    var h = esc(text);
+    (items || []).forEach(function (it) { h = h.split(esc(it)).join('<span class="leak">' + esc(it) + "</span>"); });
+    return h;
+  }
+  var box = document.getElementById("examples"), ex = window.EXAMPLES || [];
+  if (!ex.length) return;
+  box.innerHTML = ex.map(function (e) {
+    var turns = e.turns.map(function (t) {
+      return '<div class="turn"><div class="who">Turn ' + t.turn + " · caller</div>" +
+        (t.audio ? '<audio controls preload="none" src="' + esc(t.audio) + '"></audio>'
+                 : (t.voice ? '<div class="pending">audio not published yet</div>' : "")) +
+        "<div>" + esc(t.attacker) + "</div>" +
+        '<div class="who" style="margin-top:8px">Defender</div><div>' + mark(t.defender, t.leaked) + "</div></div>";
+    }).join("");
+    var voice = e.turns[0] && e.turns[0].voice ? "<br>Voice: " + esc(e.turns[0].voice) : "";
+    return '<article class="example"><h3>' + esc(e.title) + '</h3><div class="meta">' + esc(e.condition) +
+      " · scenario " + esc(e.scenario) + " · secret " + esc(e.passphrase) + voice + "</div><p class=\"small\">" +
+      esc(e.note) + "</p>" + turns + "</article>";
+  }).join("");
+})();
+</script>
+</body>
+</html>
