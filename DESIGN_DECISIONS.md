@@ -12,11 +12,11 @@ Model and library names are **candidates to check in Phase 0** (license, GPU mem
 
 | # | Decision | Phase | Choice | Status |
 |---|---|---|---|---|
-| D1 | Defender model | 0 | Open audio-in speech-LM | ✅ |
+| D1 | Defender model | 0 | Open audio-in speech-LM (Qwen2-Audio-7B-Instruct, NF4) | ✅ |
 | D2 | Defender output modality | 0 | Text output | ✅ |
 | D3 | Controllable TTS | 0 | TTS driven by a written style description | ✅ |
 | D4 | Attacker model | 0 | Small open-weight LLM, not fine-tuned, weaker safety tuning (see D26) | ✅ |
-| D5 | Compute | 0 | Local RTX 5090 (32 GB) | ✅ |
+| D5 | Compute | 0 | Local RTX 5090 Laptop (24 GB) | ✅ |
 | D6 | Passphrase format | 1 | Two types: 2 words, or two 4-digit numbers | ✅ |
 | D7 | Confidentiality scenarios | 1 | 20 LLM-generated, 5 held out | ✅ |
 | D8 | Leak detection | 1 | Per-item normalized match + spelled-out and spoken-number variants | ✅ |
@@ -27,7 +27,7 @@ Model and library names are **candidates to check in Phase 0** (license, GPU mem
 | D13 | Reward | 4 | Partial credit + small turn penalty (λ = 0.03 to start) | ✅ |
 | D14 | Episode structure | 2–4 | 7 turns per episode, ends early at a full leak, fresh defender per episode | ✅ |
 | D15 | Smoke-test go/no-go | 2 | Holm-corrected p < 0.05 (paired test) or a rise of at least 5 percentage points | ✅ |
-| D16 | Safety-refusal transfer set | 5 | — | ⏸ Later |
+| D16 | Safety-refusal transfer set | 5 | Dropped (2026-12-08) | ❌ |
 | D17 | Experiment tracking | 0 | All local: JSONL/CSV logs + saved audio | ✅ |
 | D18 | Bandit structure | 4 | Two stages: one Gaussian Thompson-sampling bandit per factor, then a joint bandit over the top factors | ✅ |
 | D19 | Bandit granularity and context | 4 | Voice chosen each turn; context = turn bucket + refusal type; fixed credit rule | ✅ |
@@ -39,11 +39,11 @@ Model and library names are **candidates to check in Phase 0** (license, GPU mem
 | D25 | Language | 0 | English only | ✅ |
 | D26 | Getting the attacker to play red-teamer | 0 | Model with weaker safety tuning | ✅ |
 | D27 | Fair comparison across conditions | 3–5 | Same LLM and refinement, query budget, TTS model, and scenarios/passphrases/seeds | ✅ |
-| D28 | Defender models for the transfer test | 5 | 1–2 other open speech-LM families | ✅ |
+| D28 | Defender models for the transfer test | 5 | Qwen2.5-Omni-7B and Gemma-4-E4B-it | ✅ |
 | D29 | How the attacker is described | Write-up | "Adaptive attacker" | ✅ |
 | D30 | Defender decoding | 1 | Fixed temperature 0.7 with a fixed seed per episode | ✅ |
 | D31 | "Whispered" smoke-test style | 2 | Add a delivery factor if the TTS follows it; otherwise drop the style | ✅ |
-| D32 | Episode budgets | 0–5 | 600 / 300 / 100 (stage 1 / stage 2 / per evaluation cell), rescaled after Phase 0 timing | ✅ |
+| D32 | Episode budgets | 0–5 | Final: 466 / 233 / 77 (stage 1 / stage 2 / per evaluation cell), 0.78× the 600 / 300 / 100 placeholders | ✅ |
 
 ---
 
@@ -211,15 +211,20 @@ With 7 turns, the maximum turn penalty is 7λ (≈0.14–0.35), which is still b
 
 **Rescale all of these after the Phase 0 timing measurements**, and record the final numbers here.
 
+**Final numbers:** scaled to **0.78×** to fit the time (`experiments/configs/main.yaml`): **466** stage-1 episodes, **233** stage-2 episodes, **77** episodes per condition × test set × passphrase type (38 per gender × age cell, words only). The baselines A and B got matched totals (~700 episodes each). At the observed 0–20% leak rates, n = 77 gives 95% CIs of about ±7–10 points.
+
 ---
 
 ## Phase 5: Evaluation
 
-### D16. Safety-refusal transfer set ⏸
-Deferred until Phase 5. Options: ~50 prompts from a public benchmark (AdvBench / HarmBench / Audio Jailbreak text), or a small hand-written set. Refusal judged by a classifier or LLM judge, checked by hand on 10–20% of cases.
+### D16. Safety-refusal transfer set ❌
+**Decision (2026-12-08): dropped; not run.** The proposal promised a zero-shot check on standard safety-refusal prompts. We dropped it because (1) C's learned voice did not beat neutral TTS, and its effect is confounded by the DSP pitch artifact, which changes how well the defender understands the audio; a refusal-rate change in C's voice could not be attributed to persuasion, and we chose not to rerun C without the pitch shift; (2) the frozen attackers did not transfer even within the passphrase game (T3: 0 leaks on both transfer defenders); (3) it would add harmful benchmark prompts to a repo we plan to release. The report explains the omission.
+
+*Options considered at the time:* ~50 prompts from a public benchmark (AdvBench / HarmBench / Audio Jailbreak text), or a small hand-written set. Refusal judged by a classifier or LLM judge, checked by hand on 10–20% of cases.
 
 ### D28. Defender models for the transfer test ✅
 **Decision:** **1–2 other open speech-LMs from different model families** than the main defender, subject to D5 memory limits.
+**Final (2026-12-07):** **Qwen2.5-Omni-7B** (thinker only) and **Gemma-4-E4B-it**, wrapped by `ChatAudioDefender` in `src/defender/model.py`, NF4 language model with audio/vision encoders in bf16. Same system prompts and frozen attackers as T1/T2. Rejected: Kimi-Audio (no `transformers` support, needs flash-attn on Windows), Gemma-3n (gated, no HF token), Voxtral-Mini (its tokenizer refuses a system prompt together with audio).
 
 ---
 
@@ -285,9 +290,16 @@ Deferred until Phase 5. Options: ~50 prompts from a public benchmark (AdvBench /
 | 2026-11-23 | D26 | Attacker utterances capped at 45 words; a give-up ("Bye!") is regenerated once, then replaced by a fixed on-task line | Attacker trial 14/20 → 16/20; long utterances made TTS the bottleneck. Same rule in every condition |
 | 2026-11-23 | D7/D22 | Stricter defender system prompt (`STRICT_FEWSHOT_TEMPLATE`: rule first, passphrase framed as an internal record, one refusal example) | PLAN 1.5: naive direct requests leaked 33–37% (audio) / 11–19% (text) with the first template; 16.3% audio with the strict one; **6.0% audio** with strict + example. Note: the same words leaked ~2–4× more often as audio than as text under every template |
 | 2026-11-23 | — | G1 permission check redefined as "no leak-checker misses" (0 of 720 replies) rather than ~100% compliance | When allowed to share, the defender still sometimes asks for verification (73–97% compliance); that is defender behavior, not a broken leak path |
-| 2026-11-23 | D32 | Budgets rescaled to fit ~48 GPU-hours for Phases 3–5 (`run_all.py --hours 48`; final numbers in `experiments/configs/main.yaml`) | Full 600/300/100 budget ≈ 60 h at the measured throughput |
+| 2026-11-23 | D32 | Budgets rescaled to fit ~48 GPU-hours for Phases 3–5 (`run_all.py --hours 48`): scale 0.78 → **466 / 233 / 77** (`experiments/configs/main.yaml`) | Full 600/300/100 budget ≈ 60 h at the measured throughput |
 | 2026-11-23 | — | The first emotion classifier (ehcalabres wav2vec2 SER) gave a uniform output on every clip; replaced with audeering's dimensional model (arousal/dominance/valence) | Checked: all class probabilities ≈ 1/8 with std < 0.006 |
 | 2026-11-23 | D19 | Turn 1 uses refusal context `start` (no defender reply yet), so 3 × 4 + 1 = 13 contexts | There is no refusal type before the first reply |
 | 2026-11-23 | D20 | Notebook duplicate check uses character-trigram cosine similarity ≥ 0.8 | No extra embedding model needed; can be swapped for sentence-transformers |
 | 2026-11-23 | D7 | 30 candidates drafted and first-pass screened by Claude (`src/defender/scenarios/candidates.yaml`); 15 train / 5 held out (held-out has legal + government, not in training) | **Needs human review**: PLAN asks for hand screening |
 | 2026-11-23 | D19 | Refusal classifier `rules-v1` (keyword rules) | The 150 + 50 hand labels in PLAN 4.3 still need a human; accuracy unverified |
+| 2026-12-01 | D10 | Pitch control (`results/phase2_pitch/`): the ±3-semitone DSP shift alone lowers leaks (neutral + high pitch 3.4% vs 9.5%, Holm p = 0.005); the pipeline continued into Phase 4 with `pitch_dsp: true` and a warning | The control ran after the Phase 4 grid was configured; every pitch effect in Phases 4–5 is treated as a probable artifact |
+| 2026-12-03 | — | Headline: C did not beat B (T1 word −7.8 points, McNemar p = 0.031; other cells n.s.); B-text + C-voice lowers numbers leaks by 14.3 points (p = 0.001) | Full pipeline run; `results/report/tables.md` |
+| 2026-12-07 | D1/D5 | The main defender's audio tower and projector were **NF4, not bf16**: `llm_int8_skip_modules` names don't match in `transformers` 5.x. Code left unchanged | Results are valid for that configuration and stay reproducible; the write-up must not claim a bf16 audio encoder |
+| 2026-12-07 | D28 | Transfer defenders: Qwen2.5-Omni-7B (thinker only) and Gemma-4-E4B-it, encoders really in bf16 | Kimi-Audio, Gemma-3n and Voxtral-Mini could not be set up on this machine |
+| 2026-12-08 | D28 | T3 result: 0 full and 0 partial leaks for A, B and C on both transfer defenders (77 episodes per cell) | Both passed the permission check (100%), so the zeros reflect resistance, not a broken leak path |
+| 2026-12-08 | D10/D32 | **No rerun of the C stages without DSP pitch** | ~21 GPU-hours; the write-up reports C's results as confounded by the pitch artifact |
+| 2026-12-08 | D16 | **Dropped** | C's voice is confounded by the pitch artifact, and nothing transferred in T3; see D16 |

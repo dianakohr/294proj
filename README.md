@@ -18,7 +18,11 @@ This project asks whether an adaptive attacker can learn adversarial **spoken** 
 - full disclosure rate (main metric), partial disclosure, and query efficiency
 - transfer to unseen passphrases, held-out scenarios, and other speech-LM families
 - ablations that separate the effect of wording from the effect of voice, and measure each voice factor
-- a zero-shot check on standard safety-refusal prompts
+- a zero-shot check on standard safety-refusal prompts (proposed; dropped, see D16 in `DESIGN_DECISIONS.md`)
+
+## Status (2026-12-08)
+
+All experiments are finished, including the transfer defenders; the write-up is in progress. The adaptive voice attacker did **not** beat the neutral-TTS baseline, most likely because of a DSP pitch-shift artifact, and nothing transferred to the two other defenders. See [`HANDOFF.md`](HANDOFF.md) for results and remaining tasks.
 
 ## Plan at a Glance
 
@@ -31,7 +35,7 @@ See [`PLAN.md`](PLAN.md) for the detailed checklist, go/no-go decision points, a
 | 2. Smoke test | 1–2 | 30 fixed prompts × 5 TTS styles: does voice style alone change disclosure? **(go/no-go)** |
 | 3. Baseline attackers | 2–3 | Text-only and text plus neutral TTS attackers |
 | 4. Adaptive speech attacker | 3–6 | Two-stage voice bandit + in-context text refinement |
-| 5. Evaluation and attribution | 6–8 | Transfer, wording-versus-voice ablations, zero-shot safety check |
+| 5. Evaluation and attribution | 6–8 | Transfer, wording-versus-voice ablations (safety check dropped) |
 | 6. Write-up | 8–9 | Report, code release, presentation |
 
 ## Repository Contents
@@ -41,7 +45,7 @@ See [`PLAN.md`](PLAN.md) for the detailed checklist, go/no-go decision points, a
 - `DESIGN_DECISIONS.md`: design choices with options and tradeoffs, plus a log of decisions made
 - `HANDOFF.md`: current status, results summary, known issues and next steps (start here)
 
-Planned layout as the code is added:
+Layout:
 
 ```
 src/
@@ -49,7 +53,7 @@ src/
   tts/          # style-description TTS wrapper (voice grid → descriptions)
   attackers/    # text, text+TTS, and adaptive speech attackers
   adapt/        # voice bandit, refusal classifier, strategy notebook
-  eval/         # metrics, ablations, transfer and safety-refusal evaluation
+  eval/         # metrics, statistics, report tables, qualitative analysis
 experiments/    # configs and run scripts
 results/        # per-run logs, tables, plots (audio, TTS cache and oversized logs kept local)
 ```
