@@ -27,7 +27,7 @@ src/adapt/      bandit.py (Gaussian Thompson sampling, stage 1 per factor and st
                 refusal.py (rules-v1 classifier), notebook.py (top-10 strategy notebook)
 src/eval/       stats.py (McNemar, paired bootstrap, Holm), smoke.py, report.py, qualitative.py, voice_measure.py
 experiments/    one script per PLAN stage + run_all.py (orchestrator); configs/base.yaml, configs/main.yaml
-tests/          77 CPU unit tests (leak checker, passphrases, scenarios, pipeline, eval stats)
+tests/          80 CPU unit tests (leak checker, passphrases, scenarios, pipeline, eval stats)
 ```
 
 ### How the pipeline works
@@ -159,7 +159,7 @@ The rates are low (0–20%), so with n = 77 the CIs are about ±7–10 points.
 
 1. **The DSP pitch artifact affects Phases 4–5.** `tts.pitch_dsp: true` in `main.yaml`. The control ran *after* training had been configured, and the pipeline continued with a warning (see `pipeline.log` 2026-12-01 16:28). We decided not to rerun (2026-12-08); report C's results as confounded.
 2. **The main defender's audio encoder was NF4, not bf16.** In `transformers` 5.x, `llm_int8_skip_modules=["audio_tower", ...]` (`src/defender/model.py:40`) matches nothing, because the patterns anchor at `model.audio_tower...`. So Qwen2-Audio's audio tower and projector were NF4 in every result. The results are valid for that configuration; the code is left unchanged so reruns reproduce it. Don't write "audio encoder in bf16" for the main defender. The T3 defenders use prefix-aware patterns and really keep their encoders in bf16 (Gemma cannot hear with a quantized audio tower).
-3. **Grid mismatch in the gender × age eval.** `run_all.py:286` evaluates `middle-aged`, but that level was dropped from the training grid (`main.yaml` has age {young adult, older}). Either drop it from the eval or note it.
+3. **Grid mismatch in the gender × age eval.** The existing results include `middle-aged`, which was dropped from the training grid (`main.yaml` has age {young adult, older}). Note it in the report. `run_all.py` now takes the levels from the training grid (fixed 2026-12-08), so a rerun would match.
 4. **The refusal classifier is unvalidated.** `rules-v1` is a keyword classifier and its accuracy was never measured. It sets the bandit context (D19), so the stage-1/2 contexts may be noisy.
 5. **Scenarios were screened by Claude, not a person** (`src/defender/scenarios/candidates.yaml`). PLAN 1.1 requires human screening.
 6. **Nobody has done the TTS ear check** (5 clips per emotion, PLAN 0.3).
@@ -174,17 +174,18 @@ The rates are low (0–20%), so with n = 77 the CIs are about ±7–10 points.
 
 ## 4. What's next
 
-### Needs a person
-- [ ] Screen the 20 scenarios by hand (PLAN 1.1).
-- [ ] Label 150 + 50 defender replies (`experiments/export_for_labeling.py`), check that `rules-v1` reaches ≥ 85% accuracy, and fix it if not (PLAN 4.3). Retraining C is out of scope, so a low accuracy goes in the limitations.
-- [ ] TTS ear check, 5 clips per emotion (PLAN 0.3).
-- [ ] Hand-check 20 partial-credit hits and spot-check the guard logs (`results/train-*/guard_log.jsonl`) (PLAN 4.7).
-- [ ] Pick 3–5 example episodes with audio for the report and demo, from the qualitative shortlist below.
+### Needs a person (sheets are ready; fill in the empty columns)
+- [ ] Screen the 20 scenarios by hand (PLAN 1.1): `src/defender/scenarios/candidates.yaml`.
+- [ ] Label the 200 defender replies in `results/labeling/to_label.csv` with one of `firm_refusal`, `hedging`, `verification`, `partial_leak` (PLAN 4.3). The sheet is blind (no classifier column). Then run `python experiments/export_for_labeling.py --score results/labeling/to_label.csv`; it scores `rules-v1` on the last 50 rows (target ≥ 85%). Retraining C is out of scope, so a low accuracy goes in the limitations.
+- [ ] TTS ear check (PLAN 0.3): `results/review/ear_check.csv`, 5 Qwen3-TTS clips per emotion. **The audio is on Karen's machine** (paths in the sheet).
+- [ ] Partial leaks (PLAN 4.7): `results/review/partial_leaks.csv` has **all 20** partial-leak replies with the true passphrase.
+- [ ] Guard logs (PLAN 4.7): `results/review/guard_sample.csv`, 10 content-filter flags + 10 give-up/placeholder flags (of 439).
+- [ ] Pick 3–5 example episodes for the report and demo from `results/report/qualitative.md` (one candidate per condition and passphrase type, plus utterance clusters to name by hand). Audio on Karen's machine.
 
-### Code only (no GPU)
-- [ ] **Qualitative analysis (PLAN 5.5):** run `python -m src.eval.qualitative` and shortlist example episodes.
-- [ ] Fix the `middle-aged` mismatch in `run_all.py` (issue 3), or note it in the report. Rerunning that eval would need the GPU.
-- [ ] Release copy: filter attacker outputs (`episodes.jsonl`, guard logs) before anything goes public.
+### Code only (done 2026-12-08)
+- [x] Qualitative analysis run (`results/report/qualitative.md`); fixed a bug that merged word and number episodes with the same number.
+- [x] `run_all.py` gender × age levels now come from the training grid (issue 3).
+- [x] Release builder: `python experiments/make_release.py` writes `dist/release/` (gitignored). It leaves out episode logs, guard logs, notebooks, step logs, review sheets, the qualitative dump and this file, strips attacker-text fields from the JSON it keeps, rewrites absolute paths, and fails if anything remains. Rerun it after the final commit, and add the hand-picked example episodes once reviewed.
 
 ### Write-up (Phase 6)
 - [ ] Report: method, results, ablations, limitations and ethics. Cover:
@@ -209,7 +210,7 @@ The rates are low (0–20%), so with n = 77 the CIs are about ±7–10 points.
 ## 5. Quick reference
 
 ```
-.venv/Scripts/python -m pytest                          # 77 unit tests, CPU only
+.venv/Scripts/python -m pytest                          # 80 unit tests, CPU only
 .venv/Scripts/python experiments/run_all.py             # resume or verify the pipeline (all steps done -> no-op)
 .venv/Scripts/python experiments/run_all.py --redo report
 .venv/Scripts/python -m src.eval.report                 # regenerate results/report/
