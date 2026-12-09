@@ -58,7 +58,7 @@ def main():
     out = {"version": refusal.VERSION, "n": len(d),
            "acc_all": d["ok"].mean(), "acc_last50": last50["ok"].mean(),
            "precision_by_pred": prec.to_dict(), "target": 0.85}
-    L = [f"# rules-v1 vs hand labels (PLAN 4.3)", "",
+    L = ["# rules-v1 vs hand labels (PLAN 4.3)", "",
          f"Target ≥ 85% accuracy. Labels: `{Path(a.labels).name}`, rules in `GUIDE.md`.", "",
          "| Set | Accuracy [95% CI] |", "|---|---|",
          f"| All 200 (rules-v1 was never tuned on them) | {fmt(int(d['ok'].sum()), len(d))} |",

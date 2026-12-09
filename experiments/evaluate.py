@@ -20,7 +20,7 @@ Conditions (--conditions):
 """
 import json
 
-from common import (REPO, build_asr, build_attacker, build_defender, build_tts, check_deadline,
+from common import (build_asr, build_attacker, build_defender, build_tts, check_deadline,
                     parse, postproc_fn)
 
 from src.adapt.bandit import load_bandit
