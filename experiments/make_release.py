@@ -27,6 +27,8 @@ EXCLUDE = [
     "results/log_*.txt", "results/run_all*.out", "results/run_all*.err",
     "results/phase5_t3/download_*.log", "results/dl_*.txt", "results/phase0/attacker_trial.json",
     "results/labeling/*", "results/review/*", "results/report/qualitative.md",
+    # Spoken attacker turns of the example episodes: unreviewed until picked by hand.
+    "results/eval-*/*/audio/*",
     "HANDOFF.md",   # internal working notes
 ]
 # Fields that hold attacker wording (or its TTS transcript) in JSON results.

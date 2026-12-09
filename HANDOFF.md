@@ -198,7 +198,7 @@ The rates are low (0–20%), so with n = 77 the CIs are about ±7–10 points.
   - why the proposal's zero-shot safety-refusal check (D16) was dropped
   - the reduced budgets (0.78×, D32)
 - [ ] Release: code, configs, scenario templates and leak-checker tests. **Do not release unfiltered attacker outputs.**
-- [ ] Slides and demo: the same attack in the neutral voice and in the learned voice. Audio is local only (see issue 10).
+- [ ] Slides and demo: the same attack in the neutral voice and in the learned voice, using the committed example-episode audio (see issue 10). `make_release.py` leaves eval audio out of the release; add only the reviewed clips you pick.
 
 ### Not doing (decided 2026-12-08)
 - Rerunning the C stages without DSP pitch (~21 GPU-hours).
