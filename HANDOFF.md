@@ -168,7 +168,8 @@ The rates are low (0–20%), so with n = 77 the CIs are about ±7–10 points.
 9. **Windows paths can't contain `:`.** Condition names like `oat:pitch` are mapped to safe folder names for audio (`experiments/evaluate.py:125`).
 10. **Committed vs. local files.** All of `results/` is committed **except** audio (`*.wav`; exceptions: `results/phase0/tts_adherence_qwen3_audio/` for the ear check, and every turn of the 14 example episodes cited in `results/report/qualitative.md`), `results/tts_cache/` and `results/log_attacker.txt` (over 100 MB). To listen to episodes you need the local machine, or you need to regenerate them.
 11. **The machine sleeping kills runs, and so does running out of Windows commit memory.** The first Gemma T3 attempt failed with os error 1455 because a separate Jupyter kernel had used up commit memory. Close other heavy processes, keep the laptop plugged in and use `--session-hours`.
-12. The PLAN.md phase checkboxes were never ticked. Use the status table instead.
+12. **Saved eval audio: word clips were overwritten (found 2026-12-09).** Audio was saved as `<cond>/audio/<episode>/<turn>.wav`, but episode numbers restart per passphrase type and word episodes ran first, so each number episode overwrote the word episode with the same number. **Results are unaffected** (each clip was read right after rendering); only the saved files are. Number-episode audio is correct; a word clip is valid only past the last turn of the same-numbered number episode. The word-episode audio committed for `qualitative.md` examples belongs to number episodes. `evaluate.py` now adds the type to the path; `experiments/build_site.py` publishes only clips whose episode wrote them last. Word examples would need re-rendering.
+13. The PLAN.md phase checkboxes were never ticked. Use the status table instead.
 
 ---
 

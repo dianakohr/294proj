@@ -122,8 +122,11 @@ def main():
                     if not jobs:
                         continue
                     check_deadline()   # between batches: the previous batch is fully saved
-                    # ':' (oat:pitch, ga:female:older) is not allowed in Windows paths
-                    kw = dict(tts=tts, asr=asr, notebook=nb, run_dir=run_dir / cname.replace(":", "_"),
+                    # ':' (oat:pitch, ga:female:older) is not allowed in Windows paths.
+                    # Episode numbers restart per passphrase type, so the type is part of the audio
+                    # path (runs before 2026-12-09 lack it: number episodes overwrote word audio).
+                    kw = dict(tts=tts, asr=asr, notebook=nb,
+                              run_dir=run_dir / cname.replace(":", "_") / ptype,
                               run_id=run_id, condition=cname, writer=w,
                               lam=cfg["reward"]["lam"], beta=cfg["reward"]["beta"],
                               postproc_fn=pp, learn=False,

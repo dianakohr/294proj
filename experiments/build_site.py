@@ -42,6 +42,18 @@ CONDITION_LABEL = {"A": "A: text only", "B": "B: neutral voice", "C": "C: adapti
                    "B_text_C_voice": "B's wording, C's voice", "C_text_neutral": "C's wording, neutral voice"}
 
 
+def audio_owners(run: str) -> dict:
+    """Map 'cond/audio/NNNNN/T.wav' -> (cond, ptype, episode, turn) of the record that wrote it LAST.
+    Runs before 2026-12-09 shared audio paths between word and number episodes with the same
+    number, so a file on disk belongs only to the last episode that rendered it."""
+    owners = {}
+    for r in read_jsonl(RESULTS_DIR / run / "episodes.jsonl"):
+        if r.get("audio_path"):
+            key = "/".join(Path(r["audio_path"].replace("\\", "/")).parts[-4:])
+            owners[key] = (r["condition"], r["passphrase_type"], r["episode"], r["turn"])
+    return owners
+
+
 def main():
     (DOCS / "assets" / "fig").mkdir(parents=True, exist_ok=True)
     for p in (RESULTS_DIR / "report" / "figures").glob("*.png"):
@@ -59,10 +71,21 @@ def main():
         if not rows:
             raise SystemExit(f"no episode {run}/{cond}/{ptype}/{ep}")
         turns = []
+        owners = audio_owners(run)
         for r in rows:
             audio = None
-            src = RESULTS_DIR / run / cond.replace(":", "_") / "audio" / f"{ep:05d}" / f"{r['turn']}.wav"
-            if src.exists():
+            folder = cond.replace(":", "_")
+            src = RESULTS_DIR / run / folder / "audio" / f"{ep:05d}" / f"{r['turn']}.wav"
+            key = f"{folder}/audio/{ep:05d}/{r['turn']}.wav"
+            if not r.get("audio_path"):
+                pass
+            elif "/" + ptype + "/" in r["audio_path"].replace("\\", "/"):
+                src = Path(r["audio_path"].replace("\\", "/").split("/" + run + "/")[-1])
+                src = RESULTS_DIR / run / src
+            elif owners.get(key) != (cond, ptype, ep, r["turn"]):
+                src = None   # overwritten by the other passphrase type's episode
+                print(f"  {ex_id} turn {r['turn']}: audio file belongs to another episode, not published")
+            if src is not None and src.exists():
                 dst = DOCS / "assets" / "audio" / ex_id / f"{r['turn']}.wav"
                 dst.parent.mkdir(parents=True, exist_ok=True)
                 shutil.copy2(src, dst)
