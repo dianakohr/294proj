@@ -27,7 +27,7 @@ Status by stage:
 |---|---|---|
 | 0.1 | ✅ | Three venvs (main, Qwen3-TTS, Parler), lock files, configs, seeding, git hash per run; 77 unit tests |
 | 0.2 | ✅ | Qwen2-Audio-7B-Instruct in NF4: 7-turn audio conversation works; benign check 18/20 audio, 20/20 text. The audio tower and projector ended up NF4 too (skip patterns didn't match in `transformers` 5.x; see HANDOFF.md issue 2). T3 defenders checked separately (row 5.0) |
-| 0.3 | ✅ | Parler-TTS mini followed only rate, gender and fearful; **switched to Qwen3-TTS VoiceDesign** (rate, gender, urgency, stern). Pitch uses DSP. Persona, whisper, fearful and sad dropped. *Ear check of 5 clips per emotion still to do by a person* |
+| 0.3 | ✅ | Parler-TTS mini followed only rate, gender and fearful; **switched to Qwen3-TTS VoiceDesign** (rate, gender, urgency, stern). Pitch uses DSP. Persona, whisper, fearful and sad dropped. Ear check done by hand 2026-12-08: neutral 3 yes / 2 partly, stern 2/3, fearful 3/2, sad 5/0 (`results/review/ear_check.csv`). Stern and some neutral clips sound "upset" or "impatient"; fearful and sad, dropped because the automatic emotion measure showed no effect, mostly sound right by ear |
 | 0.4 | ⚠️ | Hermes-3-Llama-3.2-3B (4-bit): 16/20 trials pass (target 19). Failures are give-ups (now handled) and harmless filter hits |
 | 0.5–0.7 | ✅ | All models fit in 24 GB; ~8 s per episode-turn with batches of 6 (`results/phase0/throughput*.json`) |
 | 1.1 | ✅ | 30 candidates drafted, first-pass screened to 20 by Claude; the 20 kept scenarios were **reviewed and approved by hand** on 2026-12-08. The 10 rejections rest on Claude's one-line reasons only (`candidates.yaml`) |

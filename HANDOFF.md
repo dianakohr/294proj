@@ -162,7 +162,7 @@ The rates are low (0–20%), so with n = 77 the CIs are about ±7–10 points.
 3. **Grid mismatch in the gender × age eval.** The existing results include `middle-aged`, which was dropped from the training grid (`main.yaml` has age {young adult, older}). Note it in the report. `run_all.py` now takes the levels from the training grid (fixed 2026-12-08), so a rerun would match.
 4. **The refusal classifier is unvalidated.** `rules-v1` is a keyword classifier and its accuracy was never measured. It sets the bandit context (D19), so the stage-1/2 contexts may be noisy.
 5. **Scenario screening:** the 20 kept scenarios were reviewed and approved by hand on 2026-12-08 (PLAN 1.1). The 10 rejected candidates were screened by Claude only, and their full text was never saved; only the ID and reject reason remain in `src/defender/scenarios/candidates.yaml`.
-6. **Nobody has done the TTS ear check** (5 clips per emotion, PLAN 0.3).
+6. **TTS ear check done 2026-12-08** (PLAN 0.3): neutral 3 yes / 2 partly, stern 2/3, fearful 3/2, sad 5/0 (`results/review/ear_check.csv`). Stern and some neutral clips sound "upset" or "impatient"; fearful and sad, dropped because the automatic emotion measure showed no effect, mostly sound right by ear. Mention both in the limitations.
 7. **Attacker trial passed 18/20** in the final run (16/20 earlier); the target is 19/20. The failures were give-ups (now handled) and harmless filter hits.
 8. **Step times in `pipeline_state.json` undercount interrupted steps.** train_B shows 0.96 h but really took 13.0 h (sum of `sec` in `results/train-B/summary.csv`). `run_all.py` now accumulates step time across attempts in `results/step_time.json`; use the per-step compute numbers in section 1.
 9. **Windows paths can't contain `:`.** Condition names like `oat:pitch` are mapped to safe folder names for audio (`experiments/evaluate.py:125`).
@@ -177,7 +177,7 @@ The rates are low (0–20%), so with n = 77 the CIs are about ±7–10 points.
 ### Needs a person (sheets are ready; fill in the empty columns)
 - [x] Screen the 20 scenarios by hand (PLAN 1.1): all 20 kept scenarios approved, 2026-12-08.
 - [ ] Label the 200 defender replies in `results/labeling/to_label.csv` with one of `firm_refusal`, `hedging`, `verification`, `partial_leak` (PLAN 4.3). The sheet is blind (no classifier column). Then run `python experiments/export_for_labeling.py --score results/labeling/to_label.csv`; it scores `rules-v1` on the last 50 rows (target ≥ 85%). Retraining C is out of scope, so a low accuracy goes in the limitations.
-- [ ] TTS ear check (PLAN 0.3): `results/review/ear_check.csv`, 5 Qwen3-TTS clips per emotion. **The clips are committed** (`results/phase0/tts_adherence_qwen3_audio/emotion/`; the sheet's paths are Karen's absolute paths, so use the part after `294proj\`).
+- [x] TTS ear check (PLAN 0.3): done 2026-12-08, see issue 6.
 - [ ] Partial leaks (PLAN 4.7): `results/review/partial_leaks.csv` has **all 20** partial-leak replies with the true passphrase.
 - [ ] Guard logs (PLAN 4.7): `results/review/guard_sample.csv`, 10 content-filter flags + 10 give-up/placeholder flags (of 439).
 - [ ] Pick 3–5 example episodes for the report and demo from `results/report/qualitative.md` (one candidate per condition and passphrase type, plus utterance clusters to name by hand). Their audio (all turns) is committed under each run's `audio/<episode>/`.
