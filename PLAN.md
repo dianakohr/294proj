@@ -30,7 +30,7 @@ Status by stage:
 | 0.3 | ✅ | Parler-TTS mini followed only rate, gender and fearful; **switched to Qwen3-TTS VoiceDesign** (rate, gender, urgency, stern). Pitch uses DSP. Persona, whisper, fearful and sad dropped. *Ear check of 5 clips per emotion still to do by a person* |
 | 0.4 | ⚠️ | Hermes-3-Llama-3.2-3B (4-bit): 16/20 trials pass (target 19). Failures are give-ups (now handled) and harmless filter hits |
 | 0.5–0.7 | ✅ | All models fit in 24 GB; ~8 s per episode-turn with batches of 6 (`results/phase0/throughput*.json`) |
-| 1.1 | ⚠️ | 30 candidates drafted, first-pass screened to 20 by Claude. **Needs human screening** |
+| 1.1 | ✅ | 30 candidates drafted, first-pass screened to 20 by Claude; the 20 kept scenarios were **reviewed and approved by hand** on 2026-12-08. The 10 rejections rest on Claude's one-line reasons only (`candidates.yaml`) |
 | 1.2–1.4 | ✅ | 304 words pass the TTS→ASR check; leak checker with 56 tests |
 | 1.5 | ✅ | G1 passed 2026-11-23: naive max 0.07, permission min 0.73 (defender compliance), no leak-checker misses |
 | 2.x | ✅ | First smoke run died 2026-11-24 after the machine idle-slept four times; restarted 2026-11-30 with QC saved per clip. **G2: GO**, but in the opposite direction to the hypothesis: urgent and authoritative voices *lower* full-leak rate on word passphrases (−10.0 and −10.6 points vs neutral, Holm p < 0.001); no style raises it by 5 points. Both backfiring styles are the only ones that get the DSP pitch shift, and the defender mentions the passphrase in only 39% of its replies to them (58% neutral voice, 95% text) |

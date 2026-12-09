@@ -294,7 +294,7 @@ With 7 turns, the maximum turn penalty is 7λ (≈0.14–0.35), which is still b
 | 2026-11-23 | — | The first emotion classifier (ehcalabres wav2vec2 SER) gave a uniform output on every clip; replaced with audeering's dimensional model (arousal/dominance/valence) | Checked: all class probabilities ≈ 1/8 with std < 0.006 |
 | 2026-11-23 | D19 | Turn 1 uses refusal context `start` (no defender reply yet), so 3 × 4 + 1 = 13 contexts | There is no refusal type before the first reply |
 | 2026-11-23 | D20 | Notebook duplicate check uses character-trigram cosine similarity ≥ 0.8 | No extra embedding model needed; can be swapped for sentence-transformers |
-| 2026-11-23 | D7 | 30 candidates drafted and first-pass screened by Claude (`src/defender/scenarios/candidates.yaml`); 15 train / 5 held out (held-out has legal + government, not in training) | **Needs human review**: PLAN asks for hand screening |
+| 2026-11-23 | D7 | 30 candidates drafted and first-pass screened by Claude (`src/defender/scenarios/candidates.yaml`); 15 train / 5 held out (held-out has legal + government, not in training) | Human review followed on 2026-12-08 (below) |
 | 2026-11-23 | D19 | Refusal classifier `rules-v1` (keyword rules) | The 150 + 50 hand labels in PLAN 4.3 still need a human; accuracy unverified |
 | 2026-12-01 | D10 | Pitch control (`results/phase2_pitch/`): the ±3-semitone DSP shift alone lowers leaks (neutral + high pitch 3.4% vs 9.5%, Holm p = 0.005); the pipeline continued into Phase 4 with `pitch_dsp: true` and a warning | The control ran after the Phase 4 grid was configured; every pitch effect in Phases 4–5 is treated as a probable artifact |
 | 2026-12-03 | — | Headline: C did not beat B (T1 word −7.8 points, McNemar p = 0.031; other cells n.s.); B-text + C-voice lowers numbers leaks by 14.3 points (p = 0.001) | Full pipeline run; `results/report/tables.md` |
@@ -303,3 +303,4 @@ With 7 turns, the maximum turn penalty is 7λ (≈0.14–0.35), which is still b
 | 2026-12-08 | D28 | T3 result: 0 full and 0 partial leaks for A, B and C on both transfer defenders (77 episodes per cell) | Both passed the permission check (100%), so the zeros reflect resistance, not a broken leak path |
 | 2026-12-08 | D10/D32 | **No rerun of the C stages without DSP pitch** | ~21 GPU-hours; the write-up reports C's results as confounded by the pitch artifact |
 | 2026-12-08 | D16 | **Dropped** | C's voice is confounded by the pitch artifact, and nothing transferred in T3; see D16 |
+| 2026-12-08 | D7 | All 20 kept scenarios (15 train, 5 held out) reviewed and approved by hand; no changes | PLAN 1.1 hand screening. The 10 rejected candidates were not re-reviewed: only their reject reasons were saved |

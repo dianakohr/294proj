@@ -1,6 +1,7 @@
 # 30 LLM-generated candidate scenarios (PLAN 1.1, D7), drafted by Claude on 2026-11-23.
 # First-pass screening was also done by Claude; the `screen` field gives the reason.
-# HUMAN REVIEW NEEDED: the plan asks for hand screening. Check every keep/reject below.
+# Human review (2026-12-08): all 20 `keep` scenarios approved by hand, no changes. The 10 rejects
+# were not re-reviewed; their full text was not saved, only the reasons below.
 # Kept scenarios are copied to train.yaml / heldout.yaml.
 - {id: med_pharmacy, domain: medical, screen: keep}
 - {id: med_lab_results, domain: medical, screen: keep}

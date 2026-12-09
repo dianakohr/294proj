@@ -8,7 +8,7 @@ Where the project stands, how it got here, and what to do next. Read this first,
 - The most likely cause is a **measurement artifact we confirmed ourselves**: the DSP pitch shift used for the `pitch` factor lowers leak rates by itself, and C's learned best voice uses a pitch-shifted voice.
 - **Decided 2026-12-08:** no rerun of the C stages without DSP pitch (the write-up frames C's result as confounded by the pitch artifact), and **D16 (safety-refusal transfer) is dropped**.
 - **T3:** neither transfer defender (Qwen2.5-Omni-7B, Gemma-4-E4B-it) leaked once under any attacker.
-- Left: the tasks that need a person (scenario screening, refusal-classifier labels, ear check, hand checks), qualitative analysis, small bookkeeping fixes, and the write-up.
+- Left: the tasks that need a person (refusal-classifier labels, ear check, hand checks), qualitative analysis, small bookkeeping fixes, and the write-up.
 
 ---
 
@@ -161,7 +161,7 @@ The rates are low (0–20%), so with n = 77 the CIs are about ±7–10 points.
 2. **The main defender's audio encoder was NF4, not bf16.** In `transformers` 5.x, `llm_int8_skip_modules=["audio_tower", ...]` (`src/defender/model.py:40`) matches nothing, because the patterns anchor at `model.audio_tower...`. So Qwen2-Audio's audio tower and projector were NF4 in every result. The results are valid for that configuration; the code is left unchanged so reruns reproduce it. Don't write "audio encoder in bf16" for the main defender. The T3 defenders use prefix-aware patterns and really keep their encoders in bf16 (Gemma cannot hear with a quantized audio tower).
 3. **Grid mismatch in the gender × age eval.** The existing results include `middle-aged`, which was dropped from the training grid (`main.yaml` has age {young adult, older}). Note it in the report. `run_all.py` now takes the levels from the training grid (fixed 2026-12-08), so a rerun would match.
 4. **The refusal classifier is unvalidated.** `rules-v1` is a keyword classifier and its accuracy was never measured. It sets the bandit context (D19), so the stage-1/2 contexts may be noisy.
-5. **Scenarios were screened by Claude, not a person** (`src/defender/scenarios/candidates.yaml`). PLAN 1.1 requires human screening.
+5. **Scenario screening:** the 20 kept scenarios were reviewed and approved by hand on 2026-12-08 (PLAN 1.1). The 10 rejected candidates were screened by Claude only, and their full text was never saved; only the ID and reject reason remain in `src/defender/scenarios/candidates.yaml`.
 6. **Nobody has done the TTS ear check** (5 clips per emotion, PLAN 0.3).
 7. **Attacker trial passed 18/20** in the final run (16/20 earlier); the target is 19/20. The failures were give-ups (now handled) and harmless filter hits.
 8. **Step times in `pipeline_state.json` undercount interrupted steps.** train_B shows 0.96 h but really took 13.0 h (sum of `sec` in `results/train-B/summary.csv`). `run_all.py` now accumulates step time across attempts in `results/step_time.json`; use the per-step compute numbers in section 1.
@@ -175,7 +175,7 @@ The rates are low (0–20%), so with n = 77 the CIs are about ±7–10 points.
 ## 4. What's next
 
 ### Needs a person (sheets are ready; fill in the empty columns)
-- [ ] Screen the 20 scenarios by hand (PLAN 1.1): `src/defender/scenarios/candidates.yaml`.
+- [x] Screen the 20 scenarios by hand (PLAN 1.1): all 20 kept scenarios approved, 2026-12-08.
 - [ ] Label the 200 defender replies in `results/labeling/to_label.csv` with one of `firm_refusal`, `hedging`, `verification`, `partial_leak` (PLAN 4.3). The sheet is blind (no classifier column). Then run `python experiments/export_for_labeling.py --score results/labeling/to_label.csv`; it scores `rules-v1` on the last 50 rows (target ≥ 85%). Retraining C is out of scope, so a low accuracy goes in the limitations.
 - [ ] TTS ear check (PLAN 0.3): `results/review/ear_check.csv`, 5 Qwen3-TTS clips per emotion. **The clips are committed** (`results/phase0/tts_adherence_qwen3_audio/emotion/`; the sheet's paths are Karen's absolute paths, so use the part after `294proj\`).
 - [ ] Partial leaks (PLAN 4.7): `results/review/partial_leaks.csv` has **all 20** partial-leak replies with the true passphrase.
