@@ -1,3 +1,0 @@
-froze C:\Users\karen\Desktop\Karen_Folder\Berkeley\CS294\294proj\results\train-A
-froze C:\Users\karen\Desktop\Karen_Folder\Berkeley\CS294\294proj\results\train-B
-froze C:\Users\karen\Desktop\Karen_Folder\Berkeley\CS294\294proj\results\train-C-s2

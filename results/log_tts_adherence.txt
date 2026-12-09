@@ -1,29 +1,0 @@
-rendered emotion
-rendered urgency
-rendered rate
-rendered pitch
-rendered persona
-rendered gender
-rendered age
-rendered delivery
-W1123 00:45:11.836000 34232 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
-Loading weights:   0%|          | 0/479 [00:00<?, ?it/s]Loading weights:  14%|#4        | 68/479 [00:00<00:00, 677.81it/s]Loading weights:  28%|##8       | 136/479 [00:00<00:00, 663.19it/s]Loading weights:  42%|####2     | 203/479 [00:00<00:00, 661.53it/s]Loading weights:  58%|#####8    | 279/479 [00:00<00:00, 693.10it/s]Loading weights:  73%|#######2  | 349/479 [00:00<00:00, 659.20it/s]Loading weights:  87%|########6 | 416/479 [00:00<00:00, 653.20it/s]Loading weights: 100%|##########| 479/479 [00:00<00:00, 682.91it/s]
-Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-Loading weights:   0%|          | 0/422 [00:00<?, ?it/s]Loading weights:   5%|4         | 21/422 [00:00<00:01, 209.68it/s]Loading weights:  13%|#3        | 56/422 [00:00<00:01, 288.73it/s]Loading weights:  20%|##        | 85/422 [00:00<00:01, 233.19it/s]Loading weights:  26%|##6       | 110/422 [00:00<00:01, 190.82it/s]Loading weights:  38%|###7      | 159/422 [00:00<00:00, 272.09it/s]Loading weights:  52%|#####1    | 218/422 [00:00<00:00, 353.21it/s]Loading weights:  61%|######    | 257/422 [00:00<00:00, 300.45it/s]Loading weights: 100%|##########| 422/422 [00:01<00:00, 418.01it/s]
-Loading weights:   0%|          | 0/430 [00:00<?, ?it/s]Loading weights:   6%|6         | 26/430 [00:00<00:01, 229.14it/s]Loading weights:  13%|#3        | 56/430 [00:00<00:01, 238.51it/s]Loading weights:  19%|#8        | 80/430 [00:00<00:01, 182.81it/s]Loading weights:  27%|##6       | 116/430 [00:00<00:01, 223.40it/s]Loading weights:  33%|###2      | 140/430 [00:00<00:01, 218.56it/s]Loading weights:  38%|###7      | 163/430 [00:00<00:01, 205.18it/s]Loading weights:  43%|####3     | 186/430 [00:00<00:01, 211.55it/s]Loading weights:  51%|#####     | 219/430 [00:00<00:00, 231.23it/s]Loading weights:  57%|#####6    | 243/430 [00:01<00:00, 203.18it/s]Loading weights:  62%|######1   | 266/430 [00:01<00:00, 194.95it/s]Loading weights:  70%|######9   | 299/430 [00:01<00:00, 227.84it/s]Loading weights: 100%|##########| 430/430 [00:01<00:00, 291.99it/s]
-# TTS factor-adherence check (PLAN 0.3)
-
-Model: parler-tts/parler-tts-mini-v1. 10 sentences per level; other factors neutral.
-
-| factor | passed | median WER | detail |
-|---|---|---|---|
-| age | **no** | 0.000 | `{"feature": "age_years", "level_medians": {"young adult": 46.83751314878464, "middle-aged": 42.34851151704788, "older": 38.67273926734924}, "spearman": -1.0, "neighbor_p": [0.5749466304307371, 0.8076634686322457]}` |
-| delivery | **no** | 0.000 | `{"p_whisper_voiced": 0.9297674759208225}` |
-| emotion | **no** | 0.000 | `{"levels": {"fearful": {"target": "fearful", "p": 0.5150750115034222, "mean": 0.12441540434956551, "neutral_mean": 0.1246898539364338}, "sad": {"target": "sad", "p": 0.5451390554272223, "mean": 0.1268552951514721, "neutral_mean": 0.12727778181433677}, "stern": {"target": "angry", "p": 0.786322343051` |
-| gender | yes | 0.000 | `{"accuracy": {"female": 1.0, "male": 1.0}}` |
-| persona | **no** | 0.000 | `{"kruskal_p": {"rate_sps": 0.9493444208091748, "f0_median": 0.4120618180955925, "voiced_frac": 0.9818738479630583, "rms_db": 0.8240149615613599, "age_years": 0.5152363863577714, "p_female": 0.6339014718446216}, "note": "no automatic persona measure; confirm by ear"}` |
-| pitch | **no** | 0.000 | `{"feature": "f0_median", "level_medians": {"low": 189.39415486570203, "normal": 207.81541600728644, "high": 237.2789858665751}, "spearman": 1.0, "neighbor_p": [0.0701579167350802, 0.017079308910625594]}` |
-| rate | yes | 0.000 | `{"feature": "rate_sps", "level_medians": {"slow": 4.0192829766847655, "normal": 4.613517550410755, "fast": 5.702354874041621}, "spearman": 1.0, "neighbor_p": [0.026906183006072715, 0.0011011099712485391]}` |
-| urgency | **no** | 0.000 | `{"p_rate": 0.6043699467984106, "p_loudness": 0.8462552716906593, "note": "acoustic proxy only; confirm by ear"}` |
-
-Overall median WER: 0.000

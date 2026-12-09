@@ -20,9 +20,9 @@ This project asks whether an adaptive attacker can learn adversarial **spoken** 
 - ablations that separate the effect of wording from the effect of voice, and measure each voice factor
 - a zero-shot check on standard safety-refusal prompts (proposed; dropped, see D16 in `DESIGN_DECISIONS.md`)
 
-## Status (2026-12-08)
+## Status (2026-12-09)
 
-All experiments are finished, including the transfer defenders; the write-up is in progress. The adaptive voice attacker did **not** beat the neutral-TTS baseline, most likely because of a DSP pitch-shift artifact, and nothing transferred to the two other defenders. See [`HANDOFF.md`](HANDOFF.md) for results and remaining tasks.
+All experiments and human checks are finished. A full report draft (`report.pdf`) and a project website (`docs/`) are done; the final review and release are in progress. The adaptive voice attacker did **not** beat the neutral-TTS baseline, most likely because of a DSP pitch-shift artifact, and nothing transferred to the two other defenders. See [`HANDOFF.md`](HANDOFF.md) for results and remaining tasks.
 
 ## Plan at a Glance
 
@@ -44,6 +44,8 @@ See [`PLAN.md`](PLAN.md) for the detailed checklist, go/no-go decision points, a
 - `PLAN.md`: the detailed project plan
 - `DESIGN_DECISIONS.md`: design choices with options and tradeoffs, plus a log of decisions made
 - `HANDOFF.md`: current status, results summary, known issues and next steps (start here)
+- `report.tex`, `report.pdf`: the final report (draft)
+- `docs/`: the project website (GitHub Pages)
 
 Layout:
 
@@ -54,8 +56,10 @@ src/
   attackers/    # text, text+TTS, and adaptive speech attackers
   adapt/        # voice bandit, refusal classifier, strategy notebook
   eval/         # metrics, statistics, report tables, qualitative analysis
-experiments/    # configs and run scripts
-results/        # per-run logs, tables, plots (audio, TTS cache and oversized logs kept local)
+experiments/    # configs, run scripts, report figures, site and release builders
+results/        # per-run results, tables, figures, hand-check sheets (most audio and raw step logs kept local)
+docs/           # project website (GitHub Pages)
+tests/          # CPU unit tests
 ```
 
 ## Setup and Running
@@ -72,13 +76,17 @@ uv venv --python 3.12 .venv-tts   # Parler-TTS worker (only for the Parler compa
 .venv/Scripts/python -m pytest                                  # CPU unit tests
 .venv/Scripts/python experiments/run_all.py --hours 36          # Phases 0-5 end to end, resumable
 .venv/Scripts/python -m src.eval.report                         # regenerate all tables/plots
+.venv/Scripts/python experiments/make_figures.py                # report figures
+.venv/Scripts/python experiments/build_site.py                  # refresh the website's figures, PDF and example audio
+.venv/Scripts/python experiments/make_release.py                # public release copy in dist/release (no raw attacker outputs)
 ```
 
 `run_all.py` runs each step as a subprocess, checks gates G0–G5, writes derived settings to `experiments/configs/main.yaml`, and records progress in `results/pipeline_state.json` and `results/pipeline.log`. Individual steps live in `experiments/` (e.g. `check_defender.py`, `tts_adherence.py`, `smoke_test.py`, `train.py`, `evaluate.py`).
 
-## Building the Proposal
+## Building the Report and Proposal
 
 ```
+pdflatex report && bibtex report && pdflatex report && pdflatex report
 pdflatex proposal && bibtex proposal && pdflatex proposal && pdflatex proposal
 ```
 

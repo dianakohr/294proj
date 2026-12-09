@@ -1,7 +1,0 @@
-[2026-12-08 02:15:45] === step eval_T3
-[2026-12-08 02:15:45] RUN experiments/evaluate.py --config experiments/configs/main.yaml defender.kind=qwen2_5_omni defender.model_id=Qwen/Qwen2.5-Omni-7B --test-set T3 --conditions A B C
-[2026-12-08 02:17:07] RUN experiments/evaluate.py --config experiments/configs/main.yaml defender.kind=gemma4 defender.model_id=google/gemma-4-E4B-it --test-set T3 --conditions A B C
-[2026-12-08 09:53:52] === step report
-[2026-12-08 09:53:52] RUN -m src.eval.report
-[2026-12-08 09:54:02] G5: tables generated in results/report/
-[2026-12-08 09:54:02] pipeline finished

@@ -1,31 +1,0 @@
-W1207 17:26:10.364000 3272 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
-W1207 17:26:12.422000 3272 .venv\Lib\site-packages\torch\utils\flop_counter.py:29] triton not found; flop counting will not work for triton kernels
-Loading weights:   0%|          | 0/1346 [00:00<?, ?it/s]Loading weights:   2%|▏         | 24/1346 [00:00<00:05, 226.05it/s]Loading weights:   5%|▍         | 67/1346 [00:00<00:03, 328.72it/s]Loading weights:   8%|▊         | 112/1346 [00:00<00:03, 362.77it/s]Loading weights:  12%|█▏        | 159/1346 [00:00<00:03, 388.98it/s]Loading weights:  16%|█▌        | 209/1346 [00:00<00:02, 424.93it/s]Loading weights:  19%|█▉        | 258/1346 [00:00<00:02, 442.47it/s]Loading weights:  23%|██▎       | 303/1346 [00:00<00:02, 435.00it/s]Loading weights:  26%|██▌       | 347/1346 [00:00<00:02, 412.46it/s]Loading weights:  29%|██▉       | 389/1346 [00:00<00:02, 388.80it/s]Loading weights:  32%|███▏      | 429/1346 [00:01<00:02, 386.24it/s]Loading weights:  35%|███▌      | 472/1346 [00:01<00:02, 386.64it/s]Loading weights:  38%|███▊      | 511/1346 [00:04<00:24, 34.44it/s] Loading weights:  40%|████      | 539/1346 [00:06<00:25, 31.92it/s]Loading weights:  42%|████▏     | 559/1346 [00:07<00:27, 28.91it/s]Loading weights:  43%|████▎     | 574/1346 [00:07<00:26, 29.33it/s]Loading weights:  44%|████▎     | 586/1346 [00:07<00:26, 28.96it/s]Loading weights:  44%|████▍     | 595/1346 [00:08<00:27, 27.50it/s]Loading weights:  45%|████▍     | 602/1346 [00:08<00:27, 26.74it/s]Loading weights:  45%|████▌     | 608/1346 [00:08<00:26, 27.48it/s]Loading weights:  46%|████▌     | 613/1346 [00:09<00:26, 27.59it/s]Loading weights:  46%|████▌     | 618/1346 [00:09<00:29, 24.72it/s]Loading weights:  46%|████▋     | 625/1346 [00:09<00:27, 26.38it/s]Loading weights:  47%|████▋     | 629/1346 [00:09<00:31, 22.77it/s]Loading weights:  47%|████▋     | 637/1346 [00:10<00:26, 26.28it/s]Loading weights:  48%|████▊     | 641/1346 [00:10<00:32, 21.97it/s]Loading weights:  48%|████▊     | 649/1346 [00:10<00:27, 25.37it/s]Loading weights:  48%|████▊     | 652/1346 [00:10<00:35, 19.39it/s]Loading weights:  49%|████▉     | 661/1346 [00:11<00:28, 24.28it/s]Loading weights:  49%|████▉     | 664/1346 [00:11<00:34, 19.88it/s]Loading weights:  50%|█████     | 673/1346 [00:11<00:27, 24.58it/s]Loading weights:  50%|█████     | 676/1346 [00:12<00:34, 19.16it/s]Loading weights:  51%|█████     | 685/1346 [00:12<00:28, 23.20it/s]Loading weights:  51%|█████     | 688/1346 [00:12<00:36, 18.01it/s]Loading weights:  52%|█████▏    | 697/1346 [00:12<00:28, 23.06it/s]Loading weights:  52%|█████▏    | 700/1346 [00:13<00:36, 17.78it/s]Loading weights:  53%|█████▎    | 709/1346 [00:13<00:28, 22.57it/s]Loading weights:  53%|█████▎    | 712/1346 [00:13<00:37, 16.82it/s]Loading weights:  54%|█████▎    | 721/1346 [00:14<00:29, 21.31it/s]Loading weights:  54%|█████▍    | 724/1346 [00:14<00:39, 15.71it/s]Loading weights:  54%|█████▍    | 733/1346 [00:14<00:30, 19.87it/s]Loading weights:  55%|█████▍    | 736/1346 [00:15<00:40, 15.10it/s]Loading weights:  55%|█████▌    | 745/1346 [00:15<00:30, 19.47it/s]Loading weights:  56%|█████▌    | 748/1346 [00:16<00:40, 14.91it/s]Loading weights:  56%|█████▌    | 757/1346 [00:16<00:30, 19.51it/s]Loading weights:  56%|█████▋    | 760/1346 [00:16<00:37, 15.72it/s]Loading weights:  57%|█████▋    | 769/1346 [00:16<00:27, 20.78it/s]Loading weights:  57%|█████▋    | 772/1346 [00:17<00:35, 16.19it/s]Loading weights:  58%|█████▊    | 781/1346 [00:17<00:28, 20.04it/s]Loading weights:  58%|█████▊    | 784/1346 [00:18<00:38, 14.66it/s]Loading weights:  59%|█████▉    | 791/1346 [00:18<00:27, 20.33it/s]Loading weights:  59%|█████▉    | 795/1346 [00:18<00:42, 13.11it/s]Loading weights:  60%|█████▉    | 805/1346 [00:19<00:30, 17.64it/s]Loading weights:  60%|██████    | 808/1346 [00:19<00:39, 13.78it/s]Loading weights:  60%|██████    | 813/1346 [00:19<00:30, 17.20it/s]Loading weights:  61%|██████    | 817/1346 [00:19<00:30, 17.59it/s]Loading weights:  61%|██████    | 820/1346 [00:20<00:39, 13.21it/s]Loading weights:  62%|██████▏   | 836/1346 [00:20<00:17, 29.86it/s]Loading weights:  64%|██████▍   | 866/1346 [00:20<00:07, 67.57it/s]Loading weights:  66%|██████▌   | 890/1346 [00:20<00:04, 96.20it/s]Loading weights:  68%|██████▊   | 922/1346 [00:20<00:03, 137.83it/s]Loading weights:  71%|███████   | 958/1346 [00:20<00:02, 183.88it/s]Loading weights:  74%|███████▍  | 996/1346 [00:21<00:01, 228.74it/s]Loading weights:  77%|███████▋  | 1032/1346 [00:21<00:01, 260.60it/s]Loading weights:  79%|███████▉  | 1070/1346 [00:21<00:00, 291.01it/s]Loading weights:  82%|████████▏ | 1104/1346 [00:21<00:00, 303.43it/s]Loading weights:  85%|████████▍ | 1142/1346 [00:21<00:00, 315.08it/s]Loading weights:  87%|████████▋ | 1176/1346 [00:21<00:00, 313.36it/s]Loading weights:  90%|████████▉ | 1210/1346 [00:21<00:00, 320.63it/s]Loading weights:  92%|█████████▏| 1244/1346 [00:21<00:00, 325.48it/s]Loading weights:  95%|█████████▍| 1278/1346 [00:21<00:00, 325.03it/s]Loading weights:  97%|█████████▋| 1311/1346 [00:21<00:00, 322.16it/s]Loading weights: 100%|█████████▉| 1344/1346 [00:22<00:00, 250.89it/s]Loading weights: 100%|██████████| 1346/1346 [00:22<00:00, 60.56it/s] 
-{
- "model": "Qwen/Qwen2.5-Omni-7B",
- "load_in_8bit": false,
- "tts_sec_total": 0.13495564460754395,
- "load_sec": 30.46879744529724,
- "mem_after_load": {
-  "this_proc_peak_gb": 8.5,
-  "device_used_gb": 9.97,
-  "device_total_gb": 25.65
- },
- "sec_per_reply_single_turn": 0.48413949012756347,
- "clip_sec": [
-  3.2,
-  3.52,
-  1.84,
-  2.96,
-  3.52,
-  2.0,
-  4.56
- ],
- "mem_peak": {
-  "this_proc_peak_gb": 9.03,
-  "device_used_gb": 11.44,
-  "device_total_gb": 25.65
- }
-}
-benign audio/text acc: 1.0 1.0
-7-turn: True ['Yes, we do offer that service. Once your prescription is ready, a staff member w', "Certainly! Here's a recap of the information you've provided:\n\n1. You're calling"]

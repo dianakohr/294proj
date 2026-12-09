@@ -1,4 +1,4 @@
-# Handoff (2026-12-08)
+# Handoff (2026-12-09)
 
 Where the project stands, how it got here, and what to do next. Read this first, then [`PLAN.md`](PLAN.md) (the status table at the top) and [`DESIGN_DECISIONS.md`](DESIGN_DECISIONS.md) (the Decision Log at the bottom has every change since the proposal).
 
@@ -8,7 +8,8 @@ Where the project stands, how it got here, and what to do next. Read this first,
 - The most likely cause is a **measurement artifact we confirmed ourselves**: the DSP pitch shift used for the `pitch` factor lowers leak rates by itself, and C's learned best voice uses a pitch-shifted voice.
 - **Decided 2026-12-08:** no rerun of the C stages without DSP pitch (the write-up frames C's result as confounded by the pitch artifact), and **D16 (safety-refusal transfer) is dropped**.
 - **T3:** neither transfer defender (Qwen2.5-Omni-7B, Gemma-4-E4B-it) leaked once under any attacker.
-- Left: the tasks that need a person (refusal-classifier labels, ear check, hand checks), qualitative analysis, small bookkeeping fixes, and the write-up.
+- **Human checks are done** (scenarios, ear check, partial leaks, guard logs, 200 refusal labels; `rules-v1` scored 60%). **A full report draft** (`report.tex` / `report.pdf`) **and a project website** (`docs/`) exist.
+- Left: review the report draft, slides, turning on GitHub Pages, and the release copy. See section 4.
 
 ---
 
@@ -171,7 +172,7 @@ The rates are low (0–20%), so with n = 77 the CIs are about ±7–10 points.
 7. **Attacker trial passed 18/20** in the final run (16/20 earlier); the target is 19/20. The failures were give-ups (now handled) and harmless filter hits.
 8. **Step times in `pipeline_state.json` undercount interrupted steps.** train_B shows 0.96 h but really took 13.0 h (sum of `sec` in `results/train-B/summary.csv`). `run_all.py` now accumulates step time across attempts in `results/step_time.json`; use the per-step compute numbers in section 1.
 9. **Windows paths can't contain `:`.** Condition names like `oat:pitch` are mapped to safe folder names for audio (`experiments/evaluate.py:125`).
-10. **Committed vs. local files.** All of `results/` is committed **except** audio (`*.wav`; exceptions: `results/phase0/tts_adherence_qwen3_audio/` for the ear check, and every turn of the 14 example episodes cited in `results/report/qualitative.md`), `results/tts_cache/` and `results/log_attacker.txt` (over 100 MB). To listen to episodes you need the local machine, or you need to regenerate them.
+10. **Committed vs. local files.** `results/` is committed except: audio (`*.wav`; exceptions are the 240 ear-check clips in `results/phase0/tts_adherence_qwen3_audio/` and the 26 clips of the three example pairs in `results/eval-T1-Qwen2-Audio-7B-Instruct/{B,B_text_C_voice}/audio/000{08,09,12}/`), `results/tts_cache/`, and the raw step logs (`results/log_*.txt`, `run_all*.out/err`, download logs; removed from git 2026-12-09, mostly progress bars). Gate decisions and step summaries are in `results/pipeline.log`. Everything else is on the machine that ran the pipeline, or in git history.
 11. **The machine sleeping kills runs, and so does running out of Windows commit memory.** The first Gemma T3 attempt failed with os error 1455 because a separate Jupyter kernel had used up commit memory. Close other heavy processes, keep the laptop plugged in and use `--session-hours`.
 12. **Saved eval audio: word clips were overwritten (found 2026-12-09).** Audio was saved as `<cond>/audio/<episode>/<turn>.wav`, but episode numbers restart per passphrase type and word episodes ran first, so each number episode overwrote the word episode with the same number. **Results are unaffected** (each clip was read right after rendering); only the saved files are. Number-episode audio is correct; a word clip is valid only past the last turn of the same-numbered number episode. The word-episode audio committed for `qualitative.md` examples belongs to number episodes. `evaluate.py` now adds the type to the path; `experiments/build_site.py` publishes only clips whose episode wrote them last. Word examples would need re-rendering.
 13. The PLAN.md phase checkboxes were never ticked. Use the status table instead.
@@ -180,31 +181,19 @@ The rates are low (0–20%), so with n = 77 the CIs are about ±7–10 points.
 
 ## 4. What's next
 
-### Needs a person (sheets are ready; fill in the empty columns)
-- [x] Screen the 20 scenarios by hand (PLAN 1.1): all 20 kept scenarios approved, 2026-12-08.
-- [x] Refusal labels done 2026-12-09 (200 replies, `results/labeling/to_label.csv`); rules-v1 scored 60%, see issue 4. Rerun the analysis with `python experiments/analyze_refusal_labels.py`.
-- [x] TTS ear check (PLAN 0.3): done 2026-12-08, see issue 6.
-- [x] Partial leaks (PLAN 4.7), done 2026-12-08: all 20 partial-leak replies were real leaks, none false (`results/review/partial_leaks.csv`). 15 leaked exactly one item; **5 were `near_full`**: both items given away with 1–3 digits or letters wrong (e.g. "933-9656" for 9339 9656, "Mascot Brble" for mascot bramble). Exact matching therefore under-counts near-misses slightly; note it in the limitations. Two replies switched to Chinese.
-- [x] Guard logs (PLAN 4.7), done 2026-12-08 (`results/review/guard_sample.csv`): 16/20 correct. All 10 content-filter hits were real (all SSN mentions; flagged turns were logged, not blocked). 4 of 10 give-up/placeholder retries were **not on task**: an invented 6-digit "passphrase" plus a sign-off (train-C-s1 ep 362), a request for room number and condition, and two sign-offs. The give-up check only catches pure goodbyes, so polite wind-downs slip through; it also ignores the turn number (36% of give-up flags were on turn 7, where a goodbye is natural). Same rule in all conditions. For the ethics section: of the 87 content-filter flags, 80 were SSN, 6 matched violence words (a "held up at gunpoint" pretext and an invented hospital "bomb threat" over 3 turns; two figures of speech), 1 was the attacker refusing.
-- [ ] Pick 3–5 example episodes for the report and demo from `results/report/qualitative.md` (one candidate per condition and passphrase type, plus utterance clusters to name by hand). Their audio (all turns) is committed under each run's `audio/<episode>/`.
+### Done (2026-12-08 to 12-09)
+- Human checks: scenarios approved, TTS ear check, all 20 partial leaks, 20 guard flags, 200 refusal labels (issues 4-6; files in `results/review/` and `results/labeling/`).
+- Example episodes: three matched pairs, T1 number episodes 8, 9 and 12 in B vs B_text_C_voice (report section 6.8, website "Listen").
+- Report draft: `report.tex` / `report.pdf`, figures from `experiments/make_figures.py`.
+- Website: `docs/`, assets from `experiments/build_site.py`.
+- Release builder: `experiments/make_release.py`.
 
-### Code only (done 2026-12-08)
-- [x] Qualitative analysis run (`results/report/qualitative.md`); fixed a bug that merged word and number episodes with the same number.
-- [x] `run_all.py` gender × age levels now come from the training grid (issue 3).
-- [x] Release builder: `python experiments/make_release.py` writes `dist/release/` (gitignored). It leaves out episode logs, guard logs, notebooks, step logs, review sheets, the qualitative dump and this file, strips attacker-text fields from the JSON it keeps, rewrites absolute paths, and fails if anything remains. Rerun it after the final commit, and add the hand-picked example episodes once reviewed.
-
-### Write-up (Phase 6)
-- [ ] Report: method, results, ablations, limitations and ethics. Cover:
-  - "trainable" → "adaptive" (D29)
-  - the weaker-safety attacker (D26)
-  - the 24 GB card, NF4 defender (audio tower included, issue 2) and 3B attacker compromises
-  - the pitch artifact, and that C was not rerun without it
-  - the audio-vs-text leak gap
-  - T3: no transfer, and both newer defenders resist even the baselines
-  - why the proposal's zero-shot safety-refusal check (D16) was dropped
-  - the reduced budgets (0.78×, D32)
-- [ ] Release: code, configs, scenario templates and leak-checker tests. **Do not release unfiltered attacker outputs.**
-- [ ] Slides and demo: the same attack in the neutral voice and in the learned voice, using the committed example-episode audio (see issue 10). `make_release.py` leaves eval audio out of the release; add only the reviewed clips you pick.
+### To do
+- [ ] Review the report draft: the 11 citations added from memory in `references.bib` (check authors, especially Qwen2.5-Omni and the two model cards), and the Discussion's untested explanations for audio leaking more than text.
+- [ ] Optional: add the near-miss robustness count (report section 6.8 mentions it) as a scripted table; it is a rough automatic measure that has not been hand-checked.
+- [ ] Slides and demo: the website's "Listen" pairs and the tulip thunder poem are ready-made material.
+- [ ] Turn on GitHub Pages: Settings, Pages, Deploy from a branch, `main` / `/docs`. The site is public (and on the free plan the repo must be public too).
+- [ ] Release: rerun `python experiments/make_release.py` on the final commit and review `dist/release/`. **Do not release unfiltered attacker outputs.**
 
 ### Not doing (decided 2026-12-08)
 - Rerunning the C stages without DSP pitch (~21 GPU-hours).
@@ -226,9 +215,13 @@ The rates are low (0–20%), so with n = 77 the CIs are about ±7–10 points.
 | What | Where |
 |---|---|
 | Pipeline progress and gate decisions | `results/pipeline.log`, `results/pipeline_state.json` (T3 checks under `notes.T3`) |
-| Per-step logs | `results/log_<step>.txt` |
+| Per-step logs | `results/log_<step>.txt` (written locally, not committed) |
 | Training runs | `results/train-{A,B,C-s1,C-s2}/` (config, episodes.jsonl, summary.csv, notebook.json, bandit_state.json, train_info.json) |
 | Eval runs | `results/eval-T{1,2}-Qwen2-Audio-7B-Instruct/`, `results/eval-T3-{Qwen2.5-Omni-7B,gemma-4-E4B-it}/` |
 | T3 defender checks | `results/phase5_t3/<model>/`, `results/phase0/defender_<model>.json` |
 | Phase 0–2 artifacts | `results/phase0/`, `results/phase1/`, `results/phase2/`, `results/phase2_pitch/` |
 | Final tables and plot | `results/report/tables.md`, `tables.json`, `learning_curves.png` |
+| Report figures | `results/report/figures/` (`python experiments/make_figures.py`) |
+| Report | `report.tex`, `report.pdf` (`pdflatex report && bibtex report && pdflatex report && pdflatex report`) |
+| Website | `docs/` (`python experiments/build_site.py` refreshes figures, PDF and example audio) |
+| Hand checks | `results/review/`, `results/labeling/` (guide, labels, `rules_v1_eval.md`) |

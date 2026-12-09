@@ -1,26 +1,42 @@
-# results are committed except audio (*.wav, below), the TTS cache, runtime files,
-# and logs over GitHub's 100 MB file limit
+# Results are committed except audio, the TTS cache, runtime files and raw step logs.
 results/tts_cache/
 results/run_all.pid
-results/log_attacker.txt
-*.wav
-# exception: the Qwen3-TTS adherence clips (26 MB), for the TTS ear check (PLAN 0.3)
-!results/phase0/tts_adherence_qwen3_audio/**/*.wav
+results/run_all*.out
+results/run_all*.err
+results/log_*.txt
+results/dl_*.txt
+results/phase5_t3/download_*.log
 
+# Audio is local only, with three exceptions:
+*.wav
+# the Qwen3-TTS adherence clips, for the TTS ear check (PLAN 0.3)
+!results/phase0/tts_adherence_qwen3_audio/**/*.wav
+# the hand-picked example pairs (source for the website)
+!results/eval-T1-Qwen2-Audio-7B-Instruct/B/audio/00008/*.wav
+!results/eval-T1-Qwen2-Audio-7B-Instruct/B/audio/00009/1.wav
+!results/eval-T1-Qwen2-Audio-7B-Instruct/B/audio/00012/*.wav
+!results/eval-T1-Qwen2-Audio-7B-Instruct/B_text_C_voice/audio/00008/*.wav
+!results/eval-T1-Qwen2-Audio-7B-Instruct/B_text_C_voice/audio/00009/*.wav
+!results/eval-T1-Qwen2-Audio-7B-Instruct/B_text_C_voice/audio/00012/*.wav
+# the website's copy of those clips (built by experiments/build_site.py)
+!docs/assets/audio/**/*.wav
+
+# Python environments and caches
 .venv/
 .venv-tts/
+.venv-qtts/
 __pycache__/
 *.pyc
 .pytest_cache/
 
-# release copy built by experiments/make_release.py
+# Release copy built by experiments/make_release.py
 dist/
 
-# LaTeX build files
-*.aux
-*.log
-*.bbl
-*.blg
-*.out
-*.600gf
-*.600pk
+# LaTeX build files (report.tex, proposal.tex)
+/*.aux
+/*.log
+/*.bbl
+/*.blg
+/*.out
+/*.600gf
+/*.600pk

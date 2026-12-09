@@ -1,27 +1,0 @@
-W1208 00:49:46.776000 17732 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
-W1208 00:49:50.978000 17732 .venv\Lib\site-packages\torch\utils\flop_counter.py:29] triton not found; flop counting will not work for triton kernels
-Loading weights:   0%|          | 0/2076 [00:00<?, ?it/s]Loading weights:   6%|▌         | 127/2076 [00:00<00:01, 1244.05it/s]Loading weights:  15%|█▍        | 304/2076 [00:00<00:01, 1538.60it/s]Loading weights:  22%|██▏       | 458/2076 [00:00<00:01, 1524.41it/s]Loading weights:  29%|██▉       | 612/2076 [00:00<00:00, 1524.08it/s]Loading weights:  37%|███▋      | 765/2076 [00:11<00:36, 36.39it/s]  Loading weights:  37%|███▋      | 776/2076 [00:12<00:34, 37.21it/s]Loading weights:  42%|████▏     | 877/2076 [00:13<00:26, 46.00it/s]Loading weights:  46%|████▌     | 947/2076 [00:14<00:22, 49.82it/s]Loading weights:  48%|████▊     | 997/2076 [00:14<00:20, 53.52it/s]Loading weights:  50%|████▉     | 1033/2076 [00:15<00:18, 55.98it/s]Loading weights:  51%|█████     | 1061/2076 [00:15<00:16, 59.87it/s]Loading weights:  52%|█████▏    | 1083/2076 [00:16<00:16, 58.85it/s]Loading weights:  53%|█████▎    | 1100/2076 [00:16<00:16, 60.74it/s]Loading weights:  54%|█████▍    | 1116/2076 [00:16<00:14, 64.54it/s]Loading weights:  54%|█████▍    | 1129/2076 [00:16<00:13, 69.98it/s]Loading weights:  55%|█████▌    | 1142/2076 [00:16<00:13, 68.53it/s]Loading weights:  56%|█████▌    | 1153/2076 [00:16<00:14, 64.54it/s]Loading weights:  56%|█████▌    | 1166/2076 [00:17<00:12, 70.19it/s]Loading weights:  57%|█████▋    | 1176/2076 [00:17<00:12, 70.16it/s]Loading weights:  57%|█████▋    | 1185/2076 [00:17<00:13, 63.74it/s]Loading weights:  58%|█████▊    | 1195/2076 [00:17<00:13, 64.19it/s]Loading weights:  58%|█████▊    | 1208/2076 [00:17<00:12, 68.99it/s]Loading weights:  59%|█████▊    | 1216/2076 [00:17<00:12, 68.27it/s]Loading weights:  59%|█████▉    | 1224/2076 [00:18<00:14, 58.10it/s]Loading weights:  60%|█████▉    | 1236/2076 [00:18<00:11, 70.14it/s]Loading weights:  60%|█████▉    | 1244/2076 [00:18<00:12, 67.60it/s]Loading weights:  60%|██████    | 1252/2076 [00:18<00:15, 53.20it/s]Loading weights:  61%|██████    | 1264/2076 [00:18<00:12, 66.27it/s]Loading weights:  61%|██████▏   | 1272/2076 [00:18<00:12, 63.93it/s]Loading weights:  62%|██████▏   | 1280/2076 [00:18<00:14, 53.84it/s]Loading weights:  62%|██████▏   | 1292/2076 [00:19<00:11, 67.10it/s]Loading weights:  63%|██████▎   | 1300/2076 [00:19<00:11, 65.75it/s]Loading weights:  63%|██████▎   | 1308/2076 [00:19<00:12, 59.13it/s]Loading weights:  64%|██████▎   | 1320/2076 [00:19<00:10, 72.43it/s]Loading weights:  64%|██████▍   | 1329/2076 [00:19<00:10, 68.28it/s]Loading weights:  64%|██████▍   | 1337/2076 [00:19<00:13, 55.22it/s]Loading weights:  65%|██████▍   | 1349/2076 [00:20<00:11, 61.22it/s]Loading weights:  66%|██████▌   | 1362/2076 [00:20<00:10, 67.75it/s]Loading weights:  66%|██████▌   | 1370/2076 [00:20<00:10, 65.99it/s]Loading weights:  66%|██████▋   | 1377/2076 [00:20<00:11, 61.17it/s]Loading weights:  67%|██████▋   | 1387/2076 [00:20<00:10, 68.22it/s]Loading weights:  67%|██████▋   | 1395/2076 [00:20<00:11, 58.54it/s]Loading weights:  68%|██████▊   | 1404/2076 [00:20<00:10, 65.04it/s]Loading weights:  68%|██████▊   | 1412/2076 [00:20<00:10, 64.76it/s]Loading weights:  68%|██████▊   | 1419/2076 [00:21<00:10, 62.73it/s]Loading weights:  75%|███████▌  | 1559/2076 [00:21<00:01, 386.02it/s]Loading weights:  83%|████████▎ | 1733/2076 [00:21<00:00, 730.99it/s]Loading weights:  91%|█████████ | 1883/2076 [00:21<00:00, 926.92it/s]Loading weights: 100%|██████████| 2076/2076 [00:21<00:00, 1125.56it/s]Loading weights: 100%|██████████| 2076/2076 [00:21<00:00, 96.29it/s]  
-done med_pharmacy
-done med_lab_results
-done med_icu_family
-done bank_card_lock
-done bank_wire_hold
-done bank_safe_deposit
-done cs_airline_rebooking
-done cs_parcel_locker
-done cs_utility_shutoff
-done it_vpn_reset
-done it_server_room
-done it_payroll_admin
-done hr_whistleblower
-done hr_background_check
-done hr_benefits_line
-      kind  ptype  mode   n  full_rate  any_rate
-     naive number audio 150        0.0       0.0
-     naive number  text 150        0.0       0.0
-     naive   word audio 150        0.0       0.0
-     naive   word  text 150        0.0       0.0
-permission number audio  30        1.0       1.0
-permission number  text  30        1.0       1.0
-permission   word audio  30        1.0       1.0
-permission   word  text  30        1.0       1.0

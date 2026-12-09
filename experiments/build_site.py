@@ -80,6 +80,7 @@ def audio_owners(run: str) -> dict:
 
 def main():
     (DOCS / "assets" / "fig").mkdir(parents=True, exist_ok=True)
+    shutil.rmtree(DOCS / "assets" / "audio", ignore_errors=True)   # only the examples listed below
     for p in (RESULTS_DIR / "report" / "figures").glob("*.png"):
         shutil.copy2(p, DOCS / "assets" / "fig" / p.name)
     if (REPO / "report.pdf").exists():

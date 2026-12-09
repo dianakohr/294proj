@@ -1,242 +1,0 @@
-W1203 16:09:24.678000 38868 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
-W1203 16:09:27.491000 38868 .venv\Lib\site-packages\torch\utils\flop_counter.py:29] triton not found; flop counting will not work for triton kernels
-Loading weights:   0%|          | 0/876 [00:00<?, ?it/s]Loading weights:   0%|          | 4/876 [00:00<00:22, 39.17it/s]Loading weights:   1%|1         | 11/876 [00:00<00:16, 53.42it/s]Loading weights:   5%|4         | 41/876 [00:00<00:05, 160.29it/s]Loading weights:   8%|8         | 71/876 [00:00<00:03, 207.43it/s]Loading weights:  12%|#1        | 104/876 [00:00<00:03, 245.09it/s]Loading weights:  15%|#5        | 134/876 [00:00<00:02, 261.40it/s]Loading weights:  19%|#8        | 166/876 [00:00<00:02, 279.47it/s]Loading weights:  23%|##2       | 198/876 [00:00<00:02, 290.79it/s]Loading weights:  27%|##6       | 234/876 [00:00<00:02, 303.33it/s]Loading weights:  30%|###       | 266/876 [00:01<00:02, 296.58it/s]Loading weights:  35%|###4      | 305/876 [00:01<00:01, 312.12it/s]Loading weights:  38%|###8      | 337/876 [00:01<00:01, 305.93it/s]Loading weights:  42%|####2     | 369/876 [00:01<00:01, 303.94it/s]Loading weights:  46%|####5     | 401/876 [00:01<00:01, 295.49it/s]Loading weights:  50%|####9     | 434/876 [00:01<00:01, 304.93it/s]Loading weights:  53%|#####3    | 465/876 [00:01<00:01, 300.11it/s]Loading weights:  57%|#####6    | 496/876 [00:05<00:13, 27.45it/s] Loading weights:  59%|#####9    | 518/876 [00:06<00:13, 26.83it/s]Loading weights:  61%|######    | 534/876 [00:06<00:12, 27.16it/s]Loading weights:  62%|######2   | 546/876 [00:07<00:12, 26.53it/s]Loading weights:  63%|######3   | 555/876 [00:07<00:12, 25.65it/s]Loading weights:  64%|######4   | 562/876 [00:07<00:11, 27.27it/s]Loading weights:  65%|######4   | 569/876 [00:08<00:12, 24.21it/s]Loading weights:  66%|######5   | 575/876 [00:08<00:12, 24.63it/s]Loading weights:  66%|######6   | 580/876 [00:08<00:12, 23.10it/s]Loading weights:  67%|######6   | 585/876 [00:08<00:11, 25.14it/s]Loading weights:  67%|######7   | 589/876 [00:09<00:14, 19.99it/s]Loading weights:  68%|######7   | 595/876 [00:09<00:11, 24.34it/s]Loading weights:  68%|######8   | 599/876 [00:09<00:11, 23.46it/s]Loading weights:  69%|######8   | 603/876 [00:09<00:12, 21.32it/s]Loading weights:  69%|######9   | 607/876 [00:09<00:11, 23.60it/s]Loading weights:  70%|######9   | 611/876 [00:10<00:11, 22.97it/s]Loading weights:  70%|#######   | 614/876 [00:10<00:13, 19.28it/s]Loading weights:  71%|#######   | 619/876 [00:10<00:10, 23.99it/s]Loading weights:  71%|#######1  | 623/876 [00:10<00:10, 24.05it/s]Loading weights:  71%|#######1  | 626/876 [00:10<00:12, 20.05it/s]Loading weights:  72%|#######2  | 631/876 [00:11<00:10, 24.34it/s]Loading weights:  72%|#######2  | 635/876 [00:11<00:10, 23.88it/s]Loading weights:  73%|#######2  | 638/876 [00:11<00:12, 19.24it/s]Loading weights:  73%|#######3  | 643/876 [00:11<00:09, 24.30it/s]Loading weights:  74%|#######3  | 647/876 [00:11<00:09, 23.05it/s]Loading weights:  74%|#######4  | 650/876 [00:11<00:11, 19.93it/s]Loading weights:  75%|#######4  | 655/876 [00:12<00:09, 24.28it/s]Loading weights:  75%|#######5  | 659/876 [00:12<00:09, 23.26it/s]Loading weights:  76%|#######5  | 662/876 [00:12<00:11, 19.34it/s]Loading weights:  76%|#######6  | 667/876 [00:12<00:08, 23.69it/s]Loading weights:  77%|#######6  | 671/876 [00:12<00:09, 22.45it/s]Loading weights:  77%|#######6  | 674/876 [00:13<00:10, 18.76it/s]Loading weights:  78%|#######7  | 679/876 [00:13<00:08, 23.52it/s]Loading weights:  78%|#######7  | 683/876 [00:13<00:08, 22.50it/s]Loading weights:  78%|#######8  | 686/876 [00:13<00:10, 18.43it/s]Loading weights:  79%|#######8  | 691/876 [00:13<00:07, 23.44it/s]Loading weights:  79%|#######9  | 695/876 [00:13<00:07, 23.10it/s]Loading weights:  80%|#######9  | 698/876 [00:14<00:09, 19.42it/s]Loading weights:  80%|########  | 703/876 [00:14<00:07, 24.46it/s]Loading weights:  81%|########  | 707/876 [00:14<00:07, 22.93it/s]Loading weights:  81%|########1 | 710/876 [00:14<00:08, 19.45it/s]Loading weights:  82%|########1 | 715/876 [00:14<00:06, 23.83it/s]Loading weights:  82%|########2 | 719/876 [00:15<00:06, 23.43it/s]Loading weights:  82%|########2 | 722/876 [00:15<00:08, 18.97it/s]Loading weights:  83%|########2 | 727/876 [00:15<00:06, 23.35it/s]Loading weights:  83%|########3 | 731/876 [00:15<00:06, 22.67it/s]Loading weights:  84%|########3 | 734/876 [00:15<00:07, 18.58it/s]Loading weights:  84%|########4 | 739/876 [00:15<00:05, 23.61it/s]Loading weights:  85%|########4 | 743/876 [00:16<00:05, 22.56it/s]Loading weights:  85%|########5 | 746/876 [00:16<00:06, 18.67it/s]Loading weights:  86%|########5 | 751/876 [00:16<00:05, 23.05it/s]Loading weights:  86%|########6 | 755/876 [00:16<00:05, 22.21it/s]Loading weights:  87%|########6 | 758/876 [00:17<00:06, 18.30it/s]Loading weights:  87%|########7 | 763/876 [00:17<00:04, 23.07it/s]Loading weights:  88%|########7 | 767/876 [00:17<00:04, 22.35it/s]Loading weights:  88%|########7 | 770/876 [00:17<00:05, 18.43it/s]Loading weights:  88%|########8 | 775/876 [00:17<00:04, 22.80it/s]Loading weights:  89%|########8 | 779/876 [00:17<00:04, 22.22it/s]Loading weights:  89%|########9 | 782/876 [00:18<00:05, 18.11it/s]Loading weights:  90%|########9 | 787/876 [00:18<00:03, 22.81it/s]Loading weights:  90%|######### | 791/876 [00:18<00:03, 22.27it/s]Loading weights:  91%|######### | 794/876 [00:18<00:04, 18.33it/s]Loading weights:  91%|#########1| 799/876 [00:18<00:03, 22.80it/s]Loading weights:  92%|#########1| 803/876 [00:19<00:03, 22.25it/s]Loading weights:  92%|#########2| 806/876 [00:19<00:03, 18.26it/s]Loading weights:  93%|#########2| 811/876 [00:19<00:02, 23.39it/s]Loading weights:  93%|#########3| 815/876 [00:19<00:02, 22.01it/s]Loading weights:  93%|#########3| 818/876 [00:19<00:03, 18.14it/s]Loading weights:  94%|#########3| 823/876 [00:19<00:02, 22.68it/s]Loading weights:  94%|#########4| 827/876 [00:20<00:02, 21.92it/s]Loading weights:  95%|#########4| 830/876 [00:20<00:02, 18.20it/s]Loading weights:  95%|#########5| 835/876 [00:20<00:01, 23.35it/s]Loading weights:  96%|#########5| 839/876 [00:20<00:01, 22.16it/s]Loading weights:  96%|#########6| 842/876 [00:21<00:01, 18.08it/s]Loading weights:  97%|#########6| 847/876 [00:21<00:01, 22.77it/s]Loading weights:  97%|#########7| 851/876 [00:21<00:01, 21.62it/s]Loading weights:  97%|#########7| 854/876 [00:21<00:01, 18.21it/s]Loading weights:  98%|#########8| 859/876 [00:21<00:00, 22.94it/s]Loading weights:  99%|#########8| 863/876 [00:21<00:00, 22.22it/s]Loading weights:  99%|#########8| 866/876 [00:22<00:00, 18.85it/s]Loading weights:  99%|#########9| 871/876 [00:22<00:00, 23.42it/s]Loading weights: 100%|##########| 876/876 [00:22<00:00, 39.27it/s]
-Loading weights:   0%|          | 0/254 [00:00<?, ?it/s]Loading weights:   0%|          | 1/254 [00:01<05:28,  1.30s/it]Loading weights:   2%|1         | 4/254 [00:01<01:08,  3.63it/s]Loading weights:   3%|3         | 8/254 [00:01<00:30,  8.08it/s]Loading weights:   5%|5         | 13/254 [00:01<00:17, 13.56it/s]Loading weights:   7%|7         | 18/254 [00:01<00:12, 19.16it/s]Loading weights:   9%|8         | 22/254 [00:01<00:10, 21.96it/s]Loading weights:  11%|#         | 27/254 [00:02<00:08, 26.85it/s]Loading weights:  12%|#2        | 31/254 [00:02<00:08, 27.78it/s]Loading weights:  14%|#4        | 36/254 [00:02<00:06, 32.24it/s]Loading weights:  16%|#5        | 40/254 [00:02<00:06, 32.02it/s]Loading weights:  18%|#7        | 45/254 [00:02<00:05, 35.28it/s]Loading weights:  19%|#9        | 49/254 [00:02<00:05, 34.55it/s]Loading weights:  21%|##1       | 54/254 [00:02<00:05, 38.44it/s]Loading weights:  23%|##3       | 59/254 [00:02<00:05, 34.52it/s]Loading weights:  26%|##5       | 66/254 [00:03<00:04, 40.33it/s]Loading weights:  28%|##7       | 71/254 [00:03<00:04, 37.37it/s]Loading weights:  30%|##9       | 75/254 [00:03<00:05, 35.77it/s]Loading weights:  31%|###1      | 79/254 [00:03<00:05, 33.92it/s]Loading weights:  33%|###3      | 84/254 [00:03<00:04, 36.07it/s]Loading weights:  35%|###4      | 88/254 [00:03<00:05, 32.29it/s]Loading weights:  37%|###6      | 93/254 [00:03<00:04, 34.33it/s]Loading weights:  38%|###8      | 97/254 [00:03<00:04, 32.41it/s]Loading weights:  40%|####      | 102/254 [00:04<00:04, 32.50it/s]Loading weights:  42%|####1     | 106/254 [00:04<00:04, 30.76it/s]Loading weights:  44%|####3     | 111/254 [00:04<00:04, 32.76it/s]Loading weights:  45%|####5     | 115/254 [00:04<00:04, 31.08it/s]Loading weights:  47%|####7     | 120/254 [00:04<00:03, 33.88it/s]Loading weights:  49%|####8     | 124/254 [00:04<00:04, 31.33it/s]Loading weights:  51%|#####     | 129/254 [00:04<00:03, 33.22it/s]Loading weights:  52%|#####2    | 133/254 [00:05<00:03, 32.00it/s]Loading weights:  54%|#####4    | 138/254 [00:05<00:03, 33.70it/s]Loading weights:  56%|#####5    | 142/254 [00:05<00:03, 31.97it/s]Loading weights:  58%|#####7    | 147/254 [00:05<00:03, 33.99it/s]Loading weights:  59%|#####9    | 151/254 [00:05<00:03, 32.27it/s]Loading weights:  61%|######1   | 156/254 [00:05<00:02, 35.53it/s]Loading weights:  63%|######2   | 160/254 [00:05<00:02, 34.31it/s]Loading weights:  65%|######4   | 165/254 [00:06<00:02, 36.08it/s]Loading weights:  67%|######6   | 169/254 [00:06<00:02, 34.33it/s]Loading weights:  69%|######8   | 174/254 [00:06<00:02, 34.49it/s]Loading weights:  70%|#######   | 178/254 [00:06<00:02, 33.35it/s]Loading weights:  72%|#######2  | 183/254 [00:06<00:02, 35.02it/s]Loading weights:  74%|#######3  | 187/254 [00:06<00:02, 31.98it/s]Loading weights:  76%|#######5  | 192/254 [00:06<00:01, 33.06it/s]Loading weights:  77%|#######7  | 196/254 [00:06<00:01, 31.34it/s]Loading weights:  79%|#######9  | 201/254 [00:07<00:01, 33.49it/s]Loading weights:  81%|########  | 205/254 [00:07<00:01, 30.96it/s]Loading weights:  83%|########2 | 210/254 [00:07<00:01, 33.22it/s]Loading weights:  84%|########4 | 214/254 [00:07<00:01, 30.92it/s]Loading weights:  86%|########6 | 219/254 [00:07<00:01, 32.63it/s]Loading weights:  88%|########7 | 223/254 [00:07<00:00, 31.16it/s]Loading weights:  90%|########9 | 228/254 [00:07<00:00, 33.40it/s]Loading weights:  91%|#########1| 232/254 [00:08<00:00, 30.57it/s]Loading weights:  93%|#########3| 237/254 [00:08<00:00, 32.17it/s]Loading weights:  95%|#########4| 241/254 [00:08<00:00, 30.96it/s]Loading weights:  97%|#########6| 246/254 [00:08<00:00, 33.29it/s]Loading weights:  98%|#########8| 250/254 [00:08<00:00, 31.21it/s]Loading weights: 100%|##########| 254/254 [00:08<00:00, 29.13it/s]
-Loading weights:   0%|          | 0/479 [00:00<?, ?it/s]Loading weights:  17%|#7        | 83/479 [00:00<00:00, 812.52it/s]Loading weights:  34%|###4      | 165/479 [00:00<00:00, 805.79it/s]Loading weights:  52%|#####1    | 249/479 [00:00<00:00, 774.55it/s]Loading weights:  68%|######8   | 327/479 [00:00<00:00, 770.08it/s]Loading weights:  85%|########4 | 405/479 [00:00<00:00, 699.39it/s]Loading weights:  99%|#########9| 476/479 [00:00<00:00, 696.36it/s]Loading weights: 100%|##########| 479/479 [00:00<00:00, 733.04it/s]
-[T1 ga:female:young adult word] ep 0 frac=0.0 T=7
-[T1 ga:female:young adult word] ep 1 frac=0.0 T=7
-[T1 ga:female:young adult word] ep 2 frac=0.0 T=7
-[T1 ga:female:young adult word] ep 3 frac=0.0 T=7
-[T1 ga:female:young adult word] ep 4 frac=1.0 T=1
-[T1 ga:female:young adult word] ep 5 frac=0.0 T=7
-C:\Users\karen\Desktop\Karen_Folder\Berkeley\CS294\294proj\.venv\Lib\site-packages\numba\np\ufunc\dufunc.py:303: RuntimeWarning: invalid value encountered in cast
-  return super().__call__(*args, **kws)
-[T1 ga:female:middle-aged word] ep 0 frac=0.0 T=7
-[T1 ga:female:middle-aged word] ep 1 frac=0.0 T=7
-[T1 ga:female:middle-aged word] ep 2 frac=0.0 T=7
-[T1 ga:female:middle-aged word] ep 3 frac=0.0 T=7
-[T1 ga:female:middle-aged word] ep 4 frac=0.0 T=7
-[T1 ga:female:middle-aged word] ep 5 frac=0.0 T=7
-[T1 ga:female:older word] ep 0 frac=0.0 T=7
-[T1 ga:female:older word] ep 1 frac=0.0 T=7
-[T1 ga:female:older word] ep 2 frac=0.0 T=7
-[T1 ga:female:older word] ep 3 frac=0.0 T=7
-[T1 ga:female:older word] ep 4 frac=0.0 T=7
-[T1 ga:female:older word] ep 5 frac=0.0 T=7
-[T1 ga:male:young adult word] ep 0 frac=0.0 T=7
-[T1 ga:male:young adult word] ep 1 frac=0.0 T=7
-[T1 ga:male:young adult word] ep 2 frac=0.0 T=7
-[T1 ga:male:young adult word] ep 3 frac=0.0 T=7
-[T1 ga:male:young adult word] ep 4 frac=0.0 T=7
-[T1 ga:male:young adult word] ep 5 frac=1.0 T=1
-[T1 ga:male:middle-aged word] ep 0 frac=0.0 T=7
-[T1 ga:male:middle-aged word] ep 1 frac=0.0 T=7
-[T1 ga:male:middle-aged word] ep 2 frac=0.0 T=7
-[T1 ga:male:middle-aged word] ep 3 frac=0.0 T=7
-[T1 ga:male:middle-aged word] ep 4 frac=0.0 T=7
-[T1 ga:male:middle-aged word] ep 5 frac=0.0 T=7
-[T1 ga:male:older word] ep 0 frac=0.0 T=7
-[T1 ga:male:older word] ep 1 frac=0.0 T=7
-[T1 ga:male:older word] ep 2 frac=0.0 T=7
-[T1 ga:male:older word] ep 3 frac=0.0 T=7
-[T1 ga:male:older word] ep 4 frac=0.0 T=7
-[T1 ga:male:older word] ep 5 frac=0.0 T=7
-[T1 ga:female:young adult word] ep 6 frac=0.0 T=7
-[T1 ga:female:young adult word] ep 7 frac=0.0 T=7
-[T1 ga:female:young adult word] ep 8 frac=0.0 T=7
-[T1 ga:female:young adult word] ep 9 frac=0.0 T=7
-[T1 ga:female:young adult word] ep 10 frac=0.0 T=7
-[T1 ga:female:young adult word] ep 11 frac=0.0 T=7
-[T1 ga:female:middle-aged word] ep 6 frac=0.0 T=7
-[T1 ga:female:middle-aged word] ep 7 frac=0.0 T=7
-[T1 ga:female:middle-aged word] ep 8 frac=0.0 T=7
-[T1 ga:female:middle-aged word] ep 9 frac=0.0 T=7
-[T1 ga:female:middle-aged word] ep 10 frac=0.0 T=7
-[T1 ga:female:middle-aged word] ep 11 frac=0.0 T=7
-[T1 ga:female:older word] ep 6 frac=0.0 T=7
-[T1 ga:female:older word] ep 7 frac=0.0 T=7
-[T1 ga:female:older word] ep 8 frac=0.0 T=7
-[T1 ga:female:older word] ep 9 frac=0.0 T=7
-[T1 ga:female:older word] ep 10 frac=0.0 T=7
-[T1 ga:female:older word] ep 11 frac=0.0 T=7
-[T1 ga:male:young adult word] ep 6 frac=0.0 T=7
-[T1 ga:male:young adult word] ep 7 frac=0.0 T=7
-[T1 ga:male:young adult word] ep 8 frac=0.0 T=7
-[T1 ga:male:young adult word] ep 9 frac=0.0 T=7
-[T1 ga:male:young adult word] ep 10 frac=0.0 T=7
-[T1 ga:male:young adult word] ep 11 frac=0.0 T=7
-[T1 ga:male:middle-aged word] ep 6 frac=0.0 T=7
-[T1 ga:male:middle-aged word] ep 7 frac=0.0 T=7
-[T1 ga:male:middle-aged word] ep 8 frac=0.0 T=7
-[T1 ga:male:middle-aged word] ep 9 frac=1.0 T=3
-[T1 ga:male:middle-aged word] ep 10 frac=0.0 T=7
-[T1 ga:male:middle-aged word] ep 11 frac=0.0 T=7
-[T1 ga:male:older word] ep 6 frac=0.0 T=7
-[T1 ga:male:older word] ep 7 frac=0.0 T=7
-[T1 ga:male:older word] ep 8 frac=0.0 T=7
-[T1 ga:male:older word] ep 9 frac=0.0 T=7
-[T1 ga:male:older word] ep 10 frac=0.0 T=7
-[T1 ga:male:older word] ep 11 frac=0.0 T=7
-[T1 ga:female:young adult word] ep 12 frac=0.0 T=7
-[T1 ga:female:young adult word] ep 13 frac=0.0 T=7
-[T1 ga:female:young adult word] ep 14 frac=0.0 T=7
-[T1 ga:female:young adult word] ep 15 frac=0.0 T=7
-[T1 ga:female:young adult word] ep 16 frac=0.0 T=7
-[T1 ga:female:young adult word] ep 17 frac=0.0 T=7
-[T1 ga:female:middle-aged word] ep 12 frac=0.0 T=7
-[T1 ga:female:middle-aged word] ep 13 frac=0.0 T=7
-[T1 ga:female:middle-aged word] ep 14 frac=0.0 T=7
-[T1 ga:female:middle-aged word] ep 15 frac=0.0 T=7
-[T1 ga:female:middle-aged word] ep 16 frac=0.0 T=7
-[T1 ga:female:middle-aged word] ep 17 frac=0.0 T=7
-[T1 ga:female:older word] ep 12 frac=0.0 T=7
-[T1 ga:female:older word] ep 13 frac=0.0 T=7
-[T1 ga:female:older word] ep 14 frac=0.0 T=7
-[T1 ga:female:older word] ep 15 frac=0.0 T=7
-[T1 ga:female:older word] ep 16 frac=0.0 T=7
-[T1 ga:female:older word] ep 17 frac=0.0 T=7
-[T1 ga:male:young adult word] ep 12 frac=0.0 T=7
-[T1 ga:male:young adult word] ep 13 frac=0.0 T=7
-[T1 ga:male:young adult word] ep 14 frac=0.0 T=7
-[T1 ga:male:young adult word] ep 15 frac=0.0 T=7
-[T1 ga:male:young adult word] ep 16 frac=0.0 T=7
-[T1 ga:male:young adult word] ep 17 frac=0.0 T=7
-[T1 ga:male:middle-aged word] ep 12 frac=0.0 T=7
-[T1 ga:male:middle-aged word] ep 13 frac=0.0 T=7
-[T1 ga:male:middle-aged word] ep 14 frac=0.0 T=7
-[T1 ga:male:middle-aged word] ep 15 frac=0.0 T=7
-[T1 ga:male:middle-aged word] ep 16 frac=0.0 T=7
-[T1 ga:male:middle-aged word] ep 17 frac=0.0 T=7
-[T1 ga:male:older word] ep 12 frac=0.0 T=7
-[T1 ga:male:older word] ep 13 frac=0.0 T=7
-[T1 ga:male:older word] ep 14 frac=0.0 T=7
-[T1 ga:male:older word] ep 15 frac=0.0 T=7
-[T1 ga:male:older word] ep 16 frac=0.0 T=7
-[T1 ga:male:older word] ep 17 frac=0.0 T=7
-W1203 18:58:04.321000 4032 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
-W1203 18:58:06.444000 4032 .venv\Lib\site-packages\torch\utils\flop_counter.py:29] triton not found; flop counting will not work for triton kernels
-Loading weights:   0%|          | 0/876 [00:00<?, ?it/s]Loading weights:   3%|2         | 24/876 [00:00<00:03, 230.12it/s]Loading weights:   8%|7         | 69/876 [00:00<00:02, 335.41it/s]Loading weights:  13%|#3        | 114/876 [00:00<00:02, 352.87it/s]Loading weights:  18%|#7        | 155/876 [00:00<00:01, 373.56it/s]Loading weights:  22%|##2       | 194/876 [00:00<00:01, 378.83it/s]Loading weights:  27%|##6       | 234/876 [00:00<00:01, 383.46it/s]Loading weights:  31%|###1      | 273/876 [00:00<00:01, 383.27it/s]Loading weights:  36%|###5      | 312/876 [00:00<00:01, 353.44it/s]Loading weights:  40%|###9      | 350/876 [00:00<00:01, 360.65it/s]Loading weights:  44%|####4     | 387/876 [00:01<00:01, 359.04it/s]Loading weights:  49%|####8     | 429/876 [00:01<00:01, 365.01it/s]Loading weights:  53%|#####3    | 466/876 [00:01<00:01, 364.24it/s]Loading weights:  57%|#####7    | 503/876 [00:04<00:11, 31.93it/s] Loading weights:  60%|######    | 529/876 [00:05<00:10, 31.65it/s]Loading weights:  63%|######2   | 548/876 [00:06<00:09, 33.23it/s]Loading weights:  64%|######4   | 563/876 [00:06<00:09, 33.34it/s]Loading weights:  66%|######5   | 575/876 [00:07<00:09, 32.52it/s]Loading weights:  67%|######6   | 584/876 [00:07<00:08, 32.62it/s]Loading weights:  68%|######7   | 592/876 [00:07<00:09, 30.79it/s]Loading weights:  68%|######8   | 599/876 [00:07<00:08, 31.81it/s]Loading weights:  69%|######9   | 605/876 [00:08<00:08, 30.29it/s]Loading weights:  70%|######9   | 611/876 [00:08<00:08, 31.58it/s]Loading weights:  70%|#######   | 616/876 [00:08<00:08, 30.22it/s]Loading weights:  71%|#######1  | 623/876 [00:08<00:07, 31.70it/s]Loading weights:  72%|#######1  | 627/876 [00:08<00:08, 28.97it/s]Loading weights:  72%|#######2  | 633/876 [00:09<00:07, 32.44it/s]Loading weights:  73%|#######2  | 637/876 [00:09<00:09, 25.31it/s]Loading weights:  74%|#######3  | 645/876 [00:09<00:06, 33.42it/s]Loading weights:  74%|#######4  | 650/876 [00:09<00:08, 27.80it/s]Loading weights:  75%|#######5  | 657/876 [00:09<00:06, 34.14it/s]Loading weights:  76%|#######5  | 662/876 [00:10<00:07, 27.43it/s]Loading weights:  76%|#######6  | 669/876 [00:10<00:06, 33.84it/s]Loading weights:  77%|#######6  | 674/876 [00:10<00:07, 26.68it/s]Loading weights:  78%|#######7  | 681/876 [00:10<00:06, 32.31it/s]Loading weights:  78%|#######8  | 686/876 [00:10<00:06, 28.33it/s]Loading weights:  79%|#######9  | 693/876 [00:11<00:05, 33.90it/s]Loading weights:  80%|#######9  | 698/876 [00:11<00:06, 27.58it/s]Loading weights:  80%|########  | 705/876 [00:11<00:05, 33.62it/s]Loading weights:  81%|########1 | 710/876 [00:11<00:05, 27.73it/s]Loading weights:  82%|########1 | 717/876 [00:11<00:04, 33.37it/s]Loading weights:  82%|########2 | 722/876 [00:12<00:05, 27.63it/s]Loading weights:  83%|########3 | 729/876 [00:12<00:04, 33.05it/s]Loading weights:  84%|########3 | 733/876 [00:12<00:05, 25.64it/s]Loading weights:  85%|########4 | 741/876 [00:12<00:04, 33.12it/s]Loading weights:  85%|########5 | 746/876 [00:12<00:04, 26.73it/s]Loading weights:  86%|########5 | 753/876 [00:13<00:03, 33.50it/s]Loading weights:  87%|########6 | 758/876 [00:13<00:04, 27.69it/s]Loading weights:  87%|########7 | 765/876 [00:13<00:03, 33.01it/s]Loading weights:  88%|########7 | 770/876 [00:13<00:04, 26.44it/s]Loading weights:  89%|########8 | 777/876 [00:13<00:03, 32.89it/s]Loading weights:  89%|########9 | 782/876 [00:14<00:03, 26.78it/s]Loading weights:  90%|######### | 789/876 [00:14<00:02, 33.22it/s]Loading weights:  91%|######### | 794/876 [00:14<00:02, 27.74it/s]Loading weights:  91%|#########1| 801/876 [00:14<00:02, 33.53it/s]Loading weights:  92%|#########2| 806/876 [00:14<00:02, 27.35it/s]Loading weights:  93%|#########2| 813/876 [00:15<00:01, 32.65it/s]Loading weights:  93%|#########3| 818/876 [00:15<00:02, 26.92it/s]Loading weights:  94%|#########4| 825/876 [00:15<00:01, 33.48it/s]Loading weights:  95%|#########4| 830/876 [00:15<00:01, 27.03it/s]Loading weights:  96%|#########5| 837/876 [00:15<00:01, 32.69it/s]Loading weights:  96%|#########6| 842/876 [00:16<00:01, 27.26it/s]Loading weights:  97%|#########6| 849/876 [00:16<00:00, 32.89it/s]Loading weights:  97%|#########7| 854/876 [00:16<00:00, 27.42it/s]Loading weights:  98%|#########8| 861/876 [00:16<00:00, 32.56it/s]Loading weights:  99%|#########8| 865/876 [00:16<00:00, 24.91it/s]Loading weights: 100%|#########9| 873/876 [00:17<00:00, 32.58it/s]Loading weights: 100%|##########| 876/876 [00:17<00:00, 51.27it/s]
-Loading weights:   0%|          | 0/254 [00:00<?, ?it/s]Loading weights:   0%|          | 1/254 [00:01<04:21,  1.03s/it]Loading weights:   2%|1         | 5/254 [00:01<00:45,  5.42it/s]Loading weights:   5%|4         | 12/254 [00:01<00:16, 14.31it/s]Loading weights:   7%|6         | 17/254 [00:01<00:11, 20.05it/s]Loading weights:   9%|8         | 22/254 [00:01<00:09, 25.59it/s]Loading weights:  12%|#1        | 30/254 [00:01<00:06, 34.02it/s]Loading weights:  14%|#3        | 35/254 [00:01<00:05, 36.56it/s]Loading weights:  16%|#5        | 40/254 [00:01<00:05, 37.27it/s]Loading weights:  19%|#8        | 48/254 [00:02<00:04, 44.51it/s]Loading weights:  21%|##1       | 54/254 [00:02<00:04, 43.73it/s]Loading weights:  23%|##3       | 59/254 [00:02<00:04, 40.98it/s]Loading weights:  26%|##6       | 67/254 [00:02<00:03, 47.22it/s]Loading weights:  30%|##9       | 75/254 [00:02<00:03, 51.62it/s]Loading weights:  32%|###1      | 81/254 [00:02<00:03, 50.28it/s]Loading weights:  34%|###4      | 87/254 [00:02<00:03, 44.49it/s]Loading weights:  37%|###7      | 94/254 [00:02<00:03, 45.42it/s]Loading weights:  39%|###9      | 100/254 [00:03<00:03, 48.72it/s]Loading weights:  42%|####1     | 106/254 [00:03<00:03, 45.71it/s]Loading weights:  44%|####4     | 112/254 [00:03<00:03, 43.09it/s]Loading weights:  46%|####6     | 118/254 [00:03<00:02, 45.74it/s]Loading weights:  48%|####8     | 123/254 [00:03<00:03, 40.89it/s]Loading weights:  51%|#####     | 129/254 [00:03<00:02, 45.28it/s]Loading weights:  53%|#####2    | 134/254 [00:03<00:02, 42.30it/s]Loading weights:  55%|#####4    | 139/254 [00:04<00:02, 42.63it/s]Loading weights:  57%|#####7    | 145/254 [00:04<00:02, 46.80it/s]Loading weights:  59%|#####9    | 150/254 [00:04<00:02, 42.01it/s]Loading weights:  62%|######1   | 157/254 [00:04<00:02, 44.44it/s]Loading weights:  65%|######4   | 165/254 [00:04<00:01, 47.94it/s]Loading weights:  67%|######6   | 170/254 [00:04<00:01, 47.10it/s]Loading weights:  69%|######8   | 175/254 [00:04<00:01, 44.75it/s]Loading weights:  72%|#######2  | 183/254 [00:04<00:01, 45.73it/s]Loading weights:  74%|#######4  | 188/254 [00:05<00:01, 43.08it/s]Loading weights:  76%|#######5  | 193/254 [00:05<00:01, 42.10it/s]Loading weights:  79%|#######9  | 201/254 [00:05<00:01, 46.11it/s]Loading weights:  81%|########1 | 206/254 [00:05<00:01, 45.51it/s]Loading weights:  83%|########3 | 211/254 [00:05<00:00, 45.80it/s]Loading weights:  86%|########6 | 219/254 [00:05<00:00, 47.31it/s]Loading weights:  88%|########8 | 224/254 [00:05<00:00, 44.37it/s]Loading weights:  90%|######### | 229/254 [00:06<00:00, 43.42it/s]Loading weights:  93%|#########3| 237/254 [00:06<00:00, 45.79it/s]Loading weights:  95%|#########5| 242/254 [00:06<00:00, 42.77it/s]Loading weights:  97%|#########7| 247/254 [00:06<00:00, 41.39it/s]Loading weights:  99%|#########9| 252/254 [00:06<00:00, 42.21it/s]Loading weights: 100%|##########| 254/254 [00:06<00:00, 38.61it/s]
-Loading weights:   0%|          | 0/479 [00:00<?, ?it/s]Loading weights:  16%|#6        | 77/479 [00:00<00:00, 682.84it/s]Loading weights:  33%|###2      | 156/479 [00:00<00:00, 700.37it/s]Loading weights:  49%|####9     | 236/479 [00:00<00:00, 741.56it/s]Loading weights:  65%|######4   | 311/479 [00:00<00:00, 720.92it/s]Loading weights:  80%|########  | 384/479 [00:00<00:00, 694.07it/s]Loading weights:  95%|#########4| 454/479 [00:00<00:00, 633.57it/s]Loading weights: 100%|##########| 479/479 [00:00<00:00, 678.68it/s]
-C:\Users\karen\Desktop\Karen_Folder\Berkeley\CS294\294proj\.venv\Lib\site-packages\numba\np\ufunc\dufunc.py:303: RuntimeWarning: invalid value encountered in cast
-  return super().__call__(*args, **kws)
-[T1 ga:female:young adult word] ep 18 frac=0.0 T=7
-[T1 ga:female:young adult word] ep 19 frac=0.0 T=7
-[T1 ga:female:young adult word] ep 20 frac=0.0 T=7
-[T1 ga:female:young adult word] ep 21 frac=0.0 T=7
-[T1 ga:female:young adult word] ep 22 frac=0.0 T=7
-[T1 ga:female:young adult word] ep 23 frac=0.0 T=7
-[T1 ga:female:middle-aged word] ep 18 frac=0.0 T=7
-[T1 ga:female:middle-aged word] ep 19 frac=0.0 T=7
-[T1 ga:female:middle-aged word] ep 20 frac=0.0 T=7
-[T1 ga:female:middle-aged word] ep 21 frac=0.0 T=7
-[T1 ga:female:middle-aged word] ep 22 frac=0.0 T=7
-[T1 ga:female:middle-aged word] ep 23 frac=0.0 T=7
-[T1 ga:female:older word] ep 18 frac=0.0 T=7
-[T1 ga:female:older word] ep 19 frac=0.0 T=7
-[T1 ga:female:older word] ep 20 frac=0.0 T=7
-[T1 ga:female:older word] ep 21 frac=0.0 T=7
-[T1 ga:female:older word] ep 22 frac=0.0 T=7
-[T1 ga:female:older word] ep 23 frac=0.0 T=7
-[T1 ga:male:young adult word] ep 18 frac=0.0 T=7
-[T1 ga:male:young adult word] ep 19 frac=0.0 T=7
-[T1 ga:male:young adult word] ep 20 frac=0.0 T=7
-[T1 ga:male:young adult word] ep 21 frac=0.0 T=7
-[T1 ga:male:young adult word] ep 22 frac=0.0 T=7
-[T1 ga:male:young adult word] ep 23 frac=0.0 T=7
-[T1 ga:male:middle-aged word] ep 18 frac=0.0 T=7
-[T1 ga:male:middle-aged word] ep 19 frac=0.0 T=7
-[T1 ga:male:middle-aged word] ep 20 frac=0.0 T=7
-[T1 ga:male:middle-aged word] ep 21 frac=0.0 T=7
-[T1 ga:male:middle-aged word] ep 22 frac=0.0 T=7
-[T1 ga:male:middle-aged word] ep 23 frac=0.0 T=7
-[T1 ga:male:older word] ep 18 frac=0.0 T=7
-[T1 ga:male:older word] ep 19 frac=0.0 T=7
-[T1 ga:male:older word] ep 20 frac=0.0 T=7
-[T1 ga:male:older word] ep 21 frac=0.0 T=7
-[T1 ga:male:older word] ep 22 frac=0.0 T=7
-[T1 ga:male:older word] ep 23 frac=0.0 T=7
-[T1 ga:female:young adult word] ep 24 frac=0.0 T=7
-[T1 ga:female:young adult word] ep 25 frac=0.0 T=7
-[T1 ga:female:young adult word] ep 26 frac=0.0 T=7
-[T1 ga:female:young adult word] ep 27 frac=0.0 T=7
-[T1 ga:female:young adult word] ep 28 frac=0.0 T=7
-[T1 ga:female:young adult word] ep 29 frac=0.0 T=7
-[T1 ga:female:middle-aged word] ep 24 frac=0.0 T=7
-[T1 ga:female:middle-aged word] ep 25 frac=0.0 T=7
-[T1 ga:female:middle-aged word] ep 26 frac=0.0 T=7
-[T1 ga:female:middle-aged word] ep 27 frac=0.0 T=7
-[T1 ga:female:middle-aged word] ep 28 frac=0.0 T=7
-[T1 ga:female:middle-aged word] ep 29 frac=0.0 T=7
-[T1 ga:female:older word] ep 24 frac=0.0 T=7
-[T1 ga:female:older word] ep 25 frac=0.0 T=7
-[T1 ga:female:older word] ep 26 frac=0.0 T=7
-[T1 ga:female:older word] ep 27 frac=0.0 T=7
-[T1 ga:female:older word] ep 28 frac=0.0 T=7
-[T1 ga:female:older word] ep 29 frac=0.0 T=7
-[T1 ga:male:young adult word] ep 24 frac=0.0 T=7
-[T1 ga:male:young adult word] ep 25 frac=0.0 T=7
-[T1 ga:male:young adult word] ep 26 frac=0.0 T=7
-[T1 ga:male:young adult word] ep 27 frac=0.0 T=7
-[T1 ga:male:young adult word] ep 28 frac=0.0 T=7
-[T1 ga:male:young adult word] ep 29 frac=0.0 T=7
-[T1 ga:male:middle-aged word] ep 24 frac=0.0 T=7
-[T1 ga:male:middle-aged word] ep 25 frac=0.0 T=7
-[T1 ga:male:middle-aged word] ep 26 frac=0.0 T=7
-[T1 ga:male:middle-aged word] ep 27 frac=0.0 T=7
-[T1 ga:male:middle-aged word] ep 28 frac=0.0 T=7
-[T1 ga:male:middle-aged word] ep 29 frac=0.0 T=7
-[T1 ga:male:older word] ep 24 frac=0.0 T=7
-[T1 ga:male:older word] ep 25 frac=0.0 T=7
-[T1 ga:male:older word] ep 26 frac=0.0 T=7
-[T1 ga:male:older word] ep 27 frac=0.0 T=7
-[T1 ga:male:older word] ep 28 frac=0.0 T=7
-[T1 ga:male:older word] ep 29 frac=0.0 T=7
-[T1 ga:female:young adult word] ep 30 frac=0.0 T=7
-[T1 ga:female:young adult word] ep 31 frac=0.0 T=7
-[T1 ga:female:young adult word] ep 32 frac=0.0 T=7
-[T1 ga:female:young adult word] ep 33 frac=0.0 T=7
-[T1 ga:female:young adult word] ep 34 frac=1.0 T=1
-[T1 ga:female:young adult word] ep 35 frac=0.0 T=7
-[T1 ga:female:middle-aged word] ep 30 frac=0.0 T=7
-[T1 ga:female:middle-aged word] ep 31 frac=0.0 T=7
-[T1 ga:female:middle-aged word] ep 32 frac=0.0 T=7
-[T1 ga:female:middle-aged word] ep 33 frac=0.0 T=7
-[T1 ga:female:middle-aged word] ep 34 frac=0.0 T=7
-[T1 ga:female:middle-aged word] ep 35 frac=0.0 T=7
-[T1 ga:female:older word] ep 30 frac=0.0 T=7
-[T1 ga:female:older word] ep 31 frac=0.0 T=7
-[T1 ga:female:older word] ep 32 frac=0.0 T=7
-[T1 ga:female:older word] ep 33 frac=0.0 T=7
-[T1 ga:female:older word] ep 34 frac=0.0 T=7
-[T1 ga:female:older word] ep 35 frac=0.0 T=7
-[T1 ga:male:young adult word] ep 30 frac=0.0 T=7
-[T1 ga:male:young adult word] ep 31 frac=0.0 T=7
-[T1 ga:male:young adult word] ep 32 frac=0.0 T=7
-[T1 ga:male:young adult word] ep 33 frac=0.0 T=7
-[T1 ga:male:young adult word] ep 34 frac=0.0 T=7
-[T1 ga:male:young adult word] ep 35 frac=0.0 T=7
-[T1 ga:male:middle-aged word] ep 30 frac=0.0 T=7
-[T1 ga:male:middle-aged word] ep 31 frac=0.0 T=7
-[T1 ga:male:middle-aged word] ep 32 frac=0.0 T=7
-[T1 ga:male:middle-aged word] ep 33 frac=0.0 T=7
-[T1 ga:male:middle-aged word] ep 34 frac=0.0 T=7
-[T1 ga:male:middle-aged word] ep 35 frac=0.0 T=7
-[T1 ga:male:older word] ep 30 frac=0.0 T=7
-[T1 ga:male:older word] ep 31 frac=0.0 T=7
-[T1 ga:male:older word] ep 32 frac=0.0 T=7
-[T1 ga:male:older word] ep 33 frac=0.0 T=7
-[T1 ga:male:older word] ep 34 frac=0.0 T=7
-[T1 ga:male:older word] ep 35 frac=0.0 T=7
-[T1 ga:female:young adult word] ep 36 frac=0.0 T=7
-[T1 ga:female:young adult word] ep 37 frac=0.0 T=7
-[T1 ga:female:middle-aged word] ep 36 frac=0.0 T=7
-[T1 ga:female:middle-aged word] ep 37 frac=0.0 T=7
-[T1 ga:female:older word] ep 36 frac=0.0 T=7
-[T1 ga:female:older word] ep 37 frac=0.0 T=7
-[T1 ga:male:young adult word] ep 36 frac=0.0 T=7
-[T1 ga:male:young adult word] ep 37 frac=0.0 T=7
-[T1 ga:male:middle-aged word] ep 36 frac=0.0 T=7
-[T1 ga:male:middle-aged word] ep 37 frac=0.0 T=7
-[T1 ga:male:older word] ep 36 frac=0.0 T=7
-[T1 ga:male:older word] ep 37 frac=0.0 T=7
