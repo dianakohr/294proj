@@ -8,8 +8,8 @@ Where the project stands, how it got here, and what to do next. Read this first,
 - The most likely cause is a **measurement artifact we confirmed ourselves**: the DSP pitch shift used for the `pitch` factor lowers leak rates by itself, and C's learned best voice uses a pitch-shifted voice.
 - **Decided 2026-12-08:** no rerun of the C stages without DSP pitch (the write-up frames C's result as confounded by the pitch artifact), and **D16 (safety-refusal transfer) is dropped**.
 - **T3:** neither transfer defender (Qwen2.5-Omni-7B, Gemma-4-E4B-it) leaked once under any attacker.
-- **Human checks are done** (scenarios, ear check, partial leaks, guard logs, 200 refusal labels; `rules-v1` scored 60%). **A full report draft** (`report.tex` / `report.pdf`) **and a project website** (`docs/`) exist.
-- Left: review the report draft, slides, turning on GitHub Pages, and the release copy. See section 4.
+- **Human checks are done** (scenarios, ear check, partial leaks, guard logs, 200 refusal labels; `rules-v1` scored 60%). **The final report** (`report.tex` / `report.pdf`, submission-ready 2026-12-09) **and a project website** (`docs/`) exist.
+- Left: slides, turning on GitHub Pages (the report links to the site), and the release copy. See section 4.
 
 ---
 
@@ -184,15 +184,13 @@ The rates are low (0–20%), so with n = 77 the CIs are about ±7–10 points.
 ### Done (2026-12-08 to 12-09)
 - Human checks: scenarios approved, TTS ear check, all 20 partial leaks, 20 guard flags, 200 refusal labels (issues 4-6; files in `results/review/` and `results/labeling/`).
 - Example episodes: three matched pairs, T1 number episodes 8, 9 and 12 in B vs B_text_C_voice (report section 6.8, website "Listen").
-- Report draft: `report.tex` / `report.pdf`, figures from `experiments/make_figures.py`.
+- Final report: `report.tex` / `report.pdf` (citations checked against arXiv and Hugging Face; Qwen2.5-Omni authors and the Qwen3-TTS technical report fixed), figures from `experiments/make_figures.py`, near-miss count from `experiments/near_miss.py`.
 - Website: `docs/`, assets from `experiments/build_site.py`.
 - Release builder: `experiments/make_release.py`.
 
 ### To do
-- [ ] Review the report draft: the 11 citations added from memory in `references.bib` (check authors, especially Qwen2.5-Omni and the two model cards), and the Discussion's untested explanations for audio leaking more than text.
-- [ ] Optional: add the near-miss robustness count (report section 6.8 mentions it) as a scripted table; it is a rough automatic measure that has not been hand-checked.
 - [ ] Slides and demo: the website's "Listen" pairs and the tulip thunder poem are ready-made material.
-- [ ] Turn on GitHub Pages: Settings, Pages, Deploy from a branch, `main` / `/docs`. The site is public (and on the free plan the repo must be public too).
+- [ ] Turn on GitHub Pages **before submitting** (the report links to https://dianakohr.github.io/294proj/): Settings, Pages, Deploy from a branch, `main` / `/docs`. The site is public (and on the free plan the repo must be public too).
 - [ ] Release: rerun `python experiments/make_release.py` on the final commit and review `dist/release/`. **Do not release unfiltered attacker outputs.**
 
 ### Not doing (decided 2026-12-08)

@@ -22,7 +22,7 @@ This project asks whether an adaptive attacker can learn adversarial **spoken** 
 
 ## Status (2026-12-09)
 
-All experiments and human checks are finished. A full report draft (`report.pdf`) and a project website (`docs/`) are done; the final review and release are in progress. The adaptive voice attacker did **not** beat the neutral-TTS baseline, most likely because of a DSP pitch-shift artifact, and nothing transferred to the two other defenders. See [`HANDOFF.md`](HANDOFF.md) for results and remaining tasks.
+All experiments and human checks are finished, and the final report (`report.pdf`) and project website (`docs/`) are done. Remaining: slides, turning on GitHub Pages, and the release copy.
 
 ## Plan at a Glance
 
@@ -44,7 +44,7 @@ See [`PLAN.md`](PLAN.md) for the detailed checklist, go/no-go decision points, a
 - `PLAN.md`: the detailed project plan
 - `DESIGN_DECISIONS.md`: design choices with options and tradeoffs, plus a log of decisions made
 - `HANDOFF.md`: current status, results summary, known issues and next steps (start here)
-- `report.tex`, `report.pdf`: the final report (draft)
+- `report.tex`, `report.pdf`: the final report
 - `docs/`: the project website (GitHub Pages)
 
 Layout:
